@@ -1,4 +1,4 @@
-## 1. Selected Problems
+# 1️⃣ Selected Problems
 *   **Problem 1:** [Name, e.g., University Carpooling Friction]
 *   **Problem 2:** [Name, e.g., Digital Thrift Supply Chain]
 *   **Problem 3:** [Name]
@@ -6,18 +6,16 @@
 
 ---
 
-## 2. Interview Structure
+# 2️⃣ Interview Structure
 **Purpose:** [Briefly describe what you wanted to validate, e.g., identifying pain points in campus arrivals].
 
-### 📝 Questions
 *   [Question 1]
 *   [Question 2]
-*   ...
 > *Evidence: Every team member performed at least one interview.*
 
 ---
 
-## 3. Interview Evidence & Summary
+# 3️⃣ Interview Evidence & Summary
 *   🎙️ **[Interview Audio Highlights (Max 5 mins)](LINK_TO_AUDIO_HERE)**
 *   📝 **Full Transcripts & Audios:**
     *   Member 1: [Link](URL)
@@ -26,7 +24,7 @@
 
 ---
 
-## 4. Problem Situations (What, How, Why)
+# 4️⃣ Problem Situations (What, How, Why)
 | Situation | What | How | Why |
 | :--- | :--- | :--- | :--- |
 | **Situation 1** | [Descriptive text] | [Descriptive text] | [Descriptive text] |
@@ -36,20 +34,19 @@
 
 ---
 
-## 5. Journey Maps
+# 5️⃣ Journey Maps
 > *Based on observational data and interviews.*
 ![Journey Map 1](LINK_TO_CLEAR_IMAGE)
 ![Journey Map 2](LINK_TO_CLEAR_IMAGE)
 
 ---
 
-## 6. Brainstorming & Solution 
+# 6️⃣ Brainstorming & Solution 
 **Process:** [Describe the procedure followed to derive the solution].
 *   **Selected Solution:** [Describe the final idea].
 
 ---
 
-## 7. Solution Prototype 
-Everyone contributed to this process.
+# 7️⃣ Solution Prototype 
+*Everyone contributed to this process.*
 📺 **[Watch Prototype Video Here](LINK_TO_VIDEO_HERE)**
-
