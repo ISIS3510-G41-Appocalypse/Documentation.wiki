@@ -1,5 +1,3 @@
-# Micro Sprint 2: Design Thinking Process 
-
 ## 1. Selected Problems
 *   **Problem 1:** [Name, e.g., University Carpooling Friction]
 *   **Problem 2:** [Name, e.g., Digital Thrift Supply Chain]
