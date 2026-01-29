@@ -1,24 +1,29 @@
 # 1️⃣ Selected Problems
-* **Problem 1:** Clothing Reuse in Bogotá
-* **Problem 2:** Los Andes Carpooling System
-* **Problem 3:** Food Waste in Bogotá
-* **Problem 4:** Los Andes Parking Management
+* Clothing Reuse in Bogotá
+* Los Andes Carpooling System
+* Food Waste in Bogotá  
+* Los Andes Parking Management
 ---
 
 # 2️⃣ Interview Structure
-* [Clothing Reuse Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
-* [Carpooling Interview Guide](LINK_TO_CARPOOLING_PDF)
+## 👕 Clothing Reuse
+* [Interview Guide](LINK_TO_CLOTHING_REUSE_PDF)
+
+## 🚗 Carpooling
+* [Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
 ---
 
-# 3️⃣ Interview Evidence & Summary
-## Clothing Reuse
-* 🎙️ **Interview Highlights:** [LINK_TO_CLOTHING_REUSE_AUDIO]
+# 3️⃣ Interview Evidence
+## 👕 Clothing Reuse
+### Andres Bolivar
+* 🎙️ [Interview Highlights](LINK_TO_CLOTHING_HIGHLIGHTS)
+* 🎧 [Full Interview](LINK_TO_CLOTHING_FULL)
 
-## Carpooling
-* 🎙️ **Interview Highlights:** [LINK_TO_CARPOOLING_AUDIO]
-* 🎧 **Interview_01 – Juan Diego Rodríguez:** [Interview_01.mp3](https://github.com/user-attachments/files/24947145/Carpooling_Interview_01.mp3)
+## 🚗 Carpooling
+### Juan Diego Rodríguez
+* 🎙️ [Interview Highlights](https://github.com/user-attachments/assets/8c365363-1cf1-42ea-93f8-168e971aa192)
+* 🎧 [Full Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
 ---
-
 
 # 4️⃣ Problem Situations (What, How, Why)
 | Situation | What | How | Why |
