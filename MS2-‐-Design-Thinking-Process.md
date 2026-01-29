@@ -7,7 +7,7 @@
 
 # 2️⃣ Interview Structure
 ## 👕 Clothing Reuse
-* [Interview Guide](LINK_TO_CLOTHING_REUSE_PDF)
+* [Interview Guide](LINK_TO_CLOTHING_PDF)
 
 ## 🚗 Carpooling
 * [Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
@@ -15,12 +15,11 @@
 
 # 3️⃣ Interview Evidence
 ## 👕 Clothing Reuse
-* [Interview Highlights](LINK_TO_CLOTHING_HIGHLIGHTS)
-* [Full Interview](LINK_TO_CLOTHING_FULL)
+* 🎙️ [Interviews Highlights](LINK_TO_CLOTHING_HIGHLIGHTS)
 
 ## 🚗 Carpooling
-* [Juan Diego Interview Highlights](https://github.com/user-attachments/assets/8c365363-1cf1-42ea-93f8-168e971aa192)
-* [Juan Diego Full Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
+* 🎙️ [Interviews Highlights]()
+* 🎧 [Juan Diego Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
 ---
 
 # 4️⃣ Problem Situations (What, How, Why)
