@@ -8,7 +8,7 @@
 # 2️⃣ Interview Structure
 Below are two interviews corresponding to the selected problems, available in English and Spanish, where each question has a defined purpose.
 
-* [Food Waste Interview Guide](LINK_TO_FOOD_WASTE_PDF)
+* [Food Waste Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
 * [Carpooling Interview Guide](LINK_TO_CARPOOLING_PDF)
 ---
 
