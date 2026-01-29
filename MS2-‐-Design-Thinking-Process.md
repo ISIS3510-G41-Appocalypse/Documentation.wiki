@@ -1,18 +1,15 @@
 # 1️⃣ Selected Problems
-*   **Problem 1:** [Name, e.g., University Carpooling Friction]
-*   **Problem 2:** [Name, e.g., Digital Thrift Supply Chain]
-*   **Problem 3:** [Name]
-*   **Problem 4:** [Name]
-
+* **Problem 1:** Clothing Reuse in Bogotá
+* **Problem 2:** Los Andes Carpooling System
+* **Problem 3:** Food Waste in Bogotá
+* **Problem 4:** Los Andes Parking Management
 ---
 
 # 2️⃣ Interview Structure
-**Purpose:** [Briefly describe what you wanted to validate, e.g., identifying pain points in campus arrivals].
+Below are two interviews corresponding to the selected problems, available in English and Spanish, where each question has a defined purpose.
 
-*   [Question 1]
-*   [Question 2]
-> *Evidence: Every team member performed at least one interview.*
-
+* [Food Waste Interview Guide](LINK_TO_FOOD_WASTE_PDF)
+* [Carpooling Interview Guide](LINK_TO_CARPOOLING_PDF)
 ---
 
 # 3️⃣ Interview Evidence & Summary
