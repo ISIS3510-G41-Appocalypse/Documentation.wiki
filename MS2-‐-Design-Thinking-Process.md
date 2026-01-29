@@ -18,7 +18,7 @@
 * 🎙️ [Interview Summary](LINK_TO_CLOTHING_HIGHLIGHTS)
 
 ## 🚗 Carpooling
-* 🎙️ [Interview Summary]()
+* 🎙️ [Interview Summary](https://github.com/user-attachments/assets/da65bad8-dfc6-48f1-88db-6e0625bae08d)
 * 🎧 [Juan Diego Full Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
 * 🎧 [Juan Pablo Full Interview](https://github.com/user-attachments/assets/6660c1d7-e726-40b8-95be-331956d633fd)
 ---
