@@ -15,11 +15,12 @@
 
 # 3️⃣ Interview Evidence
 ## 👕 Clothing Reuse
-* 🎙️ [Interviews Highlights](LINK_TO_CLOTHING_HIGHLIGHTS)
+* 🎙️ [Interview Summary](LINK_TO_CLOTHING_HIGHLIGHTS)
 
 ## 🚗 Carpooling
-* 🎙️ [Interviews Highlights]()
-* 🎧 [Juan Diego Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
+* 🎙️ [Interview Summary]()
+* 🎧 [Juan Diego Full Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
+* 🎧 [Juan Pablo Full Interview](https://github.com/user-attachments/assets/6660c1d7-e726-40b8-95be-331956d633fd)
 ---
 
 # 4️⃣ Problem Situations (What, How, Why)
