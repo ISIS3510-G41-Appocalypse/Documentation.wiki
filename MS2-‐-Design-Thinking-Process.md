@@ -6,7 +6,7 @@
 ---
 
 # 2️⃣ Interview Structure
-* [Food Waste Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
+* [Clothing Reuse Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
 * [Carpooling Interview Guide](LINK_TO_CARPOOLING_PDF)
 ---
 
