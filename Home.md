@@ -1,5 +1,15 @@
-# 📑 Sprint Deliverables
+# 👥 Group Members
+## ⚡Team Dart
+- Juan Diego Rodriguez  
+- Juan Pablo Reyes  
+- Alison Aristizabal Garcia  
 
-* [**MS2 - Design Thinking Process**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS2-%E2%80%90-Design-Thinking-Process)
+## 🤖 Team Kotlin
+- Andres Julian Bolivar  
+- Alejandro Hoyos Mogollon  
+- Luis Pinilla Guzman  
+
+# 📑 Sprint Deliverables
+- [**MS2 - Design Thinking Process**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS2-%E2%80%90-Design-Thinking-Process)
 
 
