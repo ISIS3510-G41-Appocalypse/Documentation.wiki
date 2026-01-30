@@ -16,8 +16,8 @@
 # 3️⃣ Interview Evidence
 ## 👕 Clothing Reuse
 * 🎙️ [Interview Summary]()
-* 🎧 [Andres Full Interview]()
-* 🎧 [Alejandro Full Interview]()
+* 🎧 [Andres Full Interview](https://github.com/user-attachments/assets/87d09deb-cb23-4d40-8142-c18f70dfed21)
+* 🎧 [Alejandro Full Interview](https://github.com/user-attachments/assets/d47ca3ba-3b5c-4109-bff4-3a863a9b9575)
 * 🎧 [Alison Full Interview]()
 * 🎧 [Luis Full Interview]()
 
