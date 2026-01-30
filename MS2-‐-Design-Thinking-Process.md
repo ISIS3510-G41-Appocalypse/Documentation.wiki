@@ -7,7 +7,7 @@
 
 # 2️⃣ Interview Structure
 ## 👕 Clothing Reuse
-* [Interview Guide]()
+* [Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Clothing_Reuse_Interview_Guide.pdf)
 
 ## 🚗 Carpooling
 * [Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
