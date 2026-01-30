@@ -48,10 +48,9 @@
 ---
 
 # 5️⃣ Journey Maps
-> *Based on observational data and interviews.*
-![Journey Map 1](LINK_TO_CLEAR_IMAGE)
-![Journey Map 2](LINK_TO_CLEAR_IMAGE)
+## 👕 Clothing Reuse
 
+## 🚗 Carpooling
 ---
 
 # 6️⃣ Brainstorming & Solution 
