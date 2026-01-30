@@ -48,6 +48,16 @@ Situation | What | How | Why | Who
 4 | The user would be more willing to donate if a digital tool existed. | She expresses that an app or platform connecting donors with organizations would simplify the process. | The current process feels inconvenient and uncertain; accessibility and clarity would increase participation. | A potential app user motivated by convenience and environmental impact.
  
 * Alison Interview 
+
+| Situation | What? | How? | Why? | Who? |
+|----------|-------|------|------|------|
+| 1 | The user is organizing her closet and identifying clothes she no longer uses. | She does it calmly and thoughtfully, reflecting on how often she uses each item and separating them carefully. | She wants to keep her closet organized and avoid unnecessary clutter while giving clothes a better purpose. | Young woman, 21 years old, organized, conscious about consumption. |
+| 2 | The user gives clothes she no longer uses to her sisters or donates them to people in need. | She behaves generously and empathetically, prioritizing family first and then people who may need the clothes more. | She believes this is the best way to reuse clothing, avoid waste, and ensure garments are still useful to others. | Young adult woman with strong family values and social awareness. |
+| 3 | The user avoids selling her used clothes. | She shows disinterest and slight laziness toward the process, describing it as inconvenient. | She perceives selling as time-consuming and prefers simpler alternatives like gifting or donating. | Convenience-oriented young woman. |
+| 4 | The user is willing to sell clothes if an organization manages the process. | She responds openly and positively, showing flexibility and interest. | Removing logistical barriers would make selling effortless and worthwhile. | Potential user of second-hand platforms or assisted resale services. |
+| 5 | The user expresses interest in buying second-hand clothing. | She speaks confidently and without discomfort or shame. | She values functionality, versatility, and savings over trends or social perception. | Budget-conscious and environmentally aware young consumer. |
+| 6 | The user reacts positively to buying clothes at much lower prices than others. | She feels satisfied and pleased with paying less. | She associates low prices with smart decisions and savings rather than social status. | Value-driven buyer, unconcerned with price perception. |
+
 * Luis Interview 
 
 | **Situation** | **What** | **How** | **Why** | **Who** |
