@@ -30,7 +30,15 @@
 # 4️⃣ Observed Situations
 ## 👕 Clothing Reuse
 * Andres Interview
-* Alejandro Interview 
+* Alejandro Interview
+
+Situation | What | How | Why | Who
+-- | -- | -- | -- | --
+1 | The user decides whether to keep or get rid of clothes in her closet. | She reviews how often she uses each garment and evaluates its condition before making a decision. | She does not want unused clothes taking space and prefers that someone else can benefit from them. | A young professional who values practicality and conscious consumption.
+2 | The user chooses between donating or selling clothes. | She separates clothes in very good condition to sell on second-hand apps and others to donate. | She wants to either recover part of her investment or support a good cause depending on the garment’s state. | A user familiar with digital apps and open to circular economy practices.
+3 | The user wants to donate clothes but struggles to find where. | She usually gives clothes to close acquaintances instead of organizations because she lacks clear information. | There is little visibility or guidance about reliable institutions or donation points. | A socially aware citizen willing to donate but limited by lack of information.
+4 | The user would be more willing to donate if a digital tool existed. | She expresses that an app or platform connecting donors with organizations would simplify the process. | The current process feels inconvenient and uncertain; accessibility and clarity would increase participation. | A potential app user motivated by convenience and environmental impact.
+ 
 * Alison Interview 
 * Luis Interview 
 
@@ -49,14 +57,6 @@
 
 # 5️⃣ Journey Maps
 ## 👕 Clothing Reuse
-* Alejandro Hoyos Interview
-
-Situation | What | How | Why | Who
--- | -- | -- | -- | --
-1 | The user decides whether to keep or get rid of clothes in her closet. | She reviews how often she uses each garment and evaluates its condition before making a decision. | She does not want unused clothes taking space and prefers that someone else can benefit from them. | A young professional who values practicality and conscious consumption.
-2 | The user chooses between donating or selling clothes. | She separates clothes in very good condition to sell on second-hand apps and others to donate. | She wants to either recover part of her investment or support a good cause depending on the garment’s state. | A user familiar with digital apps and open to circular economy practices.
-3 | The user wants to donate clothes but struggles to find where. | She usually gives clothes to close acquaintances instead of organizations because she lacks clear information. | There is little visibility or guidance about reliable institutions or donation points. | A socially aware citizen willing to donate but limited by lack of information.
-4 | The user would be more willing to donate if a digital tool existed. | She expresses that an app or platform connecting donors with organizations would simplify the process. | The current process feels inconvenient and uncertain; accessibility and clarity would increase participation. | A potential app user motivated by convenience and environmental impact.
 
 ## 🚗 Carpooling
 <img alt="Carpooling_Journey_Map" src="https://github.com/user-attachments/assets/3a5834f5-e886-4703-acdc-f732a68e7615" style="max-width: 100%; height: auto;"/>
