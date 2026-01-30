@@ -50,6 +50,14 @@ Situation | What | How | Why | Who
 * Alison Interview 
 * Luis Interview 
 
+| **Situation** | **What** | **How** | **Why** | **Who** |
+|--------------|---------|--------|--------|--------|
+| 1 | The user is gathering clothes to give out and finds a piece with sentimental value, so decides against it. | Looking around the back of the closet or shelves she usually doesn’t check. | Because she feels her closet gets cluttered and would like to make space, but she would feel terrible of giving out a gift from a loved one. | Engineer that values family gifts even if they never get used |
+| 2 | The user is commuting towards an organization that takes care of the donation process. | Gets driven by her husband that helps her with the bags of clothes she might have. Drops off the clothes and leaves. | Because she doesn't like driving, feels confident of the people in the organization. | Housemaid that values service towards community and finds a convenient donating procedure. |
+| 3 | User donates clothes to family members, before going to any other organization. | She takes advantage of any family gathering and takes her old clothes, so people might find things they like. | Because she knows that a family member might give second life to one of her pieces and prefers to help her family before any other organization. Specially if family isn't rich. | Office worker that values helping close ones, because it feels better to help loved ones. |
+| 4 | Older brother "Donates" clothes to younger siblings when they don't fit. | Literally just hands them to the second oldest of the siblings. | Because it gets encouraged by parents, saves money, clothes work and it is very convenient. | Older siblings with the youngest ones. |
+
+
 ## 🚗 Carpooling
 * Juan Diego Interview   
 
