@@ -51,8 +51,7 @@
 ## 👕 Clothing Reuse
 
 ## 🚗 Carpooling
-<img width="1200" height="780" alt="Carpooling_Journey_Map" src="https://github.com/user-attachments/assets/3a5834f5-e886-4703-acdc-f732a68e7615" />
-
+<img alt="Carpooling_Journey_Map" src="https://github.com/user-attachments/assets/3a5834f5-e886-4703-acdc-f732a68e7615" style="max-width: 100%; height: auto;"/>
 ---
 
 # 6️⃣ Brainstorming & Solution 
