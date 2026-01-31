@@ -83,7 +83,7 @@ Situation | What | How | Why | Who
 
 # 5️⃣ Journey Maps
 ## 👕 Clothing Reuse
-<img alt="Carpooling_Journey_Map" src="https://github.com/user-attachments/assets/3a5834f5-e886-4703-acdc-f732a68e7615" style="max-width: 100%; height: auto;"/>
+<img alt="Carpooling_Journey_Map" src="https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/JourneyMap/Clothing_Reuse_Jounery_Map.png?raw=true" style="max-width: 100%; height: auto;"/>
 
 ## 🚗 Carpooling
 <img alt="Carpooling_Journey_Map" src="https://github.com/user-attachments/assets/3a5834f5-e886-4703-acdc-f732a68e7615" style="max-width: 100%; height: auto;"/>
