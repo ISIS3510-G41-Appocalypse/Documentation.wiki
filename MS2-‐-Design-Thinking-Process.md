@@ -17,14 +17,14 @@
 
 # 3️⃣ Interview Evidence
 ## 👕 Clothing Reuse
-* 🎙️ [Interview Summary]()
+* 🎙️ [Interview Summary](https://github.com/user-attachments/assets/33cc5943-d528-4acf-b9d9-45abe5c63e41)
 * 🎧 [Andres Full Interview](https://github.com/user-attachments/assets/87d09deb-cb23-4d40-8142-c18f70dfed21)
 * 🎧 [Alejandro Full Interview](https://github.com/user-attachments/assets/d47ca3ba-3b5c-4109-bff4-3a863a9b9575)
 * 🎧 [Alison Full Interview](https://github.com/user-attachments/assets/93ac3f5a-82e0-4477-a2b0-3219433a783e)
 * 🎧 [Luis Full Interview](https://github.com/user-attachments/assets/82198b60-a4a3-47fc-9e43-8dedb097a10e)
 
 ## 🚗 Carpooling
-* 🎙️ [Interview Summary]()
+* 🎙️ [Interview Summary](https://github.com/user-attachments/assets/51e53a71-c9ee-48e8-b6f9-16325f96f651)
 * 🎧 [Juan Diego Full Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
 * 🎧 [Juan Pablo Full Interview](https://github.com/user-attachments/assets/6660c1d7-e726-40b8-95be-331956d633fd)
 
@@ -32,6 +32,7 @@
 
 # 4️⃣ Observed Situations
 ## 👕 Clothing Reuse
+
 * Andres Interview
 
 Situation | What | How | Why | Who
