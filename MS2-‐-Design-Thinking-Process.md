@@ -97,6 +97,11 @@ https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhV
 
 *   **Selected Solution:** [Describe the final idea].
 
+1. Marketplace for used clothes: 
+2. Centralized Donation and Reuse Platform
+3. 
+
+
 ---
 
 # 7️⃣ Solution Prototype 
