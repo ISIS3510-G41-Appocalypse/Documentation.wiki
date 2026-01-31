@@ -91,7 +91,10 @@ Situation | What | How | Why | Who
 ---
 
 # 6️⃣ Brainstorming & Solution 
-**Process:** [Describe the procedure followed to derive the solution].
+**Process:** We Used the Miro App to implement a voting system to both propose ideas (Post-its) and vote for them with the same link. The following link allows you to see the result of said brainstorming session. 
+
+https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhVN1Q5Q1g3NTVYUUdxRXhDdjlqTnE4VFBibWZDNGlmaEsybGNoU29IQnN3RDRwby9iVlMyRm5KdGxBK3ROb2hTNnpwelFiek1CUmdqSnNIOXN3ZVhXdmMvanVyczRzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=964365864261
+
 *   **Selected Solution:** [Describe the final idea].
 
 ---
