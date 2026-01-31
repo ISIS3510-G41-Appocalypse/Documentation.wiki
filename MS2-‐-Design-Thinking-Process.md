@@ -100,6 +100,8 @@ Situation | What | How | Why | Who
 ---
 
 # 6️⃣ Brainstorming & Solution 
+## 👕 Clothing Reuse
+## 🚗 Carpooling
 **Process:** We Used the Miro App to implement a voting system to both propose ideas (Post-its) and vote for them with the same link. The following link allows you to see the result of said brainstorming session. 
 
 [Brainstorming Whiteboard](https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhVN1Q5Q1g3NTVYUUdxRXhDdjlqTnE4VFBibWZDNGlmaEsybGNoU29IQnN3RDRwby9iVlMyRm5KdGxBK3ROb2hTNnpwelFiek1CUmdqSnNIOXN3ZVhXdmMvanVyczRzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=964365864261)
@@ -110,19 +112,14 @@ Situation | What | How | Why | Who
 2. Centralized Donation and Reuse Platform
 3. Offer Well Known Brands at Low Prices (Ross business model)
 
-
 ---
 
 # 7️⃣ Solution Prototype 
-*Everyone contributed to this process.*
-📺 **[Watch Prototype Video Here](LINK_TO_VIDEO_HERE)**
-
-## 👕 Clothing Reuse Prototype
-
+## 👕 Clothing Reuse
 <img width="292" height="496" alt="f1" src="https://github.com/user-attachments/assets/18c60532-1f3b-45f1-a40c-17c6d87ac9d1" />
 
 <img width="293" height="494" alt="f2" src="https://github.com/user-attachments/assets/d7e04d43-53c2-4f64-bb99-5376bfa8ad60" />
 
 <img width="288" height="484" alt="f3" src="https://github.com/user-attachments/assets/47dcb9ad-a25f-4f7d-9c78-573ac12a2b55" />
 
-## 🚗 Carpooling Prototype
+## 🚗 Carpooling 
