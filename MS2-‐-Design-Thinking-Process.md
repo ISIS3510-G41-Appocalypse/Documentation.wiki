@@ -79,7 +79,14 @@ Situation | What | How | Why | Who
 | 4 | The user searches for a Wheels ride in a crowded WhatsApp group. | She scrolls through many messages and tries to identify which Wheels fits her schedule. | The high volume of messages makes it difficult to see if a ride is still available or already full. | A regular Wheels user navigating group-based coordination. |
 
 * Juan Pablo Interview
----
+
+| Situation | What | How | Why | Who |
+|------------|------|------|------|------|
+| 1 | Driver posts a ride in the WhatsApp group and people answer by private chat to reserve a seat. | Coordination is manual and conversational. Times and meeting points are negotiated one by one. Driver is flexible and waits 10–15 minutes. | Because the system works only with chat messages and personal agreements, not with a structured booking tool. | Frequent student driver from Cota with long commute and regular Wheels users. |
+| 2 | Some passengers ask for a seat and then stop replying or cancel without notice. | Driver feels annoyed and must send reminder messages 1–2 hours before. Sometimes he loses the seat and the expected money. | Because there is no confirmation system and communication depends only on message replies. | New or less experienced passengers and the driver organizing the trip. |
+| 3 | During pickup, the driver must coordinate many small details like arrival time and meeting points. | Driver asks passengers to warn before arrival and keeps mental notes of each pickup point. It requires attention and memory. | Because there is no shared tracking or centralized trip information — everything is handled in chat. | Driver managing multiple passengers at different pickup spots. |
+| 4 | Driver allows delayed payments but has trouble remembering who already paid. | Payment is based on trust, but tracking debts is confusing and manual. | Because there is no payment record or tracking system inside the current Wheels WhatsApp process. | Trusted student community and frequent passengers who pay later. |
+
 
 # 5️⃣ Journey Maps
 ## 👕 Clothing Reuse
