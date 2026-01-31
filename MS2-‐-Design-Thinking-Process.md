@@ -19,7 +19,11 @@
 * 🎧 [Andres Full Interview](https://github.com/user-attachments/assets/87d09deb-cb23-4d40-8142-c18f70dfed21)
 * 🎧 [Alejandro Full Interview](https://github.com/user-attachments/assets/d47ca3ba-3b5c-4109-bff4-3a863a9b9575)
 * 🎧 [Alison Full Interview]()
-* 🎧 [Luis Full Interview]()
+* 🎧 [Luis Full Interview](
+
+https://github.com/user-attachments/assets/82198b60-a4a3-47fc-9e43-8dedb097a10e
+
+)
 
 ## 🚗 Carpooling
 * 🎙️ [Interview Summary](https://github.com/user-attachments/assets/da65bad8-dfc6-48f1-88db-6e0625bae08d)
