@@ -3,6 +3,7 @@
 * Los Andes Carpooling System
 * Food Waste in Bogotá  
 * Los Andes Parking Management
+
 ---
 
 # 2️⃣ Interview Structure
@@ -11,6 +12,7 @@
 
 ## 🚗 Carpooling
 * [Interview Guide](https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/Interview/Carpooling_Interview_Guide.pdf)
+
 ---
 
 # 3️⃣ Interview Evidence
@@ -18,13 +20,14 @@
 * 🎙️ [Interview Summary]()
 * 🎧 [Andres Full Interview](https://github.com/user-attachments/assets/87d09deb-cb23-4d40-8142-c18f70dfed21)
 * 🎧 [Alejandro Full Interview](https://github.com/user-attachments/assets/d47ca3ba-3b5c-4109-bff4-3a863a9b9575)
-* 🎧 [Alison Full Interview]()
+* 🎧 [Alison Full Interview](https://github.com/user-attachments/assets/93ac3f5a-82e0-4477-a2b0-3219433a783e)
 * 🎧 [Luis Full Interview](https://github.com/user-attachments/assets/82198b60-a4a3-47fc-9e43-8dedb097a10e)
 
 ## 🚗 Carpooling
-* 🎙️ [Interview Summary](https://github.com/user-attachments/assets/da65bad8-dfc6-48f1-88db-6e0625bae08d)
+* 🎙️ [Interview Summary]()
 * 🎧 [Juan Diego Full Interview](https://github.com/user-attachments/assets/1d7f08de-f3dc-4666-93e6-2e9a6b4ccc83)
 * 🎧 [Juan Pablo Full Interview](https://github.com/user-attachments/assets/6660c1d7-e726-40b8-95be-331956d633fd)
+
 ---
 
 # 4️⃣ Observed Situations
@@ -49,18 +52,16 @@ Situation | What | How | Why | Who
  
 * Alison Interview 
 
-| Situation | What? | How? | Why? | Who? |
+| Situation | What | How | Why | Who |
 |----------|-------|------|------|------|
 | 1 | The user is organizing her closet and identifying clothes she no longer uses. | She does it calmly and thoughtfully, reflecting on how often she uses each item and separating them carefully. | She wants to keep her closet organized and avoid unnecessary clutter while giving clothes a better purpose. | Young woman, 21 years old, organized, conscious about consumption. |
 | 2 | The user gives clothes she no longer uses to her sisters or donates them to people in need. | She behaves generously and empathetically, prioritizing family first and then people who may need the clothes more. | She believes this is the best way to reuse clothing, avoid waste, and ensure garments are still useful to others. | Young adult woman with strong family values and social awareness. |
 | 3 | The user avoids selling her used clothes. | She shows disinterest and slight laziness toward the process, describing it as inconvenient. | She perceives selling as time-consuming and prefers simpler alternatives like gifting or donating. | Convenience-oriented young woman. |
 | 4 | The user is willing to sell clothes if an organization manages the process. | She responds openly and positively, showing flexibility and interest. | Removing logistical barriers would make selling effortless and worthwhile. | Potential user of second-hand platforms or assisted resale services. |
-| 5 | The user expresses interest in buying second-hand clothing. | She speaks confidently and without discomfort or shame. | She values functionality, versatility, and savings over trends or social perception. | Budget-conscious and environmentally aware young consumer. |
-| 6 | The user reacts positively to buying clothes at much lower prices than others. | She feels satisfied and pleased with paying less. | She associates low prices with smart decisions and savings rather than social status. | Value-driven buyer, unconcerned with price perception. |
 
 * Luis Interview 
 
-| **Situation** | **What** | **How** | **Why** | **Who** |
+| Situation | What | How | Why | Who |
 |--------------|---------|--------|--------|--------|
 | 1 | The user is gathering clothes to give out and finds a piece with sentimental value, so decides against it. | Looking around the back of the closet or shelves she usually doesn’t check. | Because she feels her closet gets cluttered and would like to make space, but she would feel terrible of giving out a gift from a loved one. | Engineer that values family gifts even if they never get used |
 | 2 | The user is commuting towards an organization that takes care of the donation process. | Gets driven by her husband that helps her with the bags of clothes she might have. Drops off the clothes and leaves. | Because she doesn't like driving, feels confident of the people in the organization. | Housemaid that values service towards community and finds a convenient donating procedure. |
@@ -87,10 +88,11 @@ Situation | What | How | Why | Who
 | 3 | During pickup, the driver must coordinate many small details like arrival time and meeting points. | Driver asks passengers to warn before arrival and keeps mental notes of each pickup point. It requires attention and memory. | Because there is no shared tracking or centralized trip information. It all depends on the chat. | He manages multiple passengers at different pickup spots. |
 | 4 | The driver allows delayed payments but has trouble remembering who already paid. | Payment is based on trust, but tracking debts is confusing at some point. | Because there is no payment record inside the current Wheels WhatsApp process. | Trusted student community and frequent passengers who pay later. |
 
+---
 
 # 5️⃣ Journey Maps
 ## 👕 Clothing Reuse
-<img alt="Carpooling_Journey_Map" src="https://github.com/ISIS3510-G41-Appocalypse/Documentation/blob/main/MS2/JourneyMap/Clothing_Reuse_Jounery_Map.png?raw=true" style="max-width: 100%; height: auto;"/>
+<img alt="Carpooling_Journey_Map" src="https://github.com/user-attachments/assets/15874ba6-7d8c-4a28-8192-4d2d8f0133ce" style="max-width: 100%; height: auto;"/>
 
 ## 🚗 Carpooling
 <img alt="Carpooling_Journey_Map" src="https://github.com/user-attachments/assets/3a5834f5-e886-4703-acdc-f732a68e7615" style="max-width: 100%; height: auto;"/>
