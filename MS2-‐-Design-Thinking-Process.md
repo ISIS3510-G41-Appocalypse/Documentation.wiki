@@ -101,25 +101,29 @@ Situation | What | How | Why | Who
 ---
 
 # 6️⃣ Brainstorming & Solution 
-**Process:** We Used the Miro App to implement a voting system to both propose ideas (Post-its) and vote for them with the same link. The following link allows you to see the result of said brainstorming session.
-
-[Brainstorming Whiteboard](https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhVN1Q5Q1g3NTVYUUdxRXhDdjlqTnE4VFBibWZDNGlmaEsybGNoU29IQnN3RDRwby9iVlMyRm5KdGxBK3ROb2hTNnpwelFiek1CUmdqSnNIOXN3ZVhXdmMvanVyczRzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=964365864261)
+[Unified Brainstorming Whiteboard](https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhVN1Q5Q1g3NTVYUUdxRXhDdjlqTnE4VFBibWZDNGlmaEsybGNoU29IQnN3RDRwby9iVlMyRm5KdGxBK3ROb2hTNnpwelFiek1CUmdqSnNIOXN3ZVhXdmMvanVyczRzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=964365864261)
 
 ## 👕 Clothing Reuse
 <img alt="Clothing_Reuse_Brainstorming" src="https://github.com/user-attachments/assets/b312100d-ca93-4292-81ec-40af97903410" style="max-width: 100%; height: auto;"/>
 
-* **Selected Solution:
-
-1. Marketplace for used clothes: 
-2. Centralized Donation and Reuse Platform
-3. Offer Well Known Brands at Low Prices (Ross business model)
+**Selected Solutions**:  
+- **Marketplace for Used Clothes**: A platform where individuals can buy and sell gently used clothing.  
+- **Centralized Donation and Reuse Platform**: Connecting donors with recipients or organizations in need.  
+- **Affordable Well-Known Brands**: Offer branded clothing at low prices, following a similar model to stores like Ross.
 
 ## 🚗 Carpooling
 <img alt="Clothing_Reuse_Brainstorming" src="https://github.com/user-attachments/assets/ec550ed0-e1d5-41c6-9ed2-7766b6ce6860" style="max-width: 100%; height: auto;"/>
  
+**Selected Solutions**:  
+- **Instant Ride Selection & Confirmation**: Quickly select available rides and confirm your spot with one click.  
+- **Strategic Pickup Points**: Predefined, optimized pickup locations for easier coordination.  
+- **Live Tracking**: Track the driver’s location and ETA in real-time, ensuring better planning and reducing uncertainty.  
+- **Automated Payment System**: Pay directly through the app after the ride, minimizing time and confusion.  
 ---
 
 # 7️⃣ Solution Prototype 
 ## 👕 Clothing Reuse
+* [Prototype Video](https://github.com/user-attachments/assets/f165349b-f89d-41aa-8906-87595f3ee642)
 
 ## 🚗 Carpooling 
+* [Prototype Video](https://github.com/user-attachments/assets/1a9f2b86-98c1-4746-8c8d-5b33c7f5f0c5)
