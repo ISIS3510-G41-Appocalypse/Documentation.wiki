@@ -120,10 +120,5 @@ Situation | What | How | Why | Who
 
 # 7️⃣ Solution Prototype 
 ## 👕 Clothing Reuse
-<img width="292" height="496" alt="f1" src="https://github.com/user-attachments/assets/18c60532-1f3b-45f1-a40c-17c6d87ac9d1" />
-
-<img width="293" height="494" alt="f2" src="https://github.com/user-attachments/assets/d7e04d43-53c2-4f64-bb99-5376bfa8ad60" />
-
-<img width="288" height="484" alt="f3" src="https://github.com/user-attachments/assets/47dcb9ad-a25f-4f7d-9c78-573ac12a2b55" />
 
 ## 🚗 Carpooling 
