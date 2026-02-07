@@ -22,6 +22,11 @@
 <img alt="Carpooling_Brainstorming" src="https://github.com/user-attachments/assets/dbdd2084-30a2-429e-be6e-201099da715c" style="max-width: 100%; height: auto;"/>
 
 ## 🧠 Decision Process
+1. **Empathize with users:** The team analyzed all insights and information gathered to understand the main pain points of potential users.
+2. **Divergence:** Each team member generated as many ideas as possible, without judging or filtering them.
+3. **Convergence:** Every participant received three votes and could assign them to any ideas they considered most valuable.
+4. **Categorize the ideas:** The selected ideas were grouped into the following categories: Rational Choice, Most Likely to Delight, The Darling, The Long Shot  
+5. **Select the idea:** One final idea was selected by combining the most relevant elements from the chosen categories.
 
 ---
 
