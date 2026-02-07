@@ -1,4 +1,4 @@
-# 1️⃣ Brainstorming & Decision Process
+# 1️⃣ Brainstorming
 
 [Unified Brainstorming Whiteboard](https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhVN1Q5Q1g3NTVYUUdxRXhDdjlqTnE4VFBibWZDNGlmaEsybGNoU29IQnN3RDRwby9iVlMyRm5KdGxBK3ROb2hTNnpwelFiek1CUmdqSnNIOXN3ZVhXdmMvanVyczRzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=964365864261)
 
@@ -7,6 +7,8 @@
 
 ## 🚗 Carpooling
 <img alt="Clothing_Reuse_Brainstorming" src="https://github.com/user-attachments/assets/ec550ed0-e1d5-41c6-9ed2-7766b6ce6860" style="max-width: 100%; height: auto;"/>
+
+## 🧠 Decision Process
 
 ---
 
