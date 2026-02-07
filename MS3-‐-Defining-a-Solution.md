@@ -46,6 +46,9 @@
 
 ## 🚗 Carpooling
 - Empathy Map 1
+<img alt="Carpooling_Empathy_Map" src="https://github.com/user-attachments/assets/c385836c-feab-41bc-be9c-05592f64eec7" style="max-width: 100%; height: auto;"/>
+
+- Empathy Map 2
 <img alt="Carpooling_Empathy_Map" src="https://github.com/user-attachments/assets/649d51a9-cb33-44dd-8703-6e38680271b9" style="max-width: 100%; height: auto;"/>
 
 ---
