@@ -50,7 +50,7 @@
 
 ---
 
-# 3️⃣ Personas
+# 3️⃣ Persona Profiles
 ## 👕 Clothing Reuse
 - Persona 1
 <img alt="Clothing_Reuse_Persona" src="https://github.com/user-attachments/assets/3570d67f-9c1e-4aee-b83a-da44cff268ef" style="max-width: 100%; height: auto;"/>
