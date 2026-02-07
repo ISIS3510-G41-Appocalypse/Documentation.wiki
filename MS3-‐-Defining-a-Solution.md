@@ -1,12 +1,25 @@
 # 1️⃣ Brainstorming
+- Iteration 1
 
-[Unified Brainstorming Whiteboard](https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhVN1Q5Q1g3NTVYUUdxRXhDdjlqTnE4VFBibWZDNGlmaEsybGNoU29IQnN3RDRwby9iVlMyRm5KdGxBK3ROb2hTNnpwelFiek1CUmdqSnNIOXN3ZVhXdmMvanVyczRzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=964365864261)
+[Brainstorming Whiteboard](https://miro.com/welcomeonboard/RlozbXBYdEdsLysrdTRLdldKNXZRcVNuSnVCOTVhdDV1OEhVN1Q5Q1g3NTVYUUdxRXhDdjlqTnE4VFBibWZDNGlmaEsybGNoU29IQnN3RDRwby9iVlMyRm5KdGxBK3ROb2hTNnpwelFiek1CUmdqSnNIOXN3ZVhXdmMvanVyczRzVXVvMm53MW9OWFg5bkJoVXZxdFhRPT0hdjE=?share_link_id=964365864261)
+
+- Iteration 2
+
+[Brainstorming Whiteboard](https://miro.com/welcomeonboard/ZUhLUFFGWW1RVlg5YmdwalVLdDM2WVlkSHhNQ1dFbDRuaDNDT3hVS2cwcU13M0E3MHorTm5tVDZiOXcrODE1L3RxblcyOEpTZCtHYVZvdUg3eWJNamE5cUk0cUhWSGNCZlBYNSt4SUJETzlQTDJxRFBIR01yQm8xd2h1T0Y0djB0R2lncW1vRmFBVnlLcVJzTmdFdlNRPT0hdjE=?share_link_id=607262340122)
 
 ## 👕 Clothing Reuse
+- Iteration 1
 <img alt="Clothing_Reuse_Brainstorming" src="https://github.com/user-attachments/assets/b312100d-ca93-4292-81ec-40af97903410" style="max-width: 100%; height: auto;"/>
 
+- Iteration 2
+<img alt="Clothing_Reuse_Brainstorming" src="https://github.com/user-attachments/assets/ebd9e149-2f5c-4484-a3c3-03cda118cc1f" style="max-width: 100%; height: auto;"/>
+
 ## 🚗 Carpooling
-<img alt="Clothing_Reuse_Brainstorming" src="https://github.com/user-attachments/assets/ec550ed0-e1d5-41c6-9ed2-7766b6ce6860" style="max-width: 100%; height: auto;"/>
+- Iteration 1
+<img alt="Carpooling_Brainstorming" src="https://github.com/user-attachments/assets/ec550ed0-e1d5-41c6-9ed2-7766b6ce6860" style="max-width: 100%; height: auto;"/>
+
+- Iteration 2
+<img alt="Carpooling_Brainstorming" src="https://github.com/user-attachments/assets/dbdd2084-30a2-429e-be6e-201099da715c" style="max-width: 100%; height: auto;"/>
 
 ## 🧠 Decision Process
 
