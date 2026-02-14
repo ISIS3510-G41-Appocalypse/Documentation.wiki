@@ -14,8 +14,6 @@ This persona represents a Wheels passenger analyzed from an analytic perspective
 ---
 
 # 3️⃣ Problems Alternative Solutions
-## Improvements
-
 | Problem | Alternative | Solution |
 |----------|-------------|----------|
 | Students currently coordinate rides through WhatsApp groups, leading to slow responses, repeated questions like “Do you have space?”, and uncertainty about availability. | Users send messages manually and wait for the driver to confirm seat availability. | A structured reservation system where only Wheels with available seats are displayed, allowing instant booking without back-and-forth messaging. |
