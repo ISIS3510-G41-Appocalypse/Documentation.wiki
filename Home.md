@@ -11,6 +11,8 @@
 ---
 
 # 📑 Sprint Deliverables
+## Sprint 1
+- [**Sprint 1 - Solution Context and Design**]()
 - [**MS2 - Design Thinking Process**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS2-%E2%80%90-Design-Thinking-Process)
 - [**MS3 - Defining a Solution**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS3-%E2%80%90-Defining-a-Solution)
 - [**MS4 - Detailed Description**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS4-%E2%80%90-Detailed-Description)
