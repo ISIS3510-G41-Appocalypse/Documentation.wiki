@@ -65,7 +65,6 @@ For drivers, we simplify seat management and payment verification. For passenger
 
 <p align="center"><em>Haz clic en la imagen para verla en tamaño completo.</em></p>
 
-
 ---
 
 # 4️⃣ Persona Profiles
