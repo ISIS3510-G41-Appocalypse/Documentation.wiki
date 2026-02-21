@@ -1,3 +1,14 @@
+> [!NOTE]    
+> It is important to clarify that in MS2, MS3, and MS4 the Wiki history shows changes primarily made by Juan Diego Rodríguez. This was due to a prior team agreement: all artifacts, descriptions, paragraphs, and documentation were collaboratively produced by the entire team and shared through our WhatsApp group, and Juan Diego consolidated and uploaded the final versions to the Wiki to maintain consistency in formatting and structure.  
+>  
+> However, this does **not** mean that the work was done individually. On the contrary, all deliverables were developed collaboratively and distributed equitably among team members. In this latest dfinal derivable sprint, we adjusted our workflow so that each team member uploaded the artifacts, descriptions, paragraphs, and documentation corresponding to their assigned tasks directly, ensuring clearer traceability of individual contributions.  
+>  
+> The equitable distribution of work can be clearly evidenced in our Kanban board, where all tasks were assigned and tracked per team member 
+>  
+> 🔗 [Sprint 1 - Kanban Bord](https://github.com/orgs/ISIS3510-G41-Appocalypse/projects/1)  
+>  
+> The board reflects task ownership, progress, and completion status, demonstrating that responsibilities were managed in a balanced and transparent manner throughout the sprint.
+
 # 1️⃣ Selected Application Overview
 ## 📌 Selected Problem
 The current Wheels coordination process relies on WhatsApp group chats, where drivers and passengers organize rides through informal message exchanges. Seat reservations are handled through repeated confirmations in the chat, which often leads to confusion when multiple users request spots simultaneously. Drivers must manually keep track of available seats, and passengers may feel unsure whether their reservation has been properly acknowledged, especially when responses overlap or arrive late.
