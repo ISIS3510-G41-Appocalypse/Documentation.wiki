@@ -177,3 +177,7 @@ As a team, we developed a prototype of our app’s interface with its core funct
 - When a trip begins, it would be a good idea to offer a button that integrates Waze into the app by calculating the route, mainly considering the start point, the end point, and the meeting points.
 - A user should be able to appeal a rating after a trip.
 - The home screen that shows the available Wheels should separate, using different colors, the options for trips to the university and trips from the university to other destinations.
+
+# 1️⃣1️⃣ Video of the ethical components
+
+[Ethics component](url)
