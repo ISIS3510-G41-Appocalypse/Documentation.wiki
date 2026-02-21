@@ -258,4 +258,4 @@ As a team, we developed a prototype of our app’s interface with its core funct
 - The home screen that shows the available Wheels should separate, using different colors, the options for trips to the university and trips from the university to other destinations.
 
 # ⏸️ Ethical Reflection Component  
-[Ethical Reflection Video]()
+[Ethical Reflection Video](https://youtu.be/7dSyL2dMJeQ)
