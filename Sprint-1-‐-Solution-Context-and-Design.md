@@ -243,10 +243,10 @@ For drivers, we simplify seat management and payment verification. For passenger
 
 # 🔟 User Interface Design
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/3d46ff4b-fd77-4647-8601-1f5138c6d0fb" target="_blank">
+  <a href="https://github.com/user-attachments/assets/4948ab05-b975-4bdc-a7b3-aac233e3f3c4" target="_blank">
     <img 
       alt="Carpooling Persona" 
-      src="https://github.com/user-attachments/assets/3d46ff4b-fd77-4647-8601-1f5138c6d0fb" 
+      src="https://github.com/user-attachments/assets/4948ab05-b975-4bdc-a7b3-aac233e3f3c4" 
       style="max-width: 100%; height: auto;"
     />
   </a>
