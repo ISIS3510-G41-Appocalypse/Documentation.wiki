@@ -212,7 +212,7 @@ For drivers, we simplify seat management and payment verification. For passenger
 
 ---
 
-# 🔟 User Interface Design Feedback
+# 🔟 User Interface Design
 <p align="center">
   <a href="https://github.com/user-attachments/assets/3d46ff4b-fd77-4647-8601-1f5138c6d0fb" target="_blank">
     <img 
@@ -224,6 +224,7 @@ For drivers, we simplify seat management and payment verification. For passenger
 </p>
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
+## 💬 Feedback
 As a team, we developed a prototype of our app’s interface with its core functionalities. To create the prototype, we used Google Stitch and Material Design (from Android) as the design system. We received feedback from our professor and two different groups. Below is a summary of the feedback received.
 - The app’s name should be displayed on the home screen.
 - The Wheels offers shown on the riders’ offer screen should be prioritized according to the nearest available Wheels for the user.
