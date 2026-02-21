@@ -52,7 +52,8 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 3️⃣ Context Canvas
-<img alt="Clothing_Reuse_Brainstorming" src="https://github.com/user-attachments/assets/5f5d91bd-1ebc-4a32-bfbb-9267cf0baf18" style="max-width: 100%; height: auto;"/>
+<img width="2347" height="1265" alt="Context Canvas" src="https://github.com/user-attachments/assets/73efacbc-5559-400b-aa62-a067f94895d5" />
+
 
 ---
 
