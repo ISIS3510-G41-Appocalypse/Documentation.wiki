@@ -1,23 +1,35 @@
 # 1️⃣ Selected Application Overview
 ## 📌 Selected Problem
-The current Wheels coordination system relies on WhatsApp group chats, where passengers and drivers manage rides through unstructured conversations. This generates uncertainty regarding availability, arrival times, pickup coordination, and payments. Passengers must scroll through multiple messages, wait for responses, and manually track confirmations, which increases the risk of delays, miscommunication, and last-minute cancellations. Additionally, there is no centralized system to monitor waiting times, driver reliability, or outstanding payments, making the process inefficient and difficult to manage.
+The current Wheels coordination process relies on WhatsApp group chats, where drivers and passengers organize rides through informal message exchanges. Seat reservations are handled through repeated confirmations in the chat, which often leads to confusion when multiple users request spots simultaneously. Drivers must manually keep track of available seats, and passengers may feel unsure whether their reservation has been properly acknowledged, especially when responses overlap or arrive late.
+
+Ride information is communicated across scattered messages, including departure time, route details, pickup points, and vehicle identification. As several conversations occur at the same time, users must search through long threads to gather the necessary details for a single trip. This increases the likelihood of misunderstandings and forces both drivers and passengers to repeatedly clarify logistical information.
+
+Arrival coordination also becomes difficult when participants depend solely on text updates. Passengers may wait without precise knowledge of the driver’s location, while drivers attempt to confirm whether everyone has arrived at the meeting point before departure. These situations frequently affect punctuality and create tension during the pickup process.
+
+Payment arrangements are completed through individual transfers that require manual confirmation. Drivers must verify each payment and address situations in which a passenger cancels at the last minute or fails to show up. In such cases, unused seats represent a direct cost for drivers, which can generate frustration and strain relationships between participants.
+
+User reliability and behavior are informally perceived through personal experience rather than consistent evaluation. When delays, cancellations, or payment issues occur repeatedly, participants may lose confidence in the coordination process, making them hesitant to depend on it for regular transportation.
 
 ## 💡 Proposed Solution
-The proposed solution is a structured digital carpooling platform that replaces chat-based coordination with a reservation system. Users can browse available rides with open seats, select a pickup point, confirm instantly, and access predefined ride information such as departure time, route, vehicle details, and payment information. The platform integrates real-time GPS tracking, digital payments with balance control, cancellation penalties, and a rating system to promote accountability. This solution improves transparency, reduces uncertainty, and makes ride coordination more efficient and reliable.
+The proposed solution consists of a structured digital platform designed to replace the current chat-based coordination model with an on-demand reservation system. Its primary objective is to allow users to browse available rides, select one that fits their schedule and location, and confirm their seat instantly without back-and-forth messaging. Only rides with available capacity are displayed, ensuring clarity and reducing uncertainty during the selection process.
+
+Once a ride is selected, all relevant information is presented in a predefined and centralized format, including departure time, route, driver details, vehicle identification (such as license plate), and payment information. This structured presentation eliminates fragmented communication and enables users to make quick and informed decisions. Additionally, passengers can choose from designated pickup points aligned with the driver’s route, improving coordination and operational efficiency for both parties.
+
+The platform integrates real-time GPS tracking for drivers and passengers, allowing users to monitor the vehicle’s location, estimated time of arrival, and ride status. This functionality enhances punctuality by improving synchronization at pickup points and reducing uncertainty during waiting times.
+
+To address payment and accountability challenges, the system includes an integrated digital payment mechanism that automatically records transactions at the end of each ride. It also manages outstanding balances and applies penalties for last-minute cancellations or no-shows, ensuring fairness and reducing friction between participants.
+
+Finally, a rating system enables users to evaluate both drivers and passengers based on punctuality, reliability, and overall behavior. This mechanism strengthens trust within the community and encourages responsible participation, transforming the coordination process into a more transparent, efficient, and dependable experience.
 
 ## 💰 Revenue Model
-(How the application will generate income)
+- **Native Advertisements:** The platform will generate income through non-invasive native advertisements that integrate organically within the interface. These placements will maintain a clean and seamless user experience while allowing brands to connect with users in a contextual and subtle way.
 
-Native Ad - revenue
-Data Monetization
-
-We want to make non invasve ad spots that function organically with the interface so we can mantain a clean and free experience to the user. On the other hand we believe that maketers could give use to consumers transport habits specially for student and similar purchasing personas. 
-
+- **Data Monetization:** The platform will leverage aggregated and anonymized transportation behavior insights. This data can provide value to marketers targeting student and commuter segments, while maintaining user privacy and responsible data practices.
 
 ## ⭐ Value Proposition
-(Why the solution creates value and for whom)
+We offer a seamless carpooling logistics experience that transforms chaotic group chat coordination into a smooth and structured process. Through clear ride selection, real-time tracking, and integrated payments, we remove confusion and reduce stress for both drivers and passengers.
 
-We offer seamless carpooling logistics experience. Smoother communication, automatiziced bookeeping no hassle providing comfort for drivers and passengers. Your ride no stress 
+For drivers, we simplify seat management and payment verification. For passengers, we provide clarity, punctuality, and confidence when booking and attending rides. Your ride, no stress.
 
 ---
 
