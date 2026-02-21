@@ -91,6 +91,16 @@ For drivers, we simplify seat management and payment verification. For passenger
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 🏢 Administrative Persona
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/fd8a58a6-138f-4a86-a671-824fcf431c7c" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/fd8a58a6-138f-4a86-a671-824fcf431c7c" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 💻 Developer Persona 
 
