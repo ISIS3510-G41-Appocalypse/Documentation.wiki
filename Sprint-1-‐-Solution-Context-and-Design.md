@@ -84,6 +84,10 @@ For drivers, we simplify seat management and payment verification. For passenger
 ## 🧩 Gabriela Empathy Map
 <img alt="Carpooling_Empathy_Map" src="https://github.com/user-attachments/assets/c385836c-feab-41bc-be9c-05592f64eec7" style="max-width: 100%; height: auto;"/>
 
+## 🧩 Martin Empathy Map
+<img alt="Martin_Empathy_Map" src="https://github.com/user-attachments/assets/13539eb3-d144-4da1-b234-b6ea9ae2906f" style="max-width: 100%; height: auto; />
+
+
 ---
 
 # 6️⃣ Business Questions
