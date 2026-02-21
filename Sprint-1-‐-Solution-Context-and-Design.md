@@ -106,7 +106,17 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 7️⃣ Visualization Data Map
-<img alt="Visualization Data Map" src="https://github.com/user-attachments/assets/3f62e37b-de56-45bb-97ec-0ff7d2578f8d" style="max-width: 100%; height: auto;" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/3f62e37b-de56-45bb-97ec-0ff7d2578f8d" target="_blank">
+    <img 
+      alt="Visualization Data Map" 
+      src="https://github.com/user-attachments/assets/3f62e37b-de56-45bb-97ec-0ff7d2578f8d" 
+      width="1100"
+    />
+  </a>
+</p>
+
+<p align="center"><em>Haz clic en la imagen para verla en tamaño completo.</em></p>
 
 ---
 
