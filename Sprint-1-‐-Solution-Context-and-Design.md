@@ -52,6 +52,7 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 3️⃣ Context Canvas
+
 <p align="center">
   <a href="https://github.com/user-attachments/assets/73efacbc-5559-400b-aa62-a067f94895d5" target="_blank">
     <img 
@@ -106,6 +107,7 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 7️⃣ Visualization Data Map
+
 <p align="center">
   <a href="https://github.com/user-attachments/assets/3f62e37b-de56-45bb-97ec-0ff7d2578f8d" target="_blank">
     <img 
