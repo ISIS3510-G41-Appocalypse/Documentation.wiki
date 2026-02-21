@@ -16,6 +16,7 @@ We want to make non invasve ad spots that function organically with the interfac
 
 ## ⭐ Value Proposition
 (Why the solution creates value and for whom)
+
 We offer seamless carpooling logistics experience. Smoother communication, automatiziced bookeeping no hassle providing comfort for drivers and passengers. Your ride no stress 
 
 ---
