@@ -144,6 +144,17 @@ For drivers, we simplify seat management and payment verification. For passenger
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 🧩 Daniel Empathy Map
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6ea961e0-c7cb-4d30-90f4-3d0f0167d551" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/6ea961e0-c7cb-4d30-90f4-3d0f0167d551" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
 
 ---
 
