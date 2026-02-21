@@ -34,58 +34,106 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 2️⃣ Problems Alternative Solutions
-| Problem | Alternative | Solution |
-|----------|-------------|----------|
-| Students currently coordinate rides through WhatsApp groups, leading to slow responses, repeated questions like “Do you have space?”, and uncertainty about availability. | Users send messages manually and wait for the driver to confirm seat availability. | A structured reservation system where only Wheels with available seats are displayed, allowing instant booking without back-and-forth messaging. |
-| If all users interact in the same space without segmentation, ride visibility becomes disorganized and inefficient. | Everyone posts in the same chat group regardless of location. | A zone-based grouping system where users are organized by geographic areas to maintain order and system scalability. |
-| Users waste time checking rides that are already full. | Drivers manually respond “No more seats” in chat. | The platform automatically hides Wheels without available capacity. |
-| Students struggle to find rides that match their departure time, proximity, or trusted people. | They scroll through long chat histories to find relevant options. | An advanced filtering system that prioritizes departure time, closest location, friends or connected users, and driver rating to facilitate faster and more relevant ride selection. |
-| Passengers often lack clear information about the driver, vehicle, route, and payment method before confirming. | They ask multiple follow-up questions manually. | A predefined ride information screen that displays departure time, driver rating, route, license plate, car details, and payment information before confirmation. |
-| Passengers and drivers waste time deciding where exactly to meet. | They negotiate pickup points manually via chat. | The driver defines the route in advance, and passengers select their pickup point from predefined strategic stops along that route. |
-| Drivers may not want certain users (e.g., low ratings) but lack structured decision control. | Drivers informally refuse in chat or accept unwillingly. | Drivers can pre-reserve seats for specific friends before publishing the Wheel and decline requests based on rating using predefined rejection messages. |
-| Passengers do not know if the driver has actually left or if they are late. | They send messages asking “Are you coming?” | A real-time GPS tracking system is activated before departure, sending automatic notifications such as when the driver has left home, when a passenger is approaching the pickup point, when the passenger has arrived, and when the first pickup is completed. |
-| Manual payment coordination creates friction and constant reminders like “Did you pay me?”. | Passengers transfer money separately using Nequi or similar apps and notify the driver manually. | An integrated digital payment system where the ride has a predefined fixed price, the amount to pay is automatically displayed, and the user only needs to click “Pay” and confirm. |
-| Users may accumulate unpaid rides without consequences. | Drivers remind passengers individually. | A debt management system that displays who you owe and who owes you and blocks new ride requests until pending payments are completed. |
-| Last-minute cancellations negatively impact both drivers and passengers. | No formal penalty exists; frustration accumulates. | A fine system applied when cancellations occur too close to departure time, ensuring accountability. |
-| Users cannot reliably evaluate whether a driver or passenger is responsible and punctual. | Rely on informal reputation. | A post-ride rating system that evaluates punctuality, reliability, and behavior, including grade sanitization mechanisms to avoid abuse and maintain fairness. |
+| # | Problem | Alternative | Solution |
+|---|----------|-------------|----------|
+| 1 | Students currently coordinate rides through WhatsApp groups, leading to slow responses, repeated questions like “Do you have space?”, and uncertainty about availability. | Users send messages manually and wait for the driver to confirm seat availability. | A structured reservation system where only Wheels with available seats are displayed, allowing instant booking without back-and-forth messaging. |
+| 2 | If all users interact in the same space without segmentation, ride visibility becomes disorganized and inefficient. | Everyone posts in the same chat group regardless of location. | A zone-based grouping system where users are organized by geographic areas to maintain order and system scalability. |
+| 3 | Users waste time checking rides that are already full. | Drivers manually respond “No more seats” in chat. | The platform automatically hides Wheels without available capacity. |
+| 4 | Students struggle to find rides that match their departure time, proximity, or trusted people. | They scroll through long chat histories to find relevant options. | An advanced filtering system that prioritizes departure time, closest location, friends or connected users, and driver rating to facilitate faster and more relevant ride selection. |
+| 5 | Passengers often lack clear information about the driver, vehicle, route, and payment method before confirming. | They ask multiple follow-up questions manually. | A predefined ride information screen that displays departure time, driver rating, route, license plate, car details, and payment information before confirmation. |
+| 6 | Passengers and drivers waste time deciding where exactly to meet. | They negotiate pickup points manually via chat. | The driver defines the route in advance, and passengers select their pickup point from predefined strategic stops along that route. |
+| 7 | Drivers may not want certain users (e.g., low ratings) but lack structured decision control. | Drivers informally refuse in chat or accept unwillingly. | Drivers can pre-reserve seats for specific friends before publishing the Wheel and decline requests based on rating using predefined rejection messages. |
+| 8 | Passengers do not know if the driver has actually left or if they are late. | They send messages asking “Are you coming?” | A real-time GPS tracking system is activated before departure, sending automatic notifications such as when the driver has left home, when a passenger is approaching the pickup point, when the passenger has arrived, and when the first pickup is completed. |
+| 9 | Manual payment coordination creates friction and constant reminders like “Did you pay me?”. | Passengers transfer money separately using Nequi or similar apps and notify the driver manually. | An integrated digital payment system where the ride has a predefined fixed price, the amount to pay is automatically displayed, and the user only needs to click “Pay” and confirm. |
+| 10 | Users may accumulate unpaid rides without consequences. | Drivers remind passengers individually. | A debt management system that displays who you owe and who owes you and blocks new ride requests until pending payments are completed. |
+| 11 | Last-minute cancellations negatively impact both drivers and passengers. | No formal penalty exists; frustration accumulates. | A fine system applied when cancellations occur too close to departure time, ensuring accountability. |
+| 12 | Users cannot reliably evaluate whether a driver or passenger is responsible and punctual. | Rely on informal reputation. | A post-ride rating system that evaluates punctuality, reliability, and behavior, including grade sanitization mechanisms to avoid abuse and maintain fairness. |
 
 ---
 
 # 3️⃣ Context Canvas
-
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/73efacbc-5559-400b-aa62-a067f94895d5" target="_blank">
+  <a href="https://github.com/user-attachments/assets/3ef25902-4afb-4e22-9cab-e5b25c28cf87" target="_blank">
     <img 
-      alt="Context Canvas - Carpooling App" 
-      src="https://github.com/user-attachments/assets/73efacbc-5559-400b-aa62-a067f94895d5" 
-      width="1100"
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/3ef25902-4afb-4e22-9cab-e5b25c28cf87" 
+      style="max-width: 100%; height: auto;"
     />
   </a>
 </p>
-
-<p align="center"><em>Haz clic en la imagen para verla en tamaño completo.</em></p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ---
 
 # 4️⃣ Persona Profiles
 ## 🚗 Driver Persona  
-<img alt="Carpooling_Persona" src="https://github.com/user-attachments/assets/d62e5bfe-6e30-4ef6-8eb1-8d5155303c09" style="max-width: 100%; height: auto;"/>
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/d62e5bfe-6e30-4ef6-8eb1-8d5155303c09" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/d62e5bfe-6e30-4ef6-8eb1-8d5155303c09" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 🎓 Passenger Persona
-<img alt="Clothing_Reuse_Persona" src="https://github.com/user-attachments/assets/21a323f3-7a64-4b84-8e42-a71dd0f92b0f" style="max-width: 100%; height: auto;"/>
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/21a323f3-7a64-4b84-8e42-a71dd0f92b0f" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/21a323f3-7a64-4b84-8e42-a71dd0f92b0f" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+## 🏢 Administrative Persona
+
+## 💻 Developer Persona 
 
 ---
 
 # 5️⃣ Empathy Maps
-## 🧩 Andrés Empathy Map
-<img alt="Carpooling_Empathy_Map" src="https://github.com/user-attachments/assets/649d51a9-cb33-44dd-8703-6e38680271b9" style="max-width: 100%; height: auto;"/>
+## 🧩 Andres Empathy Map
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/9e111e38-3523-43e1-b021-60a7fb080003" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/9e111e38-3523-43e1-b021-60a7fb080003" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 🧩 Gabriela Empathy Map
-<img alt="Carpooling_Empathy_Map" src="https://github.com/user-attachments/assets/c385836c-feab-41bc-be9c-05592f64eec7" style="max-width: 100%; height: auto;"/>
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/c385836c-feab-41bc-be9c-05592f64eec7" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/c385836c-feab-41bc-be9c-05592f64eec7" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 🧩 Martin Empathy Map
-<img alt="Martin_Empathy_Map" src="https://github.com/user-attachments/assets/13539eb3-d144-4da1-b234-b6ea9ae2906f" style="max-width: 100%; height: auto;"/>
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/13539eb3-d144-4da1-b234-b6ea9ae2906f" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/13539eb3-d144-4da1-b234-b6ea9ae2906f" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
+## 🧩 Daniel Empathy Map
 
 ---
 
@@ -110,26 +158,20 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 7️⃣ Visualization Data Map
-
 <p align="center">
   <a href="https://github.com/user-attachments/assets/3f62e37b-de56-45bb-97ec-0ff7d2578f8d" target="_blank">
     <img 
-      alt="Visualization Data Map" 
+      alt="Carpooling Persona" 
       src="https://github.com/user-attachments/assets/3f62e37b-de56-45bb-97ec-0ff7d2578f8d" 
-      width="1100"
+      style="max-width: 100%; height: auto;"
     />
   </a>
 </p>
-
-<p align="center"><em>Haz clic en la imagen para verla en tamaño completo.</em></p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ---
 
 # 8️⃣ Functional Scenarios
-(Main user interactions and core system behaviors.)
-
-
----
 | # | Functional Scenario |
 |---|---------------------|
 | 1 | As a driver I want to specify details of a trip, time and locations with few taps in the phone. I want to click on the plus icon button so that card pops up and i can specify with a drag location pin or typing in the direction details, both the start spot and the arrival place. Also i would like to specify the car details in another text box by typing it in and finally set a price with a slide bar so people can see without constantly asking me through private chats. |
@@ -149,9 +191,10 @@ For drivers, we simplify seat management and payment verification. For passenger
 | 15 | As a driver I want to talk to everyone who booked without messaging individually. Inside an offer card, I tap “Group chat” (or “Message ”). The app opens a single group thread tied to that trip instance. I can send updates (“I’m 5 min away”) and everyone receives it or receive any questions or inquiries, so i can reduce the hassle of dealing with several individual chats in other platforms . |
 | 16 | As a driver I want to terminate a trip after all passengers have paid so my interface stays uncluttered. In riders section of a trip card, once all passengers are marked Paid (after i did it manually), the offer shows a “Settle & Close Trip” button. I tap it, confirm, and the trip moves to History so I feel at ease and my active screen stays clean. |
 
+---
+
 
 # 9️⃣ Quality Scenarios
-
 | # | Scenario Name | Quality Attributes | App Status and Context | Changes in the Context | System Reaction |
 |---|---------------|-------------------|------------------------|------------------------|-----------------|
 | 1 | Restricted access to institutional users. | Security. | The application login screen is active and the system is operating under normal conditions. | A user attempts to log into the application using an email address and password. | The system verifies that the email belongs to the "uniandes.edu.co" domain and validates the credentials. Access is granted only if both conditions are satisfied; otherwise, the login attempt is denied. |
@@ -170,6 +213,17 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 🔟 User Interface Design Feedback
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/3d46ff4b-fd77-4647-8601-1f5138c6d0fb" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/3d46ff4b-fd77-4647-8601-1f5138c6d0fb" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
 As a team, we developed a prototype of our app’s interface with its core functionalities. To create the prototype, we used Google Stitch and Material Design (from Android) as the design system. We received feedback from our professor and two different groups. Below is a summary of the feedback received.
 - The app’s name should be displayed on the home screen.
 - The Wheels offers shown on the riders’ offer screen should be prioritized according to the nearest available Wheels for the user.
@@ -181,15 +235,5 @@ As a team, we developed a prototype of our app’s interface with its core funct
 - A user should be able to appeal a rating after a trip.
 - The home screen that shows the available Wheels should separate, using different colors, the options for trips to the university and trips from the university to other destinations.
 
-Finally, we present the developed prototype that was used to gather feedback.
-<div style="display: flex; gap: 10px;">
-<img width="353" height="800" alt="screen1" src="https://github.com/user-attachments/assets/4f6e6af3-9f68-4f90-acc2-bbfc46483038" />
-<img width="280" height="800" alt="screen2" src="https://github.com/user-attachments/assets/80198039-1f8c-4aa8-af24-b07fe6f2a66a" />
-<img width="353" height="800" alt="screen3" src="https://github.com/user-attachments/assets/b50a9205-dd46-427f-b78b-0c1d171c707b" />
-<img width="353" height="800" alt="screen4" src="https://github.com/user-attachments/assets/5985d345-a196-4981-8285-ec89fae34fc4" />
-<img width="353" height="800" alt="screen5" src="https://github.com/user-attachments/assets/8c2ef553-29ee-4d2e-8d34-44cedcdcdf91" />
-</div>
-
-# ⏸️ Reflection on the ethical components
-
-[Video of Ethics component](url)
+# ⏸️ Ethical Reflection Component  
+[Ethical Reflection Video]()
