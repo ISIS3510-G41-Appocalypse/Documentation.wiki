@@ -109,7 +109,14 @@ We offer seamless carpooling logistics experience. Smoother communication, autom
 
 
 # 9️⃣ Quality Scenarios
-(Quality attributes with stimulus, response, and measurable criteria.)
+
+| # | Scenario Name | Quality Attributes | App Status and Context | Changes in the Context | System Reaction |
+|---|---------------|-------------------|------------------------|------------------------|-----------------|
+| 1 | Restricted access to institutional users | Security | The application login screen is active and the system is operating under normal conditions. | A user attempts to log into the application using an email address and password. | The system verifies that the email belongs to the "uniandes.edu.co" domain and validates the credentials. Access is granted only if both conditions are satisfied; otherwise, the login attempt is denied. |
+| 2 | Simultaneous seat booking conflict | Reliability | The system is running during peak traffic hours with multiple users browsing and booking seats for the same ride. | Multiple users attempt to book the same seat at the same time. | The system processes the requests, prevents double reservations, and updates the seat availability so that the seat status is reflected to all users within 30 seconds. |
+| 3 | Real-time driver tracking | Performance | An active trip is in progress, and the passenger is viewing the driver’s location on the map under normal network conditions. | The driver’s GPS location changes while driving toward the pickup or destination point. | The system updates the driver’s position on the passenger’s map so that the displayed location is no more than 2 seconds old. |
+| 4 | Payment confirmation update | Consistency, Data Integrity | A passenger has completed a payment transaction and the payment provider has approved it. | The payment provider sends confirmation that the payment has been successfully processed. | The system updates the user’s order status to “Paid” within 5 minutes. |
+| 5 | Payment provider outage | Availability | A user is attempting to complete a payment while the system is connected to an external payment provider. | The payment provider becomes unavailable during the transaction process. | The application detects the outage and displays a clear failure state to the user within 2 seconds of detecting the problem. |
 
 ---
 
