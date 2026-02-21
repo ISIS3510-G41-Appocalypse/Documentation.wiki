@@ -92,10 +92,9 @@ For drivers, we simplify seat management and payment verification. For passenger
 
 ## 🏢 Administrative Persona
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/fd8a58a6-138f-4a86-a671-824fcf431c7c" target="_blank">
+  <a href="https://github.com/user-attachments/assets/0a5b3fe3-918d-4c5a-99c6-6aabb1968523" target="_blank">
     <img 
-      alt="Carpooling Persona" 
-      src="https://github.com/user-attachments/assets/fd8a58a6-138f-4a86-a671-824fcf431c7c" 
+      alt="ADMIN Persona drawio" src="https://github.com/user-attachments/assets/0a5b3fe3-918d-4c5a-99c6-6aabb1968523 
       style="max-width: 100%; height: auto;"
     />
   </a>
