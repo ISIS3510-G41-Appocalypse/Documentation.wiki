@@ -52,7 +52,17 @@ For drivers, we simplify seat management and payment verification. For passenger
 ---
 
 # 3️⃣ Context Canvas
-<img width="2347" height="1265" alt="Context Canvas" src="https://github.com/user-attachments/assets/73efacbc-5559-400b-aa62-a067f94895d5" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/73efacbc-5559-400b-aa62-a067f94895d5" target="_blank">
+    <img 
+      alt="Context Canvas - Carpooling App" 
+      src="https://github.com/user-attachments/assets/73efacbc-5559-400b-aa62-a067f94895d5" 
+      width="1100"
+    />
+  </a>
+</p>
+
+<p align="center"><em>Haz clic en la imagen para verla en tamaño completo.</em></p>
 
 
 ---
