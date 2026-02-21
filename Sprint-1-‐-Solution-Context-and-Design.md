@@ -8,8 +8,15 @@ The proposed solution is a structured digital carpooling platform that replaces 
 ## 💰 Revenue Model
 (How the application will generate income)
 
+Native Ad - revenue
+Data Monetization
+
+We want to make non invasve ad spots that function organically with the interface so we can mantain a clean and free experience to the user. On the other hand we believe that maketers could give use to consumers transport habits specially for student and similar purchasing personas. 
+
+
 ## ⭐ Value Proposition
 (Why the solution creates value and for whom)
+We offer seamless carpooling logistics experience. Smoother communication, automatiziced bookeeping no hassle providing comfort for drivers and passengers. Your ride no stress 
 
 ---
 
