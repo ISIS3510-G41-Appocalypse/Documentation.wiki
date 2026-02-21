@@ -90,11 +90,11 @@ For drivers, we simplify seat management and payment verification. For passenger
 </p>
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
-## 🏢 Administrative Persona
+## 🧑‍💼 Group Administrator Persona
 <p align="center">
   <a href="https://github.com/user-attachments/assets/0a5b3fe3-918d-4c5a-99c6-6aabb1968523" target="_blank">
     <img 
-      alt="Administrative Persona" 
+      alt="Administrator Persona" 
       src="https://github.com/user-attachments/assets/0a5b3fe3-918d-4c5a-99c6-6aabb1968523" 
       style="max-width: 100%; height: auto;"
     />
@@ -102,7 +102,17 @@ For drivers, we simplify seat management and payment verification. For passenger
 </p>
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
-## 💻 Developer Persona 
+## 💻 Developer Persona
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/7e5b43d3-fdbc-48f3-8fbe-4409ba10b6d4" target="_blank">
+    <img 
+      alt="Administrative Persona" 
+      src="https://github.com/user-attachments/assets/7e5b43d3-fdbc-48f3-8fbe-4409ba10b6d4" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ---
 
@@ -145,16 +155,15 @@ For drivers, we simplify seat management and payment verification. For passenger
 
 ## 🧩 Daniel Empathy Map
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/6ea961e0-c7cb-4d30-90f4-3d0f0167d551" target="_blank">
+  <a href="https://github.com/user-attachments/assets/07e5fb43-ec3e-4440-a918-2d1d680afb6b" target="_blank">
     <img 
       alt="Carpooling Persona" 
-      src="https://github.com/user-attachments/assets/6ea961e0-c7cb-4d30-90f4-3d0f0167d551" 
+      src="https://github.com/user-attachments/assets/07e5fb43-ec3e-4440-a918-2d1d680afb6b" 
       style="max-width: 100%; height: auto;"
     />
   </a>
 </p>
 <p align="center"><em>Click on the image to view it in full size.</em></p>
-
 
 ---
 
@@ -213,7 +222,6 @@ For drivers, we simplify seat management and payment verification. For passenger
 | 16 | As a driver I want to terminate a trip after all passengers have paid so my interface stays uncluttered. In riders section of a trip card, once all passengers are marked Paid (after i did it manually), the offer shows a “Settle & Close Trip” button. I tap it, confirm, and the trip moves to History so I feel at ease and my active screen stays clean. |
 
 ---
-
 
 # 9️⃣ Quality Scenarios
 | # | Scenario Name | Quality Attributes | App Status and Context | Changes in the Context | System Reaction |
