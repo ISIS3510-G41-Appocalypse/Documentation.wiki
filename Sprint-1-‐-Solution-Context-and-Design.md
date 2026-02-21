@@ -94,7 +94,8 @@ For drivers, we simplify seat management and payment verification. For passenger
 <p align="center">
   <a href="https://github.com/user-attachments/assets/0a5b3fe3-918d-4c5a-99c6-6aabb1968523" target="_blank">
     <img 
-      alt="ADMIN Persona drawio" src="https://github.com/user-attachments/assets/0a5b3fe3-918d-4c5a-99c6-6aabb1968523 
+      alt="Administrative Persona" 
+      src="https://github.com/user-attachments/assets/0a5b3fe3-918d-4c5a-99c6-6aabb1968523" 
       style="max-width: 100%; height: auto;"
     />
   </a>
