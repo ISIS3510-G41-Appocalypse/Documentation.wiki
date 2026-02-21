@@ -182,13 +182,13 @@ As a team, we developed a prototype of our app’s interface with its core funct
 - The home screen that shows the available Wheels should separate, using different colors, the options for trips to the university and trips from the university to other destinations.
 
 Finally, we present the developed prototype that was used to gather feedback.
-<p align="center">
-<img width="200" height="1600" alt="screen1" src="https://github.com/user-attachments/assets/4f6e6af3-9f68-4f90-acc2-bbfc46483038" />
-<img width="200" height="1600" alt="screen2" src="https://github.com/user-attachments/assets/80198039-1f8c-4aa8-af24-b07fe6f2a66a" />
-<img width="200" height="1600" alt="screen3" src="https://github.com/user-attachments/assets/b50a9205-dd46-427f-b78b-0c1d171c707b" />
-<img width="200" height="1600" alt="screen4" src="https://github.com/user-attachments/assets/5985d345-a196-4981-8285-ec89fae34fc4" />
-<img width="200" height="1600" alt="screen5" src="https://github.com/user-attachments/assets/8c2ef553-29ee-4d2e-8d34-44cedcdcdf91" />
-</p>
+<div style="display: flex; gap: 10px;">
+<img width="353" height="800" alt="screen1" src="https://github.com/user-attachments/assets/4f6e6af3-9f68-4f90-acc2-bbfc46483038" />
+<img width="280" height="800" alt="screen2" src="https://github.com/user-attachments/assets/80198039-1f8c-4aa8-af24-b07fe6f2a66a" />
+<img width="353" height="800" alt="screen3" src="https://github.com/user-attachments/assets/b50a9205-dd46-427f-b78b-0c1d171c707b" />
+<img width="353" height="800" alt="screen4" src="https://github.com/user-attachments/assets/5985d345-a196-4981-8285-ec89fae34fc4" />
+<img width="353" height="800" alt="screen5" src="https://github.com/user-attachments/assets/8c2ef553-29ee-4d2e-8d34-44cedcdcdf91" />
+</div>
 
 # ⏸️ Reflection on the ethical components
 
