@@ -178,6 +178,6 @@ As a team, we developed a prototype of our app’s interface with its core funct
 - A user should be able to appeal a rating after a trip.
 - The home screen that shows the available Wheels should separate, using different colors, the options for trips to the university and trips from the university to other destinations.
 
-# 1️⃣1️⃣ Reflection on the ethical components
+# ⏸️ Reflection on the ethical components
 
 [Video of Ethics component](url)
