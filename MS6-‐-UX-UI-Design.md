@@ -45,10 +45,10 @@ Now, for each font chosen, we present use cases in components of our UI design.
 ## 🖼️ Icons and Images
 As part of the UX/UI design, we chose to use icons with a basic style. Likewise, we opted for 2D vector images to convey a friendly tone, similar to Senecare, when explaining each interaction or piece of information. To illustrate this design decision, we present icons and images in the chosen style. These icons and images were generated with Stitch, so the screens shown are not the final version of our UI design; they only illustrate the icons and images intended to be used in the app.
 <p align="center">
-<img width="297" height="800" alt="screen1" src="https://github.com/user-attachments/assets/b9d90404-4401-4d35-983e-9197e769b91c" />
-<img width="353" height="800" alt="screen2" src="https://github.com/user-attachments/assets/a265d01c-3802-4992-a7ab-3bb285234db1" />
-<img width="353" height="800" alt="screen3" src="https://github.com/user-attachments/assets/a95e59c9-9d1f-4903-ba2b-3a457c85633d" />
-<img width="353" height="800" alt="screen4" src="https://github.com/user-attachments/assets/efaf0e0d-106a-4377-b3cc-0d94163303dc" />
+<img width="148" height="400" alt="screen1" src="https://github.com/user-attachments/assets/b9d90404-4401-4d35-983e-9197e769b91c" />
+<img width="176" height="400" alt="screen2" src="https://github.com/user-attachments/assets/a265d01c-3802-4992-a7ab-3bb285234db1" />
+<img width="176" height="400" alt="screen3" src="https://github.com/user-attachments/assets/a95e59c9-9d1f-4903-ba2b-3a457c85633d" />
+<img width="176" height="400" alt="screen4" src="https://github.com/user-attachments/assets/efaf0e0d-106a-4377-b3cc-0d94163303dc" />
 
 </p>
 
