@@ -9,10 +9,10 @@ While carpooling is an act of exploration and community-building, it requires a 
 
 | Role | Color name | Hex code | Mood |
 |------|------------|----------|------|
-| Primary | Prussian Blue | #0F172A | Deep, dark sea. Represents navigation, confidence and the "anchor" of the app. |
-| Secondary | Dark Cyan | #0D9488 | The color of shallow water. Used for "Active Rides" and "Payments Made." It is supposed to evoke tranquility and comfort. |
-| Neutral | Bright Snow | #F8FAFC | Our  main background color to keep things "Stress-Free." It is supposed to bring peace and ease. |
-| Accent | Autumn Ember | #B45309 | A rich, muted, orangey brown. It feels almost metalic but also grounded. So users can feel our financial services as prosperous but still grounded. |
+| Primary | Prussian Blue | #0F172A | Deep, dark sea. It represents navigation, confidence, and the app's "anchor". |
+| Secondary | Dark Cyan | #0D9488 | The color of shallow water. Used for "Active Rides" and "Payments Made". It is meant to evoke tranquility and comfort. |
+| Neutral | Bright Snow | #F8FAFC | Our  main background color to keep things "Stress-Free". It is supposed to bring peace and ease. |
+| Accent | Autumn Ember | #B45309 | A rich, muted, orangey brown. It feels almost metallic yet grounded, allowing users to perceive our financial services as prosperous but still grounded. |
 | Detail | Cool Steel | #94A3B8 | Fog on the water. Used for secondary text and borders. To accentuate details in an not aggressive way. |
 
 ## 🔤 Fonts
