@@ -27,11 +27,18 @@ While carpooling is an act of exploration and community-building, it requires a 
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 🔤 Fonts
-- **Heading Font**: Lexend. This font was scientifically designed to reduce visual stress and improve reading speed.It looks friendly and safe. 
-- **Body font**:  Space grotesk. It is sharp and feels like a pilots manual. It works to give clarity and ease to technical aspects such as logistics and financial services. <br>
+- **Heading Font:** Lexend. This font was scientifically designed to reduce visual stress and improve reading speed.It looks friendly and safe. 
+- **Body font:**  Space grotesk. It is sharp and feels like a pilots manual. It works to give clarity and ease to technical aspects such as logistics and financial services. <br>
 
 As a bundle, this pairing creates a Human - logistics hybrid. We get a readability and safety feeling from the Lexend, with a precise and data driven logistics feel with the Sapace Grotesk. 
+Now, for each font chosen, we present use cases in components of our UI design.
 
+| Use case | Font choice | Why? |
+|----------|-------------|------|
+| Main Headers | Lexend (Bold) | It feels incredibly friendly and "safe." The rounded shapes reduce anxiety and give a welcoming vibe, supporting what is stated in the value proposition. |
+| Financial Data | Space Grotesk (Medium) | The numbers in Space Grotesk look technical and professional. It gives users confidence that the "Bookkeeping" is reliable. |
+| Buttons/Actions | Lexend (Medium) | Lexend is designed for quick scanning, helping users make fast decisions without stress. |
+| Map/Ride Details | Space Grotesk (Regular) | The slightly boxy geometric feel of this font mimics GPS coordinates and technical logs perfect for the "Explorer" side. |
 
 ## 🖼️ Icons and images
 ## 📱 UI prototype
