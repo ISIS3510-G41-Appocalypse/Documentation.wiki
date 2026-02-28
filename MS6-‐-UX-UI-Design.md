@@ -43,5 +43,6 @@ Now, for each font chosen, we present use cases in components of our UI design.
 | Map/Ride Details | Space Grotesk (Regular) | The slightly boxy geometric feel of this font mimics GPS coordinates and technical logs perfect for the "Explorer" side. |
 
 ## 🖼️ Icons and Images
+As part of the UX/UI design, we chose to use icons with a basic style. Likewise, we opted for 2D vector images to convey a friendly tone—similar to Senecare—when explaining each interaction or piece of information.
 ## 📱 UI Prototype
 ## 🗺️ Navigational Patterns
