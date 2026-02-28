@@ -35,7 +35,7 @@ Now, for each font chosen, we present use cases in components of our UI design.
 
 | Use case | Font choice | Why? |
 |----------|-------------|------|
-| Main Headers | Lexend (Bold) | It feels incredibly friendly and "safe." The rounded shapes reduce anxiety and give a welcoming vibe, supporting what is stated in the value proposition. |
+| Main Headers | Lexend (Bold) | It feels incredibly friendly and "safe". The rounded shapes reduce anxiety and give a welcoming vibe, supporting what is stated in the value proposition. |
 | Financial Data | Space Grotesk (Medium) | The numbers in Space Grotesk look technical and professional. It gives users confidence that the "Bookkeeping" is reliable. |
 | Buttons/Actions | Lexend (Medium) | Lexend is designed for quick scanning, helping users make fast decisions without stress. |
 | Map/Ride Details | Space Grotesk (Regular) | The slightly boxy geometric feel of this font mimics GPS coordinates and technical logs perfect for the "Explorer" side. |
