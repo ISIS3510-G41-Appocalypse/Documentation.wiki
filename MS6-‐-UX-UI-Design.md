@@ -1,12 +1,12 @@
-# 1️⃣ Value proposition of the solution
+# 1️⃣ Value Proposition
 We offer a seamless carpooling logistics experience that transforms chaotic group chat coordination into a smooth and structured process. Through clear ride selection, real-time tracking, and integrated payments, we remove confusion and reduce stress for both drivers and passengers.
 
 For drivers, we simplify seat management and payment verification. For passengers, we provide clarity, punctuality, and confidence when booking and attending rides. Your ride, no stress.
 
 ---
 
-# 2️⃣ Importan aspects of the UX/UI design
-## 🎨 Colour palette
+# 2️⃣ UX/UI Design
+## 🎨 Colour Palette
 While carpooling is an act of exploration and community-building, it requires a foundation of trust and safety. We want people to feel comfortable navigating places and meeting people with ease. We want them to feel taken care of and trust their accounting is safe in our hands. That is why we have chosen the following.
 
 | Role | Color name | Hex code | Mood |
@@ -42,6 +42,6 @@ Now, for each font chosen, we present use cases in components of our UI design.
 | Buttons/Actions | Lexend (Medium) | Lexend is designed for quick scanning, helping users make fast decisions without stress. |
 | Map/Ride Details | Space Grotesk (Regular) | The slightly boxy geometric feel of this font mimics GPS coordinates and technical logs perfect for the "Explorer" side. |
 
-## 🖼️ Icons and images
-## 📱 UI prototype
-## 🗺️ Navigational patterns
+## 🖼️ Icons and Images
+## 📱 UI Prototype
+## 🗺️ Navigational Patterns
