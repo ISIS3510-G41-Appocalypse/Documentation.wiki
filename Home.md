@@ -16,3 +16,6 @@
 - [**MS3 - Defining a Solution**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS3-%E2%80%90-Defining-a-Solution)
 - [**MS4 - Detailed Description**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS4-%E2%80%90-Detailed-Description)
 - [**Sprint 1 - Solution Context and Design**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-1-%E2%80%90-Solution-Context-and-Design)
+
+## 2️⃣ Sprint 2
+- [**MS6 - UX/UI design**]()
