@@ -18,4 +18,4 @@
 - [**Sprint 1 - Solution Context and Design**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-1-%E2%80%90-Solution-Context-and-Design)
 
 ## 2️⃣ Sprint 2
-- [**MS6 - UX/UI design**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS6-%E2%80%90-UX-UI-design)
+- [**MS6 - UX/UI Design**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS6-%E2%80%90-UX-UI-design)
