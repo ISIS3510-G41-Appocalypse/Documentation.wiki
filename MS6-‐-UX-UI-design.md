@@ -5,6 +5,9 @@ For drivers, we simplify seat management and payment verification. For passenger
 
 # 2️⃣ Importan aspects of the UX/UI design
 ## 🎨 Colour palette
+While carpooling is an act of exploration and community-building, it requires a foundation of trust and safety. We want people to feel comfortable navigating places and meeting people with ease. We want them to feel taken care of and trust their accounting is safe in our hands. That is why we have chosen the following.
+
+
 ## 🔤 Fonts
 ## 🖼️ Icons and images
 ## 📱 UI prototype
