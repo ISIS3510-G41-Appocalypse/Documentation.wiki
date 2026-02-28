@@ -49,3 +49,10 @@ As part of the UX/UI design, we chose to use icons with a basic style. Likewise,
 
 ## 📱 UI Prototype
 ## 🗺️ Navigational Patterns
+### 🧑‍🦱 Rider
+- The home screen for the passenger will be the window that displays the available ride offers. This screen will have a permanent filter indicating which rides are heading to the university and which rides are from the university. Similarly, the order in which rides are displayed must be prioritized based on the proximity of the ride’s starting point to the passenger’s location. In addition, the passenger can filter rides by zone, price, or available seats.
+- Once the passenger selects a ride using the “Book” button, the ride is added to their list of rides for management. There, they can open the ride to cancel it, view detailed information about the driver, or start a chat with the driver.
+- After the ride begins, the passenger can open the ride to check the driver’s real‑time location. Within this option, the passenger may cancel the ride if they see that the driver is going to miss the scheduled pick‑up time or location.
+- If the ride is completed successfully, the passenger must have an enabled button within the ride window to pay for the ride and finalize it.
+- Whether the ride was canceled or completed successfully, the passenger must be able to rate the driver (using a rating score and representative tags).
+### 🚘 Driver 
