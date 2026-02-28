@@ -54,23 +54,22 @@ As part of the UX/UI design, we chose to use icons with a basic style. Likewise,
 ## 📱 UI Prototype
 ### 🧑‍🦱 Rider Role
 <p align="center">
-<img width="706" height="1600" alt="screen1" src="https://github.com/user-attachments/assets/62607f7b-28dd-4a50-a21b-0897dd1882ec" />
-<img width="706" height="1600" alt="screen2" src="https://github.com/user-attachments/assets/d35b998d-1a6d-4d7b-b9b7-ab569f616f0d" />
-<img width="706" height="1600" alt="screen3" src="https://github.com/user-attachments/assets/222bc54b-72af-46ff-b398-cfce45704adf" />
-<img width="670" height="1600" alt="screen4" src="https://github.com/user-attachments/assets/d49bbfad-7144-4179-a0b8-d454ade29b87" />
-<img width="583" height="1600" alt="screen5" src="https://github.com/user-attachments/assets/998e4e95-9416-47d9-8891-d77006e87051" />
+<img width="176" height="400" alt="screen1" src="https://github.com/user-attachments/assets/62607f7b-28dd-4a50-a21b-0897dd1882ec" />
+<img width="176" height="400" alt="screen2" src="https://github.com/user-attachments/assets/d35b998d-1a6d-4d7b-b9b7-ab569f616f0d" />
+<img width="176" height="400" alt="screen3" src="https://github.com/user-attachments/assets/222bc54b-72af-46ff-b398-cfce45704adf" />
+<img width="167" height="400" alt="screen4" src="https://github.com/user-attachments/assets/d49bbfad-7144-4179-a0b8-d454ade29b87" />
+<img width="146" height="400" alt="screen5" src="https://github.com/user-attachments/assets/998e4e95-9416-47d9-8891-d77006e87051" />
 </p>
 
 ### 🚘 Driver Role
 <p align="center">
-<img width="627" height="1600" alt="screen1" src="https://github.com/user-attachments/assets/bea8d002-9ce1-4933-89de-95e2ae2a8003" />
-<img width="706" height="1600" alt="screen2" src="https://github.com/user-attachments/assets/bb6f9414-acdf-4ad1-b884-3cfbe9fd3211" />
-<img width="307" height="1600" alt="screen3" src="https://github.com/user-attachments/assets/db6a7f22-7fde-4aad-8fd5-3d817981641d" />
-<img width="631" height="1600" alt="screen4" src="https://github.com/user-attachments/assets/a8cdc2a6-339f-4d79-bb22-f78d0fc32eac" />
-<img width="611" height="1600" alt="screen5" src="https://github.com/user-attachments/assets/4462d988-7bcc-4db3-8093-
-<img width="627" height="1600" alt="screen6" src="https://github.com/user-attachments/assets/180e0df8-8e6e-4c8e-8f0b-4071dcd0ac46" />
-15c091754d5d" />
-<img width="582" height="1600" alt="screen7" src="https://github.com/user-attachments/assets/14212861-edd1-4ba7-9008-d4f47517a0a5" />
+<img width="157" height="400" alt="screen1" src="https://github.com/user-attachments/assets/bea8d002-9ce1-4933-89de-95e2ae2a8003" />
+<img width="176" height="400" alt="screen2" src="https://github.com/user-attachments/assets/bb6f9414-acdf-4ad1-b884-3cfbe9fd3211" />
+<img width="77" height="400" alt="screen3" src="https://github.com/user-attachments/assets/db6a7f22-7fde-4aad-8fd5-3d817981641d" />
+<img width="156" height="400" alt="screen4" src="https://github.com/user-attachments/assets/a8cdc2a6-339f-4d79-bb22-f78d0fc32eac" />
+<img width="153" height="400" alt="screen5" src="https://github.com/user-attachments/assets/4462d988-7bcc-4db3-8093-15c091754d5d" />
+<img width="156" height="400" alt="screen6" src="https://github.com/user-attachments/assets/180e0df8-8e6e-4c8e-8f0b-4071dcd0ac46" />
+<img width="145" height="400" alt="screen7" src="https://github.com/user-attachments/assets/14212861-edd1-4ba7-9008-d4f47517a0a5" />
 </p>
 
 ## 🗺️ Navigational Patterns
