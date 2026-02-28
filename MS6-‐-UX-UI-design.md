@@ -27,8 +27,8 @@ While carpooling is an act of exploration and community-building, it requires a 
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
 ## 🔤 Fonts
-- Heading Font: Lexend. This font was scientifically designed to reduce visual stress and improve reading speed.It looks friendly and safe. 
-- Body font:  Space grotesk. It is sharp and feels like a pilots manual. It works to give clarity and ease to technical aspects such as logistics and financial services. <br>
+- **Heading Font**: Lexend. This font was scientifically designed to reduce visual stress and improve reading speed.It looks friendly and safe. 
+- **Body font**:  Space grotesk. It is sharp and feels like a pilots manual. It works to give clarity and ease to technical aspects such as logistics and financial services. <br>
 
 As a bundle, this pairing creates a Human - logistics hybrid. We get a readability and safety feeling from the Lexend, with a precise and data driven logistics feel with the Sapace Grotesk. 
 
