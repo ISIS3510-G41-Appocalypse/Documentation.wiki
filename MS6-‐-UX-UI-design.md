@@ -15,6 +15,18 @@ While carpooling is an act of exploration and community-building, it requires a 
 | Accent | Autumn Ember | #B45309 | A rich, muted, orangey brown. It feels almost metallic yet grounded, allowing users to perceive our financial services as prosperous but still grounded. |
 | Detail | Cool Steel | #94A3B8 | Fog on the water. Used for secondary text and borders. To accentuate details in an not aggressive way. |
 
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/3ef25902-4afb-4e22-9cab-e5b25c28cf87" target="_blank">
+    <img 
+      alt="Carpooling Persona" 
+      src="https://github.com/user-attachments/assets/3ef25902-4afb-4e22-9cab-e5b25c28cf87" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+
 ## 🔤 Fonts
 ## 🖼️ Icons and images
 ## 📱 UI prototype
