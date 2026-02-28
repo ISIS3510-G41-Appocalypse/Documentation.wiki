@@ -56,3 +56,10 @@ As part of the UX/UI design, we chose to use icons with a basic style. Likewise,
 - If the ride is completed successfully, the passenger must have an enabled button within the ride window to pay for the ride and finalize it.
 - Whether the ride was canceled or completed successfully, the passenger must be able to rate the driver (using a rating score and representative tags).
 ### 🚘 Driver 
+- The driver’s home screen is the window that displays the rides they have completed, where they also have the option to create a new ride.
+- When selecting the option to create a new ride, a screen is displayed where the driver can adjust the price, departure time, and the route they will take. They can also reserve seats for friends or acquaintances.
+- Within their list of rides, the driver can apply filters for pending, in‑progress, or completed rides.
+- For pending rides, the driver can access and review information about passengers who have reserved a seat. There, the driver can decide whether to accept or reject a passenger’s reservation. This is also where the driver goes to start a ride.
+- For in‑progress rides, the driver can access the real‑time location of passengers. Likewise, they can tap a button to integrate their scheduled route with Waze, allowing them to follow the lowest‑cost route that accounts for the origin, destination, and passenger pickup points.
+- For completed rides, the driver can review the payment summary to determine which passengers have paid and which have not.
+- Once a ride is completed, the driver must be able to rate each passenger using a rating score and representative tags.
