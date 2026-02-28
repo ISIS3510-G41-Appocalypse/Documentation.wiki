@@ -52,6 +52,9 @@ As part of the UX/UI design, we chose to use icons with a basic style. Likewise,
 </p>
 
 ## 📱 UI Prototype
+### 🧑‍🦱 Rider Role
+
+### 🚘 Driver Role
 
 
 ## 🗺️ Navigational Patterns
