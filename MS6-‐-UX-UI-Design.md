@@ -44,10 +44,16 @@ Now, for each font chosen, we present use cases in components of our UI design.
 
 ## 🖼️ Icons and Images
 As part of the UX/UI design, we chose to use icons with a basic style. Likewise, we opted for 2D vector images to convey a friendly tone, similar to Senecare, when explaining each interaction or piece of information. To illustrate this design decision, we present icons and images in the chosen style. These icons and images were generated with Stitch, so the screens shown are not the final version of our UI design; they only illustrate the icons and images intended to be used in the app.
-<img width="876" height="486" alt="Diseño sin título (2)" src="https://github.com/user-attachments/assets/c51cc7fa-7c27-47e3-b15d-9a70b6f67905" />
-
+<p align="center">
+<img width="594" height="1600" alt="screen1" src="https://github.com/user-attachments/assets/04ff590b-a6f3-4899-9eec-caead8ce9fdf" />
+<img width="706" height="1600" alt="screen2" src="https://github.com/user-attachments/assets/379476cc-4408-4a40-a132-06d4db12cb81" />
+<img width="706" height="1600" alt="screen3" src="https://github.com/user-attachments/assets/1ddd053d-6b99-4e3c-a535-75f81bceb20a" />
+<img width="706" height="1600" alt="screen4" src="https://github.com/user-attachments/assets/b8a427d1-6a2a-4d8e-9f7b-1f3a29c9d950" />
+</p>
 
 ## 📱 UI Prototype
+
+
 ## 🗺️ Navigational Patterns
 ### 🧑‍🦱 Rider
 - The home screen for the passenger will be the window that displays the available ride offers. This screen will have a permanent filter indicating which rides are heading to the university and which rides are from the university. Similarly, the order in which rides are displayed must be prioritized based on the proximity of the ride’s starting point to the passenger’s location. In addition, the passenger can filter rides by zone, price, or available seats.
