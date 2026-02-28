@@ -43,6 +43,8 @@ Now, for each font chosen, we present use cases in components of our UI design.
 | Map/Ride Details | Space Grotesk (Regular) | The slightly boxy geometric feel of this font mimics GPS coordinates and technical logs perfect for the "Explorer" side. |
 
 ## 🖼️ Icons and Images
-As part of the UX/UI design, we chose to use icons with a basic style. Likewise, we opted for 2D vector images to convey a friendly tone, similar to Senecare, when explaining each interaction or piece of information.
+As part of the UX/UI design, we chose to use icons with a basic style. Likewise, we opted for 2D vector images to convey a friendly tone, similar to Senecare, when explaining each interaction or piece of information. To illustrate this design decision, we present icons and images in the chosen style. These icons and images were generated with Stitch, so the screens shown are not the final version of our UI design; they only illustrate the icons and images intended to be used in the app.
+<img width="1920" height="1080" alt="Diseño sin título (2)" src="https://github.com/user-attachments/assets/ca33aca0-7030-4fc7-8e55-38c262d51091" />
+
 ## 📱 UI Prototype
 ## 🗺️ Navigational Patterns
