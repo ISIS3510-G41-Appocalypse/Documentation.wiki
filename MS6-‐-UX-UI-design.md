@@ -16,16 +16,15 @@ While carpooling is an act of exploration and community-building, it requires a 
 | Detail | Cool Steel | #94A3B8 | Fog on the water. Used for secondary text and borders. To accentuate details in an not aggressive way. |
 
 <p align="center">
-  <a href="https://github.com/user-attachments/assets/3ef25902-4afb-4e22-9cab-e5b25c28cf87" target="_blank">
+  <a href="https://github.com/user-attachments/assets/a1921f9a-8415-4e08-ae10-7c63ff9db745" target="_blank">
     <img 
-      alt="Carpooling Persona" 
-      src="https://github.com/user-attachments/assets/3ef25902-4afb-4e22-9cab-e5b25c28cf87" 
+      alt="ColourPalette" 
+      src="https://github.com/user-attachments/assets/a1921f9a-8415-4e08-ae10-7c63ff9db745" 
       style="max-width: 100%; height: auto;"
     />
   </a>
 </p>
 <p align="center"><em>Click on the image to view it in full size.</em></p>
-
 
 ## 🔤 Fonts
 ## 🖼️ Icons and images
