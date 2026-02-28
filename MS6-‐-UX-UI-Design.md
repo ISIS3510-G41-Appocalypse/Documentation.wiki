@@ -44,7 +44,8 @@ Now, for each font chosen, we present use cases in components of our UI design.
 
 ## 🖼️ Icons and Images
 As part of the UX/UI design, we chose to use icons with a basic style. Likewise, we opted for 2D vector images to convey a friendly tone, similar to Senecare, when explaining each interaction or piece of information. To illustrate this design decision, we present icons and images in the chosen style. These icons and images were generated with Stitch, so the screens shown are not the final version of our UI design; they only illustrate the icons and images intended to be used in the app.
-<img width="1920" height="1080" alt="Diseño sin título (2)" src="https://github.com/user-attachments/assets/ca33aca0-7030-4fc7-8e55-38c262d51091" />
+<img width="876" height="486" alt="Diseño sin título (2)" src="https://github.com/user-attachments/assets/c51cc7fa-7c27-47e3-b15d-9a70b6f67905" />
+
 
 ## 📱 UI Prototype
 ## 🗺️ Navigational Patterns
