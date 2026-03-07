@@ -1,5 +1,3 @@
-MS7 - Native prototype
-
 # 1️⃣ Value Proposition
 ## 🤖 How do the smart features help Happy Ride to generate value?
 The SMART features of Happy Ride are focused on providing recommendations to users through the user rating system that is intended to be offered, for both the driver and the rider. For example, when a rider wants to book their trip, they are recommended, through prioritization in the list of offers, the drivers with the best ratings who offer trips along the route and schedule needed by the rider. Additionally, another example is the recommendations given to a driver about the riders who have booked their service. The driver can be informed of relevant characteristics of the rider that indicate whether or not it is advisable to provide service to that rider, based on the rider’s behavior rating, payment rating, among others. All of them are automated features which are based on data to generate value and improve the user experience.
@@ -16,3 +14,4 @@ The first is allowing the user to access the list of travel offers adapted to th
 The second feature is focused on the continuous tracking of the location of both riders and drivers during the trip, from start to finish. In this way, this CAS feature allows users (whether rider or driver) to access reliable real‑time information about the location of the users involved in the trip and, likewise, the estimated time for a user to reach a specific point (the destination or a meeting point). In that sense, the CAS feature allows Happy Ride to create value by providing users with reliable and valuable real‑time information that transparently shows the location of the other users involved in the same trip and also displays estimated travel times according to traffic conditions, distances, and the routes taken. This way, the user has access to information that provides certainty and peace of mind regarding the proper execution of their trip or, alternatively, allows them to make timely decisions to avoid problems such as arriving late at the destination.
 
 # 2️⃣ Native Prototype Views
+[Figma](https://www.figma.com/design/ScNPI7uKtsrV8jIso7KVmD/Happy-Ride?node-id=0-1&t=zmRwcXCKv473mXFq-1)
