@@ -19,4 +19,4 @@
 
 ## 2️⃣ Sprint 2
 - [**MS6 - UX/UI Design**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS6-%E2%80%90-UX-UI-design)
-- [**MS7 - Native prototype**]()
+- [**MS7 - Native prototype**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS7-%E2%80%90-Native-prototype)
