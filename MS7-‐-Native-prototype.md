@@ -9,5 +9,10 @@ In this sense, the SMART features of Happy Ride create value by providing users 
 In conclusion, the SMART features allow Happy Ride to generate value by supporting decision-making in the context of Wheels, which subsequently results in decisions that help eliminate problems users faced before our solution—such as issues with trip payments, schedule non-compliance, or poor behavior.
 
 ## 📊 How do the CAS features help Happy Ride to generate value?
+The CAS features of Happy Ride are focused on adapting the system according to the users’ location data. With this in mind, the CAS features consist mainly of two parts.
+
+The first is allowing the user to access the list of travel offers adapted to the user’s current location so that, primarily, only travel offers that originate from areas near the user’s location are shown. In this sense, this CAS feature helps our solution generate value through the personalization of the information presented to a rider, enabling their needs to be met more effectively by showing them offers that are viable for what the passenger needs at that moment.
+
+The second feature is focused on the continuous tracking of the location of both riders and drivers during the trip, from start to finish. In this way, this CAS feature allows users (whether rider or driver) to access reliable real‑time information about the location of the users involved in the trip and, likewise, the estimated time for a user to reach a specific point (the destination or a meeting point). In that sense, the CAS feature allows Happy Ride to create value by providing users with reliable and valuable real‑time information that transparently shows the location of the other users involved in the same trip and also displays estimated travel times according to traffic conditions, distances, and the routes taken. This way, the user has access to information that provides certainty and peace of mind regarding the proper execution of their trip or, alternatively, allows them to make timely decisions to avoid problems such as arriving late at the destination.
 
 # 2️⃣ Native Prototype Views
