@@ -68,9 +68,17 @@ App → Events → Backend → Storage → Analytics → BQ
 
 ## 🖥️ 6️⃣ Views (GUI)
 
-| View | Purpose |
-|------|--------|
-|      |        |
+In the following images, several of the screens implemented during this sprint are presented. First, to address the authentication requirement, we developed a login flow that maintains visual consistency with the designs from previous sprints. This includes an initial welcome screen and a pop-up login card that appears when the user selects the login option, ensuring a smooth and intuitive transition. Additionally, we implemented the home screen, which displays ride offers through structured cards and allows users to either publish a new ride or browse available options from other drivers. Finally, we designed and implemented a ride creation form, where users can specify key details such as origin, destination, time, and price, enabling them to offer rides in a clear and standardized way.
+
+### Kotlin Implementation
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/7127d675-4961-4765-9aa0-fddc84e6b6ce" />
+
+
+### Flutter implementation
+
+<img width="1000" height="500" alt="image" src="https://github.com/user-attachments/assets/7c13eac7-c3b2-47a1-a81a-91fc6bfa97f0" />
+
 
 ---
 
