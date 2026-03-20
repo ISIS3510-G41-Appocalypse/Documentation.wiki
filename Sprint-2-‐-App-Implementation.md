@@ -54,14 +54,13 @@ App → Events → Backend → Storage → Analytics → BQ
 ### Patterns
 - MVVM
 - Repository
+- Service 
+- Factory
 - Navigation
 - etc.
 
----
 
-## 🧠 5️⃣ Rationale
 
-Why this architecture and decisions?
 
 ---
 
