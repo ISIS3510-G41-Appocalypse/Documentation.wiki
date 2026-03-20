@@ -1,7 +1,8 @@
 # 🧩 Sprint 2 – App Implementation
 
 ## 📄 Overview
-Short paragraph explaining what we did in this sprint.
+
+During this sprint, we began by defining the business questions we aimed to answer, along with the corresponding functional requirements needed to support them. We ensured alignment with the project guidelines by incorporating features that leverage device sensors, an analytics engine, and user interface components. As a team, we proposed an initial architectural design and iteratively refined it throughout the implementation process. Along the way, we encountered several challenges and unforeseen issues that required us to adapt our approach and incorporate additional architectural patterns. After multiple iterations, we converged on a consolidated architecture and proceeded with the implementation of our solution across both Flutter and Kotlin platforms.
 
 ---
 
