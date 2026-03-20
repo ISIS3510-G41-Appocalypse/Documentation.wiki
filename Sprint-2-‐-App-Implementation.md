@@ -62,6 +62,8 @@ App → Events → Backend → Storage → Analytics → BQ
 
 
 [App Architecture Guide Used In the App Implementation](https://docs.flutter.dev/app-architecture/guide)
+
+
 ---
 
 ## 🖥️ 6️⃣ Views (GUI)
