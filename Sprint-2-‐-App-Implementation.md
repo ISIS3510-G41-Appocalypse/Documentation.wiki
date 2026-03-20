@@ -7,12 +7,24 @@ Short paragraph explaining what we did in this sprint.
 
 ## 📊 1️⃣ Business Questions (BQs)
 
+
+
 | # | Question | Type | Endpoint Used | Rationale |
 |---|----------|------|---------------|-----------|
 | 4 | How many passengers have not yet paid for their trip? | Type 2 | GET /reservations, GET /payments | This is a Type 2 question because its answer is meant to be presented to the user inside the app and directly improve the driver's daily experience by showing pending payments. It is not telemetry for developers (Type 1), nor a feature adoption question (Type 3), nor a question aimed at third parties or business profit (Type 4). |
 | 5 | What percentage of reservations have been canceled by a driver? | Type 2 | GET /reservation_cancellations, GET /reservations | This is a Type 2 question because its answer is intended to help riders make better decisions during normal app usage by informing them about driver reliability. The information is consumed by the end user in the interface, so it fits direct user experience improvement rather than telemetry, feature analysis, or third-party business value. |
 | 11 | What is the profile of drivers with the highest number of trips completed? | Type 4 | GET /drivers, GET /rides, GET /users, GET /vehicles | This is a Type 4 question because it really could provide other areas of the organization or perhaps marketers to gain insights on what users are really engaging with the app and that could be usefull int terms of rewards, ad promotions etc. We could argue that it is potentially a type 2 question but in the current time we do not plan on giving out this information to users throught the interface.|
 | 6 | What percentage of reservations have been cancelled by a passenger? | Type 2 | GET /reservation_cancellations, GET /reservations | This is a Type 2 question because its answer is intended to help drivers in their day-to-day interaction with the app by showing rider reliability before accepting or prioritizing reservations. Since the answer is useful directly in the interface for the end user, it fits Type 2 instead of telemetry, feature analysis, or third-party data monetization. |
+| 14 | What is the average rating of drivers? | Type 2 | GET /drivers, GET /rates_driver | This is a Type 2 question because its answer is directly useful to users inside the app, helping riders evaluate driver quality before choosing a trip. The information is consumed through the interface and improves in deciding whether to take a trip or not.|
+| 15 | What is the average rating of riders? | Type 2 | GET /riders, GET /rates_rider | Same as the previous one, this is a Type 2 question because its answer is directly useful to users inside the app (drivers in this case), helping evaluate rider reliability during normal app usage. In this way they can decide if they want to accept a users reservation query or not. |
+| 16 | What is the cancellation risk of a driver? | Type 2 | GET /drivers | This is a Type 2 question because its answer is meant to be shown directly to riders in the app to help them choose a mor reliable driver. It is supported directly by the drivers endpoint, which already exposes the attribute cancellation_odds, so the app can consume that information without requiring additional analytics processing. |
+| 17 | What is the current state of a ride? | Type 2 | GET /rides | This is a Type 2 question because its answer is directly consumed by users (riders or drivers) in the app interface to understand the realtime status of a trip ( OFERTADO, EN_CURSO, FINALIZADO). It supports normal app usage and is directly callable from the rides endpoint. |
+| 18 | What is the current state of a reservation? | Type 2 | GET /reservations | This is a Type 2 question users are meant to look at it through the sceen (drivers or riders) in the app interface to understand the status of a reservation (e.g., PENDIENTE, ACEPTADA, CANCELADA). It supports normal app interaction and is directly retrievable from the reservations endpoint. |
+
+
+
+
+
 ---
 
 ## ⚙️ 2️⃣ Implemented Functionalities
