@@ -7,10 +7,10 @@ Short paragraph explaining what we did in this sprint.
 
 ## 📊 1️⃣ Business Questions (BQs)
 
-| # | Question | Type | Rationale |
-|---|----------|------|-----------|
-| 4 | How many passengers have not yet paid for their trip? | Type 2 | This question can be answered using reservation and payment data from the backend. By comparing existing reservations against registered payments, the system can identify which riders still have pending payments. This provides direct value to drivers, since it helps them track unpaid trips without relying on memory or manual follow-up. |
-| 5 | What percentage of reservations have been canceled by a driver? | Type 2 | This question can be answered using the reservation_cancellations data. By filtering cancellations where canceled_by = DRIVER and comparing them against the total number of reservations, the system can compute the percentage of cancellations caused by drivers. This helps riders identify unreliable drivers and make better decisions when selecting a trip that is why is a service that can be consumed by users.  |
+| # | Question | Type | Endpoint(s) Used | Rationale |
+|---|----------|------|------------------|-----------|
+| 4 | How many passengers have not yet paid for their trip? | Type 2 | GET /reservations, GET /payments | This question is supported by the reservations and payments endpoints. By retrieving all reservations and comparing them with existing payments (using reservation_id), the system can identify which reservations do not have an associated payment. This allows drivers to track pending payments and take action accordingly. |
+| 5 | What percentage of reservations have been canceled by a driver? | Type 2 | GET /reservation_cancellations, GET /reservations | This question is supported by the reservation_cancellations endpoint. By filtering records where canceled_by = DRIVER and comparing them with the total number of reservations obtained from the reservations endpoint, the system can compute the percentage of cancellations caused by drivers. This provides useful insights for users when choosing reliable drivers. |
 
 ---
 
