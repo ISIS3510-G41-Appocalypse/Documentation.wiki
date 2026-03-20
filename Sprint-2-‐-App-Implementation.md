@@ -9,8 +9,9 @@ Short paragraph explaining what we did in this sprint.
 
 | # | Question | Type | Endpoint Used | Rationale |
 |---|----------|------|------------------|-----------|
-| 4 | How many passengers have not yet paid for their trip? | Type 2 | GET /reservations, GET /payments | This question is supported by the reservations and payments endpoints. By retrieving all reservations and comparing them with existing payments (using reservation_id), the system can identify which reservations do not have an associated payment. This allows drivers to track pending payments and take action accordingly. |
-| 5 | What percentage of reservations have been canceled by a driver? | Type 2 | GET /reservation_cancellations, GET /reservations | This question is supported by the reservation_cancellations endpoint. By filtering records where canceled_by = DRIVER and comparing them with the total number of reservations obtained from the reservations endpoint, the system can compute the percentage of cancellations caused by drivers. This provides useful insights for users when choosing reliable drivers. |
+| 4 | How many passengers have not yet paid for their trip? | Type 2 | GET /reservations, GET /payments | This is a Type 2 question because it requires combining two datasets (reservations and payments) and performing a comparison to identify missing relationships (reservations without payments). It is not a simple lookup (Type 1) since it involves cross-referencing and counting results. |
+| 5 | What percentage of reservations have been canceled by a driver? | Type 2 | GET /reservation_cancellations, GET /reservations | This is a Type 2 question because it requires filtering (canceled_by = DRIVER) and computing a percentage over a total (all reservations). It involves aggregation and comparison, not just retrieving data, which goes beyond Type 1. |
+| 6 | What percentage of reservations have been cancelled by a passenger? | Type 2 | GET /reservation_cancellations, GET /reservations | This is a Type 2 question because it requires filtering (canceled_by = RIDER) and calculating a ratio relative to total reservations. The need for aggregation and percentage computation makes it more complex than a simple query (Type 1). |
 
 ---
 
