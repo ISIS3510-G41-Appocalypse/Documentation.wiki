@@ -41,21 +41,15 @@ During this sprint, we began by defining the business questions we aimed to answ
 
 ###  Driver Rating Processing Pipeline
 
-This diagram represents how user-submitted ratings are processed and used to update a driver’s overall score.
-
-The process starts with a **user rating input**, which is broken down into four categories: communication, punctuality, behavior, and trip safety. It is important to note that **trip safety applies only to drivers**, as it evaluates the driver’s responsibility during the ride.
-
-The rating is then sent to the **computation engine**, where the system retrieves the driver’s current rating and calculates a new average by combining past data with the new input.
-
+This diagram represents how user-submitted ratings are processed and used to update another's user overall score.
+The process starts with a user rating input, which is broken down into four categories: communication, punctuality, behavior, and trip safety. It is important to note that **trip safety applies only to drivers**, as it evaluates the driver’s responsibility during the ride.
+The rating is then sent to the computation engine, where the system retrieves the driver’s current rating and calculates a new average by combining past data with the new input.
 Finally, the system updates the driver’s rating, ensuring a consistent and incremental representation of performance over time.
-
 This pipeline guarantees consistency, incremental updates, and a fair representation of driver performance over time.
 
 ### Diagram
 <img width="2000" height="400" alt="image" src="https://github.com/user-attachments/assets/69204d2d-44a4-4eb3-9321-245ce43b9eba" />
 
-### Flow
-App → Events → Backend → Storage → Analytics → BQ
 
 ---
 
