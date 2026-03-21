@@ -74,7 +74,7 @@ Overall, the mobile apps act as clients, the App Service API as an intermediary 
 #### Applicatoin Architecture
 This is a higher level diagram of our application architecture. We chose this architecture to decouple UI, business logic, and data access, enabling scalability, easier testing, and flexibility to integrate external services like payments, sensors, and analytics without impacting the UI layer.
 
-<img width="1169" height="1182" alt="image" src="https://github.com/user-attachments/assets/68bc8654-c686-4d76-a8af-b5a62e49789c" />
+<img width="1000" height="750" alt="image" src="https://github.com/user-attachments/assets/68bc8654-c686-4d76-a8af-b5a62e49789c" />
 
 
 
