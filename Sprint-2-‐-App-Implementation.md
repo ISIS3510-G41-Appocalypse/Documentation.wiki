@@ -73,11 +73,15 @@ Overall, the mobile apps act as clients, the App Service API as an intermediary 
 
 #### Applicatoin Architecture
 
-<img width="6700" height="500" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/318df3b3-a124-4ee2-822c-405ee4223598" />
-
 
 
 #### Lower level class implementation
+
+
+<img width="2554" height="657" alt="image" src="https://github.com/user-attachments/assets/08a7e889-2954-488f-9bf4-e822b08e6f32" />
+
+
+
 
 
 
