@@ -39,7 +39,7 @@ During this sprint, we began by defining the business questions we aimed to answ
 
 ## 📈 3️⃣ Analytics Pipeline
 
-###  Driver Rating Processing Pipeline
+###  Rating Processing Pipeline
 
 This diagram represents how user-submitted ratings are processed and used to update another's user overall score.
 The process starts with a user rating input, which is broken down into four categories: communication, punctuality, behavior, and trip safety. It is important to note that **trip safety applies only to drivers**, as it evaluates the driver’s responsibility during the ride.
