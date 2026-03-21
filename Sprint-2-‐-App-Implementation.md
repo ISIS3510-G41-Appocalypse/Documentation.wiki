@@ -39,7 +39,7 @@ During this sprint, we began by defining the business questions we aimed to answ
 | 3 | Context-Aware Feature | Integration with Google Maps allows the app to provide location-based functionality and recommend optimal routes based on the user’s context. |
 | 4 | Smart Feature | The system automatically updates user ratings and recommends drivers with higher scores, improving decision-making for passengers. |
 | 5 | Backend Integration | The app connects to backend services to retrieve currently available rides, ensuring up-to-date information for users. |
-| 6 | Type 2 Question | Users can view driver ratings to make informed decisions when selecting a ride, directly supporting decision-oriented queries. |
+| 6 | Type 2 Question | Users can view driver ratings, name price and other trip details to make informed decisions when selecting a ride, directly supporting decision oriented queries. |
 
 
 ---
