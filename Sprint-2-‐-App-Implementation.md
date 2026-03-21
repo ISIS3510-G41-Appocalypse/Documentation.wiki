@@ -89,19 +89,24 @@ Overall, this architecture allows the app to evolve, integrate new services, and
 
 
 
-
-
-
-
-
-
 ### Patterns
-- MVVM
-- Repository
-- Service 
-- Factory
-- Navigation
-- etc.
+
+**MVVM** — Used to separate the UI from presentation logic and state management. — Applied between views and viewmodels in the presentation layer.
+
+**Repository Pattern** — Used to abstract data access and hide whether data comes from backend, local storage, or external services. Applied in repositories between the domain layer and the data layer.
+
+**Application Service** — Used to encapsulate business actions and centralize application logic. We used it in domain for operations such as booking rides, canceling, paying, tracking, and rating.
+
+**Dependency Injection** — Used to provide dependencies in a controlled way, improving testability and decoupling.  When injecting repositories, services, and managers into ViewModels and other components.
+
+**Observer** — Used to automatically update the UI when the state changes. Applied in Compose with ViewModels, where the UI observes state and recomposes.
+
+**Facade** — Used to simplify access to complex subsystems through a unified interface. You can see it in components such as AuthManager, ApiClient, LocationProvider, or AnalyticsTracker.
+
+**Singleton** — Used to ensure a single shared instance of a component across the application. Mositly used in the service folder for APIclients SupaBaseClient object is an example of this implementation. 
+
+
+**Factory / ViewModelFactory** — Used to create objects with their dependencies already resolved. Instantiating ViewModels with inyection dependencies, this was a Kotlin must in order to extend the class ViewModel().
 
 
 
