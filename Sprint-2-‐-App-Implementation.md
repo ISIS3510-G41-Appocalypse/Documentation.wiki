@@ -134,6 +134,8 @@ In the following images, several of the screens implemented during this sprint a
 ## 🎥 7️⃣ Video Reflection
 
 https://youtu.be/3P2SHwU-EK0
+
+
 [Video Reflection](https://youtu.be/3P2SHwU-EK0)
 
 ---
