@@ -23,4 +23,3 @@
 - [**Sprint 2 - App Implementation**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-2-%E2%80%90-App-Implementation)
 
 
-https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-2-%E2%80%90-App-Implementation
