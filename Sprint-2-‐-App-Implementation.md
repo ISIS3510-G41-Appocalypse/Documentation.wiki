@@ -31,9 +31,18 @@ During this sprint, we began by defining the business questions we aimed to answ
 
 ## ⚙️ 2️⃣ Implemented Functionalities
 
-| # | Feature | Description | Related BQ |
-|---|---------|-------------|------------|
-|   |         |             |            |
+
+## ⚙️ 2️⃣ Implemented Functionalities
+
+| # | Feature | Description | 
+|---|---------|-------------|
+| 1 | Authentication (Session Token) | Secure user authentication is implemented using session tokens, allowing persistent login and protected access to app features. |
+| 2 | Sensor Usage (GPS) | The application uses the device’s GPS sensor to share the driver’s real-time location, enabling accurate coordination of pickup points. |
+| 3 | Context-Aware Feature | Integration with Google Maps allows the app to provide location-based functionality and recommend optimal routes based on the user’s context. |
+| 4 | Smart Feature | The system automatically updates user ratings and recommends drivers with higher scores, improving decision-making for passengers. |
+| 5 | Backend Integration | The app connects to backend services to retrieve currently available rides, ensuring up-to-date information for users. |
+| 6 | Type 2 Question | Users can view driver ratings to make informed decisions when selecting a ride, directly supporting decision-oriented queries. |
+
 
 ---
 
