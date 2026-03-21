@@ -67,7 +67,7 @@ This pipeline guarantees consistency, incremental updates, and a fair representa
 #### Mulit Platform Architecture 
 This diagram shows the architecture of our application, composed of two client apps: **KotlinApp** and **FlutterApp**. Both communicate with the **App Service API**, which connects them to **Supabase**, our backend for data storage, authentication, and core logic.In addition, both apps integrate with the **Google API** to provide location based features such as maps and route recommendations.
 
-Overall, the mobile apps act as clients, the App Service API as an intermediary layer, Supabase as the backend, and Google API as an external service, enabling a scalable and context-aware multi-platform solution.
+Overall, the mobile apps act as clients, the App Service API as an intermediary layer, Supabase as the backend, and Google API as an external service, enabling a scalable and context-aware multi-platform solution.Hence this architecture is an implementation of the **Call-Return** style viewed in class. 
 <img width="500" height="450" alt="image" src="https://github.com/user-attachments/assets/a896b355-8368-4281-be09-52fe4daed4b3" />
 
 
