@@ -32,8 +32,6 @@ During this sprint, we began by defining the business questions we aimed to answ
 ## ⚙️ 2️⃣ Implemented Functionalities
 
 
-## ⚙️ 2️⃣ Implemented Functionalities
-
 | # | Feature | Description | 
 |---|---------|-------------|
 | 1 | Authentication (Session Token) | Secure user authentication is implemented using session tokens, allowing persistent login and protected access to app features. |
