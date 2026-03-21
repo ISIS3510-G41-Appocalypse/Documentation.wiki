@@ -63,7 +63,10 @@ This pipeline guarantees consistency, incremental updates, and a fair representa
 ## 🏗️ 4️⃣ Architecture
 
 ### Diagram
-(put image here)
+
+#### Components
+<img width="700" height="650" alt="image" src="https://github.com/user-attachments/assets/d122ed74-5394-45b9-9b42-ae60f602aec4" />
+
 
 ### Patterns
 - MVVM
