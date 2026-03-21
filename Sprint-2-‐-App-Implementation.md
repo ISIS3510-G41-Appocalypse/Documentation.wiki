@@ -78,7 +78,7 @@ Overall, the mobile apps act as clients, the App Service API as an intermediary 
 #### Lower level class implementation
 
 
-<img width="2554" height="400" alt="image" src="https://github.com/user-attachments/assets/08a7e889-2954-488f-9bf4-e822b08e6f32" />
+<img width="2554" height="350" alt="image" src="https://github.com/user-attachments/assets/08a7e889-2954-488f-9bf4-e822b08e6f32" />
 
 
 
