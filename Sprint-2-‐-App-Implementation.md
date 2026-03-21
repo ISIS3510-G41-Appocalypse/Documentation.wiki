@@ -72,10 +72,17 @@ Overall, the mobile apps act as clients, the App Service API as an intermediary 
 
 
 #### Applicatoin Architecture
+This is a higher level diagram of our application architecture. We chose this architecture to decouple UI, business logic, and data access, enabling scalability, easier testing, and flexibility to integrate external services like payments, sensors, and analytics without impacting the UI layer.
+
+<img width="1169" height="1182" alt="image" src="https://github.com/user-attachments/assets/68bc8654-c686-4d76-a8af-b5a62e49789c" />
 
 
 
 #### Lower level class implementation
+
+This component diagram shows the **Happy Ride** architecture based on MVVM and layered design to achieve clear separation of concerns. This structure was chosen to keep the UI independent from business logic and data sources, improving maintainability and scalability.
+The domain layer centralizes core application rules, while the data layer abstracts access to remote and local sources, enabling flexibility and easier integration with external services. The core layer handles cross-cutting concerns like authentication, analytics, and sensors, supporting context-aware and smart features.
+Overall, this architecture allows the app to evolve, integrate new services, and answer business questions without tightly coupling components.
 
 
 <img width="2554" height="350" alt="image" src="https://github.com/user-attachments/assets/08a7e889-2954-488f-9bf4-e822b08e6f32" />
