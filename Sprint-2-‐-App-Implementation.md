@@ -40,7 +40,7 @@ During this sprint, we began by defining the business questions we aimed to answ
 ## 📈 3️⃣ Analytics Pipeline
 
 ### Diagram
-<img width="2251" height="923" alt="image" src="https://github.com/user-attachments/assets/69204d2d-44a4-4eb3-9321-245ce43b9eba" />
+<img width="2000" height="500" alt="image" src="https://github.com/user-attachments/assets/69204d2d-44a4-4eb3-9321-245ce43b9eba" />
 
 ### Flow
 App → Events → Backend → Storage → Analytics → BQ
