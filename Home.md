@@ -21,7 +21,7 @@
 - [**MS6 - UX/UI Design**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS6-%E2%80%90-UX-UI-design)
 - [**MS7 - Native prototype**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/MS7-%E2%80%90-Native-prototype)
 - [**Sprint 2 - App Implementation**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-2---App-Implementation)
-- [**Sprint 2 - App Implementation**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-2-%E2%80%90-App-Implementation)
+- [**Sprint 2 - App Implementation V2**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-2-%E2%80%90-App-Implementation)
 
 
 https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-2-%E2%80%90-App-Implementation
