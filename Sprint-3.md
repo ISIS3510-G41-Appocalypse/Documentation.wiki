@@ -15,3 +15,13 @@ In this section, the analytics pipeline already implemented until Sprint 2 is sh
 
 ## To be
 In addition, it is showed the analytics pipeline design for the while to be implemented in the future sprints. In that sense, the analytics pipelines now includes fixes to the current pipeline.
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/65fd646f-3ebb-4c4c-b7d5-dbdcfa497207" target="_blank">
+    <img 
+      alt="ToBePipeline" 
+      src="https://github.com/user-attachments/assets/65fd646f-3ebb-4c4c-b7d5-dbdcfa497207" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
