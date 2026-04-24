@@ -24,7 +24,7 @@
 
 ## 3️⃣ Sprint 3
 
-- [**Sprint 3 - App Implementation**](Sprint-3---App-Implementation)
+- [**Sprint 3 - App Implementation**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-3-%E2%80%90-App-Implementation)
 
 
 
