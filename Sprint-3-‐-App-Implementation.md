@@ -26,3 +26,7 @@
 
 ## 7. Design Decisions / Rationale
 - por qué eligieron esas estrategias
+
+## 8. Ethics 
+
+- Video
