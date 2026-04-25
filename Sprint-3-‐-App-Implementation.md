@@ -80,7 +80,7 @@ This feature calculates the percentage of rides that a user has cancelled based 
 | 8 | How many riders are sharing their location? | Type 2 | This question is consumed by users within the map interface, as it reflects how many participants are actively sharing their real-time location. It enhances situational awareness and coordination, especially during ride pickup and tracking. |
 
 ### Extra Views 
-These are dashboards for the non type 2 questoins
+**These are dashboards for the non type 2 questoins**
 
 BQ5
 
@@ -88,10 +88,36 @@ BQ5
 
 
 BQ6
+
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/ce3bd559-2350-45c7-8aea-7910e9599225" />
 
+
+
 ## 3. Eventual Connectivity
-- escenarios (sin internet, timeout, etc.)
+
+
+### Auth – Eventual Connectivity
+
+<img width="787" height="1037" alt="image" src="https://github.com/user-attachments/assets/c3da01fe-31cd-40f4-81e7-2838a48cceb9" />
+
+### Auth – Eventual Connectivity
+
+**Scenarios handled:**  
+- No connectivity (user has no internet access)  
+- Timeout (server does not respond in time)  
+
+**Strategy implemented:**  
+We implemented a connection check strategy before and during the authentication request. The system verifies whether the device has an active internet connection and also handles request failures such as timeouts, ensuring that connectivity issues are explicitly detected instead of being treated as generic errors.
+
+**App behavior:**  
+- If there is no internet connection, the app immediately informs the user that the login cannot be performed due to lack of connectivity.  
+- If a timeout occurs, the app notifies the user that the request failed due to network instability and allows them to retry.  
+- In both cases, the app avoids proceeding with the authentication flow and provides clear feedback to the user.  
+
+**Justification:**  
+This approach follows the eventual connectivity principle by assuming that connectivity is not guaranteed at all times. By explicitly checking the connection and handling failures such as timeouts, the system prevents misleading error messages and avoids confusing connectivity issues with functional errors. This improves clarity, reduces user frustration, and ensures that the authentication process behaves consistently under unstable network conditions.
+
+
 - comportamiento de la app
 - Auth
 - home (got que mande a sofi)
