@@ -60,12 +60,24 @@ This feature allows users to reserve a seat in a selected ride. It connects the 
 #### 1. **Accept or Reject Rider from Ride**  
 This feature allows drivers to manage incoming ride requests by accepting or rejecting passengers. It gives drivers control over who joins their ride, improving safety and overall experience.
 
-<img width="800" alt="WhatsApp Image 2026-04-23 at 11 24 37 PM" src="https://github.com/user-attachments/assets/828fc043-9cc8-4a81-8a16-6e23f740bcc8" />
+
+<img width="306" height="306" alt="image" src="https://github.com/user-attachments/assets/0a0ee34c-8095-4066-badd-733e36cc39a2" />
+
 
 #### 2. **What Percentage Has Been Cancelled from the User**  
 This feature calculates the percentage of rides that a user has cancelled based on their history. It provides a reliability indicator that helps other users assess risk when interacting with them. Providing an answer for bussiness question number 4. 
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/6f03270f-2a21-4f5c-ab01-f37fa6f89edf" />
+
+
+#### 3. **Begin a ride or cancel it** 
+This feature allows a driver to change the status of a ride. This is useful to know what users finally arrived and what users didn't. Also In necessary, it allows the driver to cancel a ride (terms and conditions apply).
+
+
+<img width="500" height="1000" alt="WhatsApp Image 2026-04-24 at 8 28 58 PM" src="https://github.com/user-attachments/assets/5e8a4137-b07e-4e6d-8591-2d6d508b6c69" />
+
+ 
+
 
 ---
 
