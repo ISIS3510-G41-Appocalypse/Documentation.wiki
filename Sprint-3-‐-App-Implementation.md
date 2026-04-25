@@ -270,6 +270,6 @@ Additionally, the login request is wrapped with `withTimeoutOrNull(15000)`. This
 
 ---
 
-## 7. Ethics 
+## 7. Ethics And Reflection Video
 
-- [Ethics video](https://www.youtube.com/watch?v=teJBA0QMPKo)
+- [Ethics video](https://youtu.be/45o4GATVTpE)
