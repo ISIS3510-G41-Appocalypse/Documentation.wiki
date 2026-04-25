@@ -215,7 +215,7 @@ We follow a **Network falling back to cache** strategy. When the app has connect
 
 #### Why do you cache  
 
-This strategy is implemented to prevent connectivity-related issues such as *Blank Map* or *Lost Content*, where no data is shown due to lack of internet. By using a cache, the app maintains continuity and avoids empty UI states. Additionally, caching reduces load on the backend and improves performance, as data does not need to be fetched repeatedly. According to the caching strategies described in the course material, using a fallback mechanism ensures that users always have access to meaningful information, even under unstable network conditions. :contentReference[oaicite:0]{index=0}
+This strategy is implemented to prevent connectivity-related issues such as *Blank Map* or *Lost Content*, where no data is shown due to lack of internet. By using a cache, the app maintains continuity and avoids empty UI states. Additionally, caching reduces load on the backend and improves performance, as data does not need to be fetched repeatedly. According to the caching strategies described in the course material, using a fallback mechanism ensures that users always have access to meaningful information, even under unstable network conditions. 
 
 
 
