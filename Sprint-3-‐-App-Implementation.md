@@ -79,7 +79,13 @@ This feature calculates the percentage of rides that a user has cancelled based 
 | 7 | How many available seats are there? | Type 2 | This question is directly consumed by users when selecting a ride, as it provides real-time information about seat availability. It improves the user experience by enabling informed decisions and avoiding overbooking or failed reservations. |
 | 8 | How many riders are sharing their location? | Type 2 | This question is consumed by users within the map interface, as it reflects how many participants are actively sharing their real-time location. It enhances situational awareness and coordination, especially during ride pickup and tracking. |
 
-### Views 
+### Extra Views 
+These are dashboards for the non type 2 questoins
+
+BQ5
+
+<img width="800" height="457" alt="image" src="https://github.com/user-attachments/assets/0a20104f-3972-4e4a-8539-614f0eff71e0" />
+
 
 BQ6
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/ce3bd559-2350-45c7-8aea-7910e9599225" />
