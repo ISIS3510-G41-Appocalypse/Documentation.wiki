@@ -1,7 +1,6 @@
 # Sprint 3
 
 ## 1. 🛠️ Implemented Features
-- lista completa (Sprint 2 + Sprint 3)
 
 ### Map related features
 
