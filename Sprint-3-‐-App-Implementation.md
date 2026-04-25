@@ -1,6 +1,6 @@
 # Sprint 3
 
-## 1. Implemented Features
+## 1. 🛠️ Implemented Features
 - lista completa (Sprint 2 + Sprint 3)
 
 ### Map related features
@@ -30,7 +30,6 @@ _NOTE: since our emulator coordinates are located Google office, when the sensor
 
 This feature allows users to toggle their location sharing on or off, giving them full control over their visibility on the map. It ensures that users can protect their privacy and decide when their real-time location is shared with others.
 
-<img width="782" height="477" alt="image" src="https://github.com/user-attachments/assets/f317d486-a7b0-4a4e-9580-17b4a1d51134" />
 
 
 
@@ -52,6 +51,16 @@ This feature allows users to toggle their location sharing on or off, giving the
 | 5 | How many times has my app been accessed? | Type * | This question combines elements of user-facing insights and internal analytics, making it a mixed-purpose question. While it can be consumed by developers to understand engagement patterns, it can also be presented to users as feedback about their activity. Its impact lies in improving both system understanding and user awareness, though it does not directly enhance immediate decision-making like Type 2 questions. |
 | 6 | How many users are actively using the map feature? | Type 4 | This question is consumed by developers or external stakeholders to understand how the map functionality is being used within the application. It is based on aggregated usage data, such as active users over time, and is typically visualized through dashboards like the one shown in the Maps analytics view. Its impact lies in supporting product decisions, feature prioritization, and potential optimization or monetization strategies, rather than directly improving the user experience in the moment. |
 
+
+
+
+### Views 
+
+
+
+
+BQ6
+<img width="1000" height="397" alt="image" src="https://github.com/user-attachments/assets/ce3bd559-2350-45c7-8aea-7910e9599225" />
 
 
 
