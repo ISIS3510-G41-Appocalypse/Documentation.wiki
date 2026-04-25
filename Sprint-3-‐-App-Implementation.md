@@ -5,20 +5,20 @@
 
 ### Map related features
 
-1. **Map Integration**
+#### 1. **Map Integration**
 
 This feature integrates the Mapbox SDK into the application, enabling an interactive map interface where users can navigate, zoom, and visualize spatial data directly within the app.
 
 <img width="816" height="816" alt="image" src="https://github.com/user-attachments/assets/5ebb664b-0a59-41d4-98a6-1e31118bac9a" />
 
-2. **Real-Time User Location Display**
+#### 2. **Real-Time User Location Display**
 
 This feature allows the application to display the user’s current location in real time using GPS data, providing accurate positioning and improving spatial awareness during ride coordination.
 
 
 <img width="825" height="860" alt="WhatsApp Image 2026-04-23 at 7 53 28 PM" src="https://github.com/user-attachments/assets/39290da7-746c-4826-bb68-149c235371ab" />
 
-3. **Distance Calculation**
+#### 3. **Distance Calculation**
 
 This feature calculates the distance between the user and other riders or drivers based on their geographic coordinates, displaying the result in meters to support better decision-making and coordination. 
 
@@ -26,7 +26,7 @@ _NOTE: since our emulator coordinates are located Google office, when the sensor
 
 <img width="824" height="803" alt="image" src="https://github.com/user-attachments/assets/3d6c9d0c-712e-4e61-a6a7-4c477a3a4a79" />
 
-4. **Toggle Share Location (Privacy Control)**
+#### 4. **Toggle Share Location (Privacy Control)**
 
 This feature allows users to toggle their location sharing on or off, giving them full control over their visibility on the map. It ensures that users can protect their privacy and decide when their real-time location is shared with others.
 
@@ -36,18 +36,18 @@ This feature allows users to toggle their location sharing on or off, giving the
 
 ### Home Related Features
 
-**1. Filter Rides**  
+#### **1. Filter Rides**  
 This feature allows users to filter available rides based on different criteria such as time, location, or preferences. It helps users quickly find rides that best match their needs, improving efficiency and reducing the time spent browsing. Filters can be reset or changed. Validations apply for several of the fields. 
 
 <img width="820" height="587" alt="image" src="https://github.com/user-attachments/assets/c8ea3ef9-2e6c-49e0-afe8-aed9aed5c240" />
 
 
 
-**2. Show Highest Ranking Driver**  
-This feature highlights the driver with the highest rating among available options. It provides users with a quick and reliable choice, increasing trust and helping them make faster decisions. Also it includes extra info like the cancelation risk, which answers bussiness question 3.
+#### **2. Show Highest Ranking Driver**  
+This feature highlights the driver with the highest rating among available options. It provides users with a quick and reliable choice, increasing trust and helping them make faster decisions. Also it includes extra info like the cancelation risk, which answers bussiness question 3. Here you can see a comparison between lewis hamilton and Juan Diego. 
 
 
-<img width="808" height="1086" alt="image" src="https://github.com/user-attachments/assets/10e95e06-c224-4ecf-b0ff-085711c0b4c9" />
+<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/10e95e06-c224-4ecf-b0ff-085711c0b4c9" />
 
 
 **3. Book a Ride**  
