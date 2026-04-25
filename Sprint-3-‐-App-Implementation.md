@@ -9,6 +9,9 @@
 
 This feature integrates the Mapbox SDK into the application, enabling an interactive map interface where users can navigate, zoom, and visualize spatial data directly within the app.
 
+_NOTE: since our emulator coordinates are located Google office, when the sensor is used, it shows its "emulated" coordinates but in a regular phone shows its location_
+
+
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/5ebb664b-0a59-41d4-98a6-1e31118bac9a" />
 
 #### 2. **Real-Time User Location Display**
