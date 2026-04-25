@@ -44,7 +44,7 @@ This feature allows users to filter available rides based on different criteria 
 
 
 #### **2. Show Highest Ranking Driver**  
-This feature highlights the driver with the highest rating among available options. It provides users with a quick and reliable choice, increasing trust and helping them make faster decisions. Also it includes extra info like the cancelation risk, which answers bussiness question 3. Here you can see a comparison between lewis hamilton and Juan Diego. 
+This feature highlights the driver with the highest rating among available options. It provides users with a quick and reliable choice, increasing trust and helping them make faster decisions. Also it includes extra info like the cancelation risk, which answers bussiness question 3. Here you can see a comparison between lewis hamilton and Juan Diego, **where the best driver gets stacked over the other**. 
 
 
 <img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/10e95e06-c224-4ecf-b0ff-085711c0b4c9" />
@@ -64,10 +64,15 @@ This feature allows users to reserve a seat in a selected ride. It connects the 
 **1. Accept or Reject Rider from Ride**  
 This feature allows drivers to manage incoming ride requests by accepting or rejecting passengers. It gives drivers control over who joins their ride, improving safety and overall experience.
 
+<img width="720" height="1600" alt="WhatsApp Image 2026-04-23 at 11 24 37 PM" src="https://github.com/user-attachments/assets/828fc043-9cc8-4a81-8a16-6e23f740bcc8" />
+
 
 
 **2. What Percentage Has Been Cancelled from the User**  
 This feature calculates the percentage of rides that a user has cancelled based on their history. It provides a reliability indicator that helps other users assess risk when interacting with them. Providing an answer for bussiness question number 4. 
+
+<img width="1014" height="299" alt="image" src="https://github.com/user-attachments/assets/6f03270f-2a21-4f5c-ab01-f37fa6f89edf" />
+
 
 
 
