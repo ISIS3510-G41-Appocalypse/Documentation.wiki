@@ -53,7 +53,7 @@ This feature allows users to reserve a seat in a selected ride. It connects the 
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/08dafd0a-1a04-4fc0-9eeb-58590dbf1c28" />
 
----
+--- 
 
 ### Trip Related Funcionalities
 
@@ -107,6 +107,7 @@ BQ6
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/ce3bd559-2350-45c7-8aea-7910e9599225" />
 
 
+---
 
 ## 3. 🌐 Eventual Connectivity
 
@@ -158,24 +159,59 @@ We implemented a connection status verification strategy using a connectivity ch
 This solution directly addresses key connectivity anti-patterns described in the design guidelines. By verifying the connection status before executing any action, the system avoids a *Blocked Application*, where the app freezes due to failed requests. It also prevents *Stuck Progress Notifications*, since no loading process is triggered without connectivity. The use of clear and user-friendly messages eliminates *Non-informative Messages*, ensuring the user understands what is happening and what to do next. Furthermore, by blocking actions that depend on connectivity, the app avoids *Lost Functionality*, where features silently fail, and *Redirection without Connectivity Check*, where users are taken to non-functional screens. This results in a predictable, transparent, and robust user experience under unreliable network conditions.
 
 
+### Create Ride – Eventual Connectivity
 
-- lo que haga andres
+<img width="1335" height="1415" alt="image" src="https://github.com/user-attachments/assets/73e6894c-0122-4c18-b485-cdfe3fc53a5e" />
+
+
+**Scenarios handled:**  
+- Lost User Content  
+- Non-informative Message  
+
+**Strategy implemented:**  
+We implemented a connection status verification strategy combined with informative messages and a temporary caching mechanism using an ArrayMap to store user input data locally while filling the form.
+
+**App behavior:**  
+- If the user loses connectivity while filling the create ride form, the app detects the issue and warns the user immediately.  
+- The information already entered in the form is preserved locally and not lost.  
+- The user can continue interacting with the form and complete the process once connectivity is restored.  
+
+**Justification:**  
+This solution directly addresses the *Lost User Content* antipattern by ensuring that user input is not lost when connectivity issues occur during form interaction. Additionally, by providing a clear warning message, it avoids the *Non-informative Message* antipattern, ensuring that users understand what is happening and what actions they can take. The use of temporary caching through an ArrayMap allows the app to maintain state locally, preventing data loss and improving the overall reliability and user experience under unstable network conditions.
+
+
+
+
+
 - lo que hizo alejo
 - mapa
+
+
+---
+
 
 ## 4. Local Storage Strategy
 - qué guardan
 - cómo
 - por qué
 
+
+---
+
+
 ## 5. Caching Strategy
 - qué cachean
 - cuándo
 - por qué
 
+---
+
+
 ## 6. Multi-threading Strategy
 - dónde usan concurrencia
 - por qué
+
+---
 
 ## 7. Ethics 
 
