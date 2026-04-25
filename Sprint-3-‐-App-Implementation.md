@@ -34,6 +34,42 @@ This feature allows users to toggle their location sharing on or off, giving the
 
 
 
+### Home Related Features
+
+**1. Filter Rides**  
+This feature allows users to filter available rides based on different criteria such as time, location, or preferences. It helps users quickly find rides that best match their needs, improving efficiency and reducing the time spent browsing. Filters can be reset or changed. Validations apply for several of the fields. 
+
+<img width="820" height="587" alt="image" src="https://github.com/user-attachments/assets/c8ea3ef9-2e6c-49e0-afe8-aed9aed5c240" />
+
+
+
+**2. Show Highest Ranking Driver**  
+This feature highlights the driver with the highest rating among available options. It provides users with a quick and reliable choice, increasing trust and helping them make faster decisions. Also it includes extra info like the cancelation risk, which answers bussiness question 3.
+
+
+<img width="808" height="1086" alt="image" src="https://github.com/user-attachments/assets/10e95e06-c224-4ecf-b0ff-085711c0b4c9" />
+
+
+**3. Book a Ride**  
+This feature allows users to reserve a seat in a selected ride. It connects the rider with the driver and confirms participation, making the coordination process structured and seamless. Also it blocks reservation buttons so that the ride does not get to book several rides. 
+
+
+<img width="801" height="612" alt="image" src="https://github.com/user-attachments/assets/08dafd0a-1a04-4fc0-9eeb-58590dbf1c28" />
+
+
+
+### Trip Related Funcionalities
+
+
+**1. Accept or Reject Rider from Ride**  
+This feature allows drivers to manage incoming ride requests by accepting or rejecting passengers. It gives drivers control over who joins their ride, improving safety and overall experience.
+
+
+
+**2. What Percentage Has Been Cancelled from the User**  
+This feature calculates the percentage of rides that a user has cancelled based on their history. It provides a reliability indicator that helps other users assess risk when interacting with them. Providing an answer for bussiness question number 4. 
+
+
 
 
 
@@ -55,7 +91,8 @@ This feature allows users to toggle their location sharing on or off, giving the
 | 6 | How many users are actively using the map feature? | Type 4 | This question is consumed by developers or external stakeholders to understand how the map functionality is being used within the application. It is based on aggregated usage data, such as active users over time, and is typically visualized through dashboards like the one shown in the Maps analytics view. Its impact lies in supporting product decisions, feature prioritization, and potential optimization or monetization strategies, rather than directly improving the user experience in the moment. |
 
 
-
+- How many avivable seats
+- how many riders are sharing their location.
 
 ### Views 
 
@@ -74,6 +111,8 @@ BQ6
 - home (got que mande a sofi)
 - lo que haga andres
 - lo que hizo alejo
+- mapa
+
 
 ## 4. Local Storage Strategy
 - qué guardan
@@ -89,9 +128,7 @@ BQ6
 - dónde usan concurrencia
 - por qué
 
-## 7. Design Decisions / Rationale
-- por qué eligieron esas estrategias
 
-## 8. Ethics 
+## 7. Ethics 
 
 - Video
