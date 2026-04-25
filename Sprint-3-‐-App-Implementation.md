@@ -186,10 +186,7 @@ This solution directly addresses the *Lost User Content* antipattern by ensuring
 ---
 
 
-## 4. Local Storage Strategy
-
-
-## 4. Local Storage Strategy
+## 4.📦 Local Storage Strategy
 
 #### Data saved? 
 
@@ -205,7 +202,7 @@ The main reason for storing the session token locally is to improve user experie
 ---
 
 
-## 5. Caching Strategy
+## 5. 💾 Caching Strategy
 
 ### Catching Strategy - User locations
 
@@ -240,7 +237,7 @@ This strategy is implemented to prevent the *Lost User Content* antipattern, whe
 ---
 
 
-## 6. Multi-threading Strategy
+## 6. 🧵 Multi-threading Strategy
 
 For this sprint, we used Kotlin coroutines n Isolates for flutter mainly for database and API access operations. Many features in the app require communication with backend services, such as authentication, retrieving user data, obtaining driver information, or updating ride-related information. These operations should not block the UI thread, because the interface could freeze while waiting for a network response. To avoid that, we used suspend functions and coroutine scopes, allowing the app to keep responding while requests are executed asynchronously.
 
