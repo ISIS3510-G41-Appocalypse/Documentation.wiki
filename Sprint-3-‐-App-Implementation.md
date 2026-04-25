@@ -27,7 +27,7 @@ _NOTE: since our emulator coordinates are located Google office, when the sensor
 
 #### 4. **Toggle Share Location (Privacy Control)**
 
-This feature allows users to toggle their location sharing on or off, giving them full control over their visibility on the map. It ensures that users can protect their privacy and decide when their real-time location is shared with others.
+This feature allows users to toggle their location sharing on or off, giving them full control over their visibility on the map. It ensures that users can protect their privacy and decide when their real-time location is shared with others. Providing an answer to bussiness question number 8. 
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/e8907584-6f9d-4e26-8582-866aaf880853" />
 
