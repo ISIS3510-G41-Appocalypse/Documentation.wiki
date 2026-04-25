@@ -93,14 +93,15 @@ BQ6
 
 
 
-## 3. Eventual Connectivity
+## 3. 🌐 Eventual Connectivity
+
+
 
 
 ### Auth – Eventual Connectivity
 
 <img width="787" height="1037" alt="image" src="https://github.com/user-attachments/assets/c3da01fe-31cd-40f4-81e7-2838a48cceb9" />
 
-### Auth – Eventual Connectivity
 
 **Scenarios handled:**  
 - No connectivity (user has no internet access)  
@@ -118,9 +119,31 @@ We implemented a connection check strategy before and during the authentication 
 This approach follows the eventual connectivity principle by assuming that connectivity is not guaranteed at all times. By explicitly checking the connection and handling failures such as timeouts, the system prevents misleading error messages and avoids confusing connectivity issues with functional errors. This improves clarity, reduces user frustration, and ensures that the authentication process behaves consistently under unstable network conditions.
 
 
-- comportamiento de la app
-- Auth
-- home (got que mande a sofi)
+### Home – Eventual Connectivity
+
+
+
+**Scenarios handled:**  
+- Blocked Application  
+- Stuck Progress Notification  
+- Non-informative Message  
+- Lost Functionality  
+- Redirection without Connectivity Check  
+
+**Strategy implemented:**  
+We implemented a connection status verification strategy using a connectivity check before executing any action that requires internet, as well as informative messages to communicate failures clearly to the user. Additionally, we prevent navigation to functionalities that depend on connectivity when the device is offline.
+
+**App behavior:**  
+- The app does not attempt to execute booking or publishing actions if there is no connection.  
+- No loading indicators are triggered when connectivity is unavailable, avoiding indefinite waiting states.  
+- The user receives a clear message explaining that an internet connection is required.  
+- The system prevents navigation to actions that cannot be completed without connectivity.  
+
+**Justification:**  
+This solution directly addresses key connectivity anti-patterns described in the design guidelines. By verifying the connection status before executing any action, the system avoids a *Blocked Application*, where the app freezes due to failed requests. It also prevents *Stuck Progress Notifications*, since no loading process is triggered without connectivity. The use of clear and user-friendly messages eliminates *Non-informative Messages*, ensuring the user understands what is happening and what to do next. Furthermore, by blocking actions that depend on connectivity, the app avoids *Lost Functionality*, where features silently fail, and *Redirection without Connectivity Check*, where users are taken to non-functional screens. This results in a predictable, transparent, and robust user experience under unreliable network conditions.
+
+
+
 - lo que haga andres
 - lo que hizo alejo
 - mapa
