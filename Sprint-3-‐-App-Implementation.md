@@ -161,7 +161,7 @@ This solution directly addresses key connectivity anti-patterns described in the
 
 ### Create Ride – Eventual Connectivity
 
-<img width="1335" height="1415" alt="image" src="https://github.com/user-attachments/assets/73e6894c-0122-4c18-b485-cdfe3fc53a5e" />
+<img width="650" height="700" alt="image" src="https://github.com/user-attachments/assets/73e6894c-0122-4c18-b485-cdfe3fc53a5e" />
 
 
 **Scenarios handled:**  
