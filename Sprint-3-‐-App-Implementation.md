@@ -183,33 +183,94 @@ This solution directly addresses the *Lost User Content* antipattern by ensuring
 
 
 
-- lo que hizo alejo
-- mapa
-
-
 ---
 
 
 ## 4. Local Storage Strategy
-- qué guardan
-- cómo
-- por qué
+
+
+## 4. Local Storage Strategy
+
+#### Data saved? 
+
+We store the session token locally on the device after a successful authentication. This token represents the authenticated state of the user and allows the app to identify the user in subsequent requests without requiring them to log in again. The token is a lightweight piece of data that does not include sensitive personal information directly, but it is critical for maintaining the user session. By storing it locally, the app can persist the login state even if the app is closed or the device temporarily loses connectivity.
+
+#### How?
+The session token is stored using a local storage mechanism within the app, allowing it to be accessed whenever needed during the app lifecycle. When the user logs in, the token is saved immediately, and when the app is opened again, the system checks for the existence of this token to determine whether the user is already authenticated. If the user logs out, the token is cleared from local storage to ensure that the session is properly terminated. This approach ensures controlled access to the token while maintaining a simple and efficient storage strategy.
+
+#### Rationale
+The main reason for storing the session token locally is to improve user experience and reduce unnecessary authentication requests. Without this mechanism, users would need to log in every time they open the app, which would be inefficient and frustrating. Additionally, storing the token locally allows the app to function more smoothly under unstable connectivity conditions, as it avoids repeated dependency on network calls for authentication. This strategy also aligns with performance optimization principles, reducing latency and server load while maintaining a consistent and seamless user experience.
 
 
 ---
 
 
 ## 5. Caching Strategy
-- qué cachean
-- cuándo
-- por qué
+
+### Catching Strategy - User locations
+
+#### What do you cache  
+
+We cache the last known locations of users (drivers and riders) displayed on the map. This data is stored in memory using in-app data structures (such as maps/dictionaries), allowing fast access, processing, and rendering without needing to request data from the backend every time. The cached information includes coordinates and identifiers required to display markers on the map.
+
+#### When do you cache  
+
+We follow a **Network falling back to cache** strategy. When the app has connectivity, it retrieves the most up-to-date location data from the backend and updates both the UI and the cache. When connectivity is lost, the system falls back to the cached data, ensuring that previously retrieved information is still available. The cache is refreshed whenever new data is successfully fetched from the network.
+
+#### Why do you cache  
+
+This strategy is implemented to prevent connectivity-related issues such as *Blank Map* or *Lost Content*, where no data is shown due to lack of internet. By using a cache, the app maintains continuity and avoids empty UI states. Additionally, caching reduces load on the backend and improves performance, as data does not need to be fetched repeatedly. According to the caching strategies described in the course material, using a fallback mechanism ensures that users always have access to meaningful information, even under unstable network conditions. :contentReference[oaicite:0]{index=0}
+
+
+
+### 5. Caching Strategy - Create Ride Form
+
+#### What do you cache  
+
+We cache the user input data entered in the “create ride” form. This includes fields such as origin, destination, time, and ride details. The data is stored temporarily in memory using in-app data structures (such as an ArrayMap), allowing the system to retain user input while the form is being completed.
+
+#### When do you cache  
+
+We follow an **Offline First** approach for this interaction. As the user types or modifies fields in the form, the data is immediately stored locally in memory. If connectivity is lost during the process, the cached data remains available and can be reused. Once the ride is successfully created and sent to the backend, the cached data is cleared.
+
+#### Why do you cache  
+
+This strategy is implemented to prevent the *Lost User Content* antipattern, where user input is lost due to connectivity issues. By caching form data locally, the app ensures that user effort is preserved even under unstable network conditions. Additionally, this approach improves user experience by allowing continuity in interaction without forcing the user to restart the process. According to the course material, temporary caching and offline-first strategies are effective when handling user-generated data that must not be lost, especially in environments with intermittent connectivity. :contentReference[oaicite:0]{index=0}
 
 ---
 
 
 ## 6. Multi-threading Strategy
-- dónde usan concurrencia
-- por qué
+
+For this sprint, we used Kotlin coroutines n Isolates for flutter mainly for database and API access operations. Many features in the app require communication with backend services, such as authentication, retrieving user data, obtaining driver information, or updating ride-related information. These operations should not block the UI thread, because the interface could freeze while waiting for a network response. To avoid that, we used suspend functions and coroutine scopes, allowing the app to keep responding while requests are executed asynchronously.
+
+In the authentication example, the repository exposes the login operation as a `suspend fun`. This means the function can be paused while waiting for the backend response without blocking the entire thread. In other words, the app does not keep the UI frozen while the login request is being processed.
+
+<img width="750" height="324" alt="image" src="https://github.com/user-attachments/assets/a76f19bd-1525-4f95-b48c-8e46377626e1" />
+
+The login process is executed inside `viewModelScope.launch`. This creates a coroutine tied to the lifecycle of the ViewModel. Inside that coroutine, the app starts the loading state, calls the repository login function, waits for the result, and then updates the UI state depending on whether the login was successful or not. The same structure is used as a model for other API-related operations in the app.
+
+<img width="809" height="293" alt="image" src="https://github.com/user-attachments/assets/238f35dc-a056-46c3-86b4-d2601809f396" />
+
+
+Main coroutine components in this example:
+
+- **Scope:** `viewModelScope`  
+  The coroutine lives inside the ViewModel. If the ViewModel is destroyed, the coroutine is cancelled too. This prevents unnecessary background work and helps avoid memory leaks.
+
+- **Mode:** `launch`  
+  The coroutine is started in a fire-and-forget style. It is useful here because the result is handled inside the coroutine by updating state variables such as `isLoading`, `loginError`, `sessionToken`, and `isLoggedIn`.
+
+- **Dispatcher:** implicit Main dispatcher through `viewModelScope`  
+  In this case, `viewModelScope.launch` runs from the ViewModel context and is safe for updating UI-related state. The suspended repository call allows the network request to be executed asynchronously without freezing the interface. For backend/API operations, this follows the idea of keeping long-running work away from blocking the main UI flow.
+
+Additionally, the login request is wrapped with `withTimeoutOrNull(15000)`. This prevents the coroutine from waiting indefinitely for a backend response. If the server does not respond within the defined time, the operation returns `null`, and the app can show an appropriate error message instead of getting stuck in a loading state.
+
+
+
+
+
+
 
 ---
 
