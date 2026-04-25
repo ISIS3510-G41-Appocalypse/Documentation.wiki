@@ -8,21 +8,25 @@
 1. **Map Integration**
 
 This feature integrates the Mapbox SDK into the application, enabling an interactive map interface where users can navigate, zoom, and visualize spatial data directly within the app.
+
 <img width="816" height="816" alt="image" src="https://github.com/user-attachments/assets/5ebb664b-0a59-41d4-98a6-1e31118bac9a" />
 
 2. **Real-Time User Location Display**
 
 This feature allows the application to display the user’s current location in real time using GPS data, providing accurate positioning and improving spatial awareness during ride coordination.
 
+
 <img width="825" height="860" alt="WhatsApp Image 2026-04-23 at 7 53 28 PM" src="https://github.com/user-attachments/assets/39290da7-746c-4826-bb68-149c235371ab" />
 
-3. Distance Calculation
+3. **Distance Calculation**
 
-This feature calculates the distance between the user and other riders or drivers based on their geographic coordinates, displaying the result in meters to support better decision-making and coordination.
+This feature calculates the distance between the user and other riders or drivers based on their geographic coordinates, displaying the result in meters to support better decision-making and coordination. 
+
+_NOTE: since our emulator coordinates are located Google office, when the sensor is used, it seems like we are extremely far_
 
 <img width="824" height="803" alt="image" src="https://github.com/user-attachments/assets/3d6c9d0c-712e-4e61-a6a7-4c477a3a4a79" />
 
-4. Toggle Share Location (Privacy Control)
+4. **Toggle Share Location (Privacy Control)**
 
 This feature allows users to toggle their location sharing on or off, giving them full control over their visibility on the map. It ensures that users can protect their privacy and decide when their real-time location is shared with others.
 
