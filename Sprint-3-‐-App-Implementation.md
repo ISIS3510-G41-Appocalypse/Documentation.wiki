@@ -9,14 +9,13 @@
 
 This feature integrates the Mapbox SDK into the application, enabling an interactive map interface where users can navigate, zoom, and visualize spatial data directly within the app.
 
-<img width="816" height="816" alt="image" src="https://github.com/user-attachments/assets/5ebb664b-0a59-41d4-98a6-1e31118bac9a" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/5ebb664b-0a59-41d4-98a6-1e31118bac9a" />
 
 #### 2. **Real-Time User Location Display**
 
 This feature allows the application to display the user’s current location in real time using GPS data, providing accurate positioning and improving spatial awareness during ride coordination.
 
-
-<img width="825" height="860" alt="WhatsApp Image 2026-04-23 at 7 53 28 PM" src="https://github.com/user-attachments/assets/39290da7-746c-4826-bb68-149c235371ab" />
+<img width="800" alt="WhatsApp Image 2026-04-23 at 7 53 28 PM" src="https://github.com/user-attachments/assets/39290da7-746c-4826-bb68-149c235371ab" />
 
 #### 3. **Distance Calculation**
 
@@ -24,65 +23,48 @@ This feature calculates the distance between the user and other riders or driver
 
 _NOTE: since our emulator coordinates are located Google office, when the sensor is used, it seems like we are extremely far_
 
-<img width="824" height="803" alt="image" src="https://github.com/user-attachments/assets/3d6c9d0c-712e-4e61-a6a7-4c477a3a4a79" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/3d6c9d0c-712e-4e61-a6a7-4c477a3a4a79" />
 
 #### 4. **Toggle Share Location (Privacy Control)**
 
 This feature allows users to toggle their location sharing on or off, giving them full control over their visibility on the map. It ensures that users can protect their privacy and decide when their real-time location is shared with others.
 
-<img width="575" height="378" alt="image" src="https://github.com/user-attachments/assets/e8907584-6f9d-4e26-8582-866aaf880853" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/e8907584-6f9d-4e26-8582-866aaf880853" />
 
-
+---
 
 ### Home Related Features
 
-#### **1. Filter Rides**  
+#### 1. **Filter Rides**  
 This feature allows users to filter available rides based on different criteria such as time, location, or preferences. It helps users quickly find rides that best match their needs, improving efficiency and reducing the time spent browsing. Filters can be reset or changed. Validations apply for several of the fields. 
 
-<img width="820" height="587" alt="image" src="https://github.com/user-attachments/assets/c8ea3ef9-2e6c-49e0-afe8-aed9aed5c240" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/c8ea3ef9-2e6c-49e0-afe8-aed9aed5c240" />
 
-
-
-#### **2. Show Highest Ranking Driver**  
+#### 2. **Show Highest Ranking Driver**  
 This feature highlights the driver with the highest rating among available options. It provides users with a quick and reliable choice, increasing trust and helping them make faster decisions. Also it includes extra info like the cancelation risk, which answers bussiness question 3. Here you can see a comparison between lewis hamilton and Juan Diego, **where the best driver gets stacked over the other**. 
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/10e95e06-c224-4ecf-b0ff-085711c0b4c9" />
 
-<img width="600" height="800" alt="image" src="https://github.com/user-attachments/assets/10e95e06-c224-4ecf-b0ff-085711c0b4c9" />
-
-
-**3. Book a Ride**  
+#### 3. **Book a Ride**  
 This feature allows users to reserve a seat in a selected ride. It connects the rider with the driver and confirms participation, making the coordination process structured and seamless. Also it blocks reservation buttons so that the ride does not get to book several rides. 
 
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/08dafd0a-1a04-4fc0-9eeb-58590dbf1c28" />
 
-<img width="801" height="612" alt="image" src="https://github.com/user-attachments/assets/08dafd0a-1a04-4fc0-9eeb-58590dbf1c28" />
-
-
+---
 
 ### Trip Related Funcionalities
 
-
-**1. Accept or Reject Rider from Ride**  
+#### 1. **Accept or Reject Rider from Ride**  
 This feature allows drivers to manage incoming ride requests by accepting or rejecting passengers. It gives drivers control over who joins their ride, improving safety and overall experience.
 
-<img width="720" height="1600" alt="WhatsApp Image 2026-04-23 at 11 24 37 PM" src="https://github.com/user-attachments/assets/828fc043-9cc8-4a81-8a16-6e23f740bcc8" />
+<img width="800" alt="WhatsApp Image 2026-04-23 at 11 24 37 PM" src="https://github.com/user-attachments/assets/828fc043-9cc8-4a81-8a16-6e23f740bcc8" />
 
-
-
-**2. What Percentage Has Been Cancelled from the User**  
+#### 2. **What Percentage Has Been Cancelled from the User**  
 This feature calculates the percentage of rides that a user has cancelled based on their history. It provides a reliability indicator that helps other users assess risk when interacting with them. Providing an answer for bussiness question number 4. 
 
-<img width="1014" height="299" alt="image" src="https://github.com/user-attachments/assets/6f03270f-2a21-4f5c-ab01-f37fa6f89edf" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/6f03270f-2a21-4f5c-ab01-f37fa6f89edf" />
 
-
-
-
-
-
-
-
-
-
-
+---
 
 ## 🧠 Business Questions (Sprint 3)
 
@@ -94,20 +76,13 @@ This feature calculates the percentage of rides that a user has cancelled based 
 | 4 | What are the cancellation odds of a rider? | Type 2 | This question is consumed by drivers within the app to evaluate the risk associated with accepting certain passengers. It is a service that improves the overall system experience by helping drivers avoid unreliable riders, increasing efficiency and fairness in ride allocation. |
 | 5 | How many times has my app been accessed? | Type * | This question combines elements of user-facing insights and internal analytics, making it a mixed-purpose question. While it can be consumed by developers to understand engagement patterns, it can also be presented to users as feedback about their activity. Its impact lies in improving both system understanding and user awareness, though it does not directly enhance immediate decision-making like Type 2 questions. |
 | 6 | How many users are actively using the map feature? | Type 4 | This question is consumed by developers or external stakeholders to understand how the map functionality is being used within the application. It is based on aggregated usage data, such as active users over time, and is typically visualized through dashboards like the one shown in the Maps analytics view. Its impact lies in supporting product decisions, feature prioritization, and potential optimization or monetization strategies, rather than directly improving the user experience in the moment. |
-
-
-- How many avivable seats
-- how many riders are sharing their location.
+| 7 | How many available seats are there? | Type 2 | This question is directly consumed by users when selecting a ride, as it provides real-time information about seat availability. It improves the user experience by enabling informed decisions and avoiding overbooking or failed reservations. |
+| 8 | How many riders are sharing their location? | Type 2 | This question is consumed by users within the map interface, as it reflects how many participants are actively sharing their real-time location. It enhances situational awareness and coordination, especially during ride pickup and tracking. |
 
 ### Views 
 
-
-
-
 BQ6
-<img width="1000" height="397" alt="image" src="https://github.com/user-attachments/assets/ce3bd559-2350-45c7-8aea-7910e9599225" />
-
-
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/ce3bd559-2350-45c7-8aea-7910e9599225" />
 
 ## 3. Eventual Connectivity
 - escenarios (sin internet, timeout, etc.)
@@ -117,7 +92,6 @@ BQ6
 - lo que haga andres
 - lo que hizo alejo
 - mapa
-
 
 ## 4. Local Storage Strategy
 - qué guardan
@@ -132,7 +106,6 @@ BQ6
 ## 6. Multi-threading Strategy
 - dónde usan concurrencia
 - por qué
-
 
 ## 7. Ethics 
 
