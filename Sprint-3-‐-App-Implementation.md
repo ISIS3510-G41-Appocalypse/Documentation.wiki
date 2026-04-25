@@ -30,6 +30,9 @@ _NOTE: since our emulator coordinates are located Google office, when the sensor
 
 This feature allows users to toggle their location sharing on or off, giving them full control over their visibility on the map. It ensures that users can protect their privacy and decide when their real-time location is shared with others.
 
+<img width="575" height="378" alt="image" src="https://github.com/user-attachments/assets/e8907584-6f9d-4e26-8582-866aaf880853" />
+
+
 
 
 
