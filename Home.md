@@ -28,5 +28,5 @@
 
 ## 4️⃣ Sprint 4
 
-- [**Sprint 4 - App Implementation**]()
+- [**Sprint 4 - App Implementation**](https://github.com/ISIS3510-G41-Appocalypse/Documentation/wiki/Sprint-4-%E2%80%90-App-implementation)
 
