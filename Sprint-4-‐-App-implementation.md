@@ -1,8 +1,8 @@
-# 1️⃣ Value proposition.
+# 1️⃣ Value proposition
 ...
 
-# 2️⃣ Micro-optimizations strategies.
+# 2️⃣ Micro-optimizations strategies
 ...
 
-# 3️⃣ Implementation details.
+# 3️⃣ Implementation details
 ...
