@@ -24,9 +24,14 @@ Value proposition justification
 
 ## Sprint 2 
 ### Funcionalidades
-- Description
-- Screenshots
-- Important implementation details
+| Functionality | Description |
+|---|---|
+| **Authentication** | Users can securely register and log into the application using Supabase authentication services. The feature manages user sessions and credentials validation to control access to the platform. |
+| **Sensor Functionality — GPS Coordinates** | The application uses device GPS sensors to retrieve real-time user coordinates. This functionality supports ride tracking, map visualization, and live rider/driver positioning. |
+| **Type 2 Question Functionalities** | The app implements analytical features related to Business Questions, including rider cancellation probability, driver/rider ratings, and dynamic information cards displayed on the home page. |
+| **External Services Integration** | The application integrates external services such as Supabase for backend/database management and Mapbox for map rendering, geolocation, and route visualization. |
+| **Context-Aware Features** | The app adapts functionality depending on contextual information such as nearby riders, active rides, or battery conditions. Examples include ride proximity behaviors and adaptive UI behavior for specific scenarios. |
+| **Smart Notifications** | The application sends intelligent notifications when users are geographically close to each other or when important ride-related events occur. |
 
 
 ### Business Questions (BQs)
