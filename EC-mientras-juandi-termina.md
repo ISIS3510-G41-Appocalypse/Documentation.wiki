@@ -110,7 +110,9 @@ Relevant components:
 ## Create Ride
 ### Eventual connectivity strategy
 The Create Ride flow implements connectivity-aware behavior to prevent failed submissions and ensure consistency when network conditions are unstable.
+
 When the user attempts to publish a ride without internet connectivity, the UI enters a blocked state that prevents further interactions. This avoids inconsistent submissions and ensures the user is aware that the operation cannot be completed immediately.
+
 If connectivity is lost during form completion, the application does not discard user input. Instead, the current state of the form is preserved and stored locally so the user can retry the operation later without losing progress.
 
 Relevant components:
@@ -122,7 +124,9 @@ Relevant components:
 ### Local caching strategy
 
 The Create Ride form uses an in-memory singleton cache implemented through CacheManager, which stores the current form state inside an ArrayMap.
+
 This allows users to freely navigate between different screens within the app without losing partially completed ride creation data. The cache is lightweight, fast, and scoped to the current application session.
+
 However, since in-memory storage is volatile, the cache is complemented with persistent local storage to ensure durability across application restarts.
 
 Relevant components:
@@ -134,7 +138,9 @@ Relevant components:
 ### Local storage strategy
 
 To ensure persistence beyond the application lifecycle, the Create Ride flow uses LocalStorageManager, which stores form data in app-specific internal storage files.
+
 This guarantees that even if the application is closed or terminated by the system, the user’s partially completed ride creation form can be restored when returning to the app.
+
 This strategy is particularly important for long or multi-step forms, reducing data loss and improving user experience during interrupted sessions.
 
 Relevant components:
@@ -145,6 +151,7 @@ Relevant components:
 ### Multi-threading strategy
 
 Create Ride operations use Kotlin coroutines to ensure that form persistence and submission logic do not block the main UI thread.
+
 Form saving operations to local storage are executed asynchronously, while UI state updates remain responsive and immediate. Network-related publish operations are executed on Dispatchers.IO through repository suspend functions.
 
 - Scope: `viewModelScope`
