@@ -56,6 +56,89 @@ This prevents GUI lag, blocked screens, and ANRs during authentication operation
 
 ---
 
+### 🏠 Home
+
+#### 🌐 Eventual Connectivity Strategy
+
+The Home screen implements connectivity-aware behavior using `NetworkHelper` to observe real network changes and validate internet availability before loading or interacting with ride data.
+
+When the device goes offline, `applyOfflineState()` clears the rides feed and recommendations, and blocks any actions that require backend access. Unlike the Trips screen, Home does not restore cached rides when offline — it displays an explicit no-connection state instead.
+
+When connectivity is restored, `handleNetworkState(true)` clears the offline flag and triggers `loadRides()` to refresh the feed from the backend.
+
+| Relevant Component | Purpose |
+|---|---|
+| `NetworkHelper` | Observes network changes and validates real internet using `NET_CAPABILITY_VALIDATED`. |
+| `HomeViewModel` | Reacts to connectivity changes via `observeNetworkChanges()` and `handleNetworkState()`. |
+| `applyOfflineState()` | Clears rides, recommendations and marks `isOffline = true`. |
+| `HomeScreen` | Displays `OfflineStateView` when `uiState.isOffline` is true. |
+
+```kotlin
+private fun handleNetworkState(hasInternet: Boolean) {
+    if (!hasInternet) {
+        applyOfflineState()
+        lastConnectionState = false
+        return
+    }
+
+    if (uiState.isOffline || lastConnectionState != true) {
+        uiState = uiState.copy(isOffline = false, errorMessage = "")
+        lastConnectionState = true
+        loadRides()
+    } else {
+        uiState = uiState.copy(isOffline = false, errorMessage = "")
+    }
+}
+```
+
+#### 🧵 Multi-threading Strategy
+
+Home loads its data asynchronously using Kotlin coroutines to avoid blocking the main UI thread. Independent data sources — vehicles, zones, and rides — are fetched concurrently using `async` and `await`. Ride recommendations are also loaded in parallel per ride using `async` and `awaitAll()`.
+
+All network operations run on `Dispatchers.IO` through `withContext`, while `uiState` updates happen on the main thread so Compose can react to them.
+
+| Element | Implementation |
+|---|---|
+| Scope | `viewModelScope` |
+| Dispatcher | `Dispatchers.IO` |
+| Behavior | Asynchronous with parallel data loading |
+
+| Relevant Component | Purpose |
+|---|---|
+| `viewModelScope` | Ties coroutine lifecycle to the ViewModel. |
+| `Dispatchers.IO` | Moves network and repository calls off the main thread. |
+| `loadHomeDataInParallel()` | Fetches vehicles, zones and rides concurrently using `async`. |
+| `loadRecommendationsForRides()` | Fetches per-ride recommendations concurrently using `async` and `awaitAll()`. |
+| `HomeViewModel` | Launches background operations and updates `uiState` reactively. |
+
+```kotlin
+viewModelScope.launch {
+    val homeData = withContext(Dispatchers.IO) {
+        loadHomeDataInParallel(token)
+    }
+
+    withContext(Dispatchers.IO) {
+        resolveCurrentUserFromToken(token)
+    }
+}
+```
+
+```kotlin
+private suspend fun loadHomeDataInParallel(token: String): HomeDataResult = coroutineScope {
+    val vehiclesJob = async { vehicleRepository.getUserVehicles() }
+    val zonesJob    = async { zoneRepository.getZones() }
+    val ridesJob    = async { ridesRepository.getRides(token) }
+
+    HomeDataResult(
+        rides    = ridesJob.await(),
+        zones    = zonesJob.await(),
+        vehicles = vehiclesJob.await(),
+        isDriver = vehiclesJob.await().isNotEmpty()
+    )
+}
+```
+---
+
 ### 🚗 Reservation Management
 
 #### 🌐 Eventual Connectivity Strategy
