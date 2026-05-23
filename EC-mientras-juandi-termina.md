@@ -24,6 +24,7 @@ Evidence:
       alt="Register EC." 
       src="https://github.com/user-attachments/assets/83a84173-473d-481b-9e75-f03498e7b9ef" 
       style="max-width: 100%; height: auto;"
+      width=300
     />
   </a>
 </p>
