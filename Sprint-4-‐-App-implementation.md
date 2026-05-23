@@ -667,7 +667,516 @@ The main improvements were:
 - cleanup of stale rating state.
 
 Overall, Home now processes fewer unnecessary rides, and Trips is lighter during its initial load. The most important performance improvement was observed in memory usage before opening the map, especially in the Graphics category.
+
 ## 🧩 Flutter
+
+This section documents the micro-optimization work implemented in the Flutter version of the app. The objective was to evaluate the app with Flutter DevTools before the optimizations, identify unnecessary processing or rendering work, implement code-level improvements, and then profile the app again to validate the impact of the changes.
+
+The analysis focused mainly on:
+
+| Area Evaluated | Reason |
+|---|---|
+| **Login and initial ride offer loading** | This flow loads a large amount of app information after authentication and may trigger several backend requests at the same time. |
+| **Ride offer and reservation flow** | These screens depend on backend data and can be affected by repeated or non-centralized endpoint calls. |
+| **Active ride screen with GPS tracking** | GPS updates can generate repeated location reads, distance calculations, map refreshes, and UI rendering work. |
+| **Ride lifecycle flow** | The full ride process includes reservation, acceptance, ride start, active tracking, finish, payment, and rating, making it a representative real-use scenario. |
+
+---
+
+### 🧪 Profiling Methodology
+
+Before implementing the micro-optimizations, the app was executed and evaluated using **Flutter DevTools**. The test was performed on a real usage flow instead of isolated screens, because the objective was to observe how the app behaved during a realistic ride experience.
+
+The profiling tools used were:
+
+| Tool | Purpose |
+|---|---|
+| **Performance View** | Used to analyze Flutter frames, UI thread activity, raster activity, and jank frames. |
+| **CPU Profiler / CPU Flame Chart** | Used to identify expensive operations, asynchronous callbacks, timers, GPS-related activity, rendering work, and repeated execution paths. |
+| **Network behavior observation** | Used to identify repeated endpoint usage and opportunities to centralize backend access logic. |
+
+The app flow was recorded while performing the following actions:
+
+1. Open the application.
+2. Log into the platform.
+3. Load and review the available ride offers.
+4. Create a ride offer.
+5. Reserve an available ride.
+6. Accept the reservation as a driver.
+7. Start the ride.
+8. Stay for a longer period in the active ride screen to observe GPS behavior.
+9. Finish the ride.
+10. Complete the payment process.
+11. Rate the trip after completion.
+
+This flow was selected because it activates the most important user-facing and technical features of the app: authentication, backend fetching, ride offer loading, reservation management, GPS tracking, ride state updates, payment confirmation, and rating submission.
+
+---
+
+### 📹 Before Optimization Evidence
+
+<img width="1600" height="479" alt="WhatsApp Image 2026-05-23 at 3 59 22 AM" src="https://github.com/user-attachments/assets/3c3ed7f1-9fdb-48b8-b719-bd83a6ed8f7e" />
+<img width="1600" height="256" alt="WhatsApp Image 2026-05-23 at 4 00 44 AM" src="https://github.com/user-attachments/assets/5a399814-f3de-4611-8a80-4913bd6d582d" />
+
+---
+
+## 🔎 Initial Profiling Insights
+
+#### 1. CPU Flame Chart Evidence
+
+The CPU Flame Chart showed activity related to location processing, asynchronous callbacks, timers, MethodChannel communication, and Flutter frame rendering.
+
+Relevant observed patterns included:
+
+| Evidence in Flame Chart | Interpretation |
+|---|---|
+| **Geolocator / location-related calls** | The app was actively receiving and processing GPS updates. |
+| **MethodChannel activity** | Flutter was communicating with native Android services for location-related operations. |
+| **Timers and asynchronous callbacks** | The active ride flow included repeated asynchronous processing. |
+| **drawFrame and rendering pipeline calls** | Location and state updates were connected with UI rendering work. |
+
+This suggested that the GPS-based feature was a valid candidate for micro-optimization, because location updates could trigger repeated distance calculations, map updates, and UI refreshes.
+
+#### 2. Flutter Frames Evidence
+
+The Flutter frames analysis showed several jank frames during the recorded flow. Some frames exceeded the expected frame budget for maintaining smooth 60 FPS performance.
+
+This means that, at specific moments, the app required more time than expected to process or render frames. These moments were mainly associated with:
+
+| Moment | Possible Cause |
+|---|---|
+| **Initial loading after login** | Large data loading and repeated backend-related operations. |
+| **Ride offer loading** | Backend calls and UI rendering happening close together. |
+| **Active ride with GPS tracking** | Frequent location updates, map updates, and UI refreshes. |
+
+This evidence supported the decision to optimize both the data-fetching layer and the GPS/map behavior.
+
+---
+
+## ⚙️ Implemented Micro-Optimizations
+
+### 1. 🗺️ Early Stop of Map Tracking and Location Sharing
+
+#### Problem
+
+Originally, the ride map flow could remain active until the trip was formally finished. This meant that the app could continue:
+
+- requesting the rider’s location,
+- publishing location updates,
+- refreshing map information,
+- rendering map-related UI,
+- consuming CPU, battery, and network resources.
+
+This was unnecessary once the rider had already been picked up or when all passengers had already been collected.
+
+#### Before Optimization
+
+The previous behavior can be represented as follows:
+
+```dart
+Future<void> loadRiderRideMap({
+  required String rideId,
+  required int? riderUserId,
+  required int driverUserId,
+  required String driverName,
+}) async {
+  final currentLocation = await locationService.getCurrentLocation();
+
+  if (riderUserId != null) {
+    await _publishUserLocationIfMoved(
+      rideId: rideId,
+      userId: riderUserId,
+      latitude: currentLocation.latitude,
+      longitude: currentLocation.longitude,
+    );
+  }
+
+  final result = await getRideMapLocations(
+    rideId: rideId,
+    passengerNamesByUserId: {driverUserId: driverName},
+    originLatitude: currentLocation.latitude,
+    originLongitude: currentLocation.longitude,
+  );
+
+  // Map flow remained active until ride completion.
+}
+```
+
+In this model, location sharing and map updates could continue even after they stopped adding value to the user experience.
+
+#### Optimization Implemented
+
+We added logic to stop the map flow as soon as location tracking is no longer useful.
+
+##### Rider-side optimization
+
+```dart
+if (riderUserId != null) {
+  final canShareLocation = await _canCurrentUserShareLocation(
+    rideId: rideId,
+    userId: riderUserId,
+  );
+
+  if (!canShareLocation) {
+    stopRealtimeUpdates();
+    _emitIfOpen(
+      state.copyWith(
+        status: RideMapStatus.empty,
+        locations: const [],
+        driverLatitude: null,
+        driverLongitude: null,
+        message: 'Ya fuiste recogido. El mapa se detuvo.',
+        isOffline: false,
+        isPermissionBlocked: false,
+      ),
+    );
+    return;
+  }
+}
+```
+
+##### Driver-side optimization
+
+```dart
+if (nextLocations.isEmpty) {
+  stopRealtimeUpdates();
+  _emitIfOpen(
+    state.copyWith(
+      status: RideMapStatus.empty,
+      locations: const [],
+      message:
+          'Todos los pasajeros fueron recogidos. El mapa se detuvo.',
+      clearMessage: false,
+      isOffline: false,
+    ),
+  );
+  return;
+}
+```
+
+#### Why This Is a Micro-Optimization
+
+This optimization does not change the main business logic of the ride. Instead, it reduces unnecessary technical work once the map is no longer needed.
+
+| Improvement | Impact |
+|---|---|
+| **Fewer GPS reads** | Reduces device sensor usage. |
+| **Fewer location publishes** | Reduces network activity. |
+| **Fewer map updates** | Reduces rendering and UI work. |
+| **Less background processing** | Improves CPU and battery behavior. |
+| **Clearer user state** | Users receive a message when map tracking stops. |
+
+---
+
+### 2. 🔗 Centralization of Endpoints and Remote Access Logic
+
+#### Problem
+
+Before this optimization, endpoint usage and request logic were more repetitive and distributed across different remote data sources. This produced:
+
+- duplicated request-building logic,
+- repeated hardcoded endpoint strings,
+- higher maintenance cost,
+- higher risk of inconsistencies,
+- repeated logic in backend access paths.
+
+Although this was not the heaviest rendering problem, it created unnecessary complexity in repeated data operations.
+
+#### Before Optimization
+
+A representative version of the previous logic would look like this:
+
+```dart
+final userResponse = await dio.get(
+  '/rest/v1/users',
+  queryParameters: {'auth_id': 'eq.${auth.authId}', 'select': '*'},
+);
+
+final riderResponse = await dio.get(
+  '/rest/v1/riders',
+  queryParameters: {'user_id': 'eq.$userId'},
+);
+
+final driverResponse = await dio.get(
+  '/rest/v1/drivers',
+  queryParameters: {'user_id': 'eq.$userId'},
+);
+```
+
+This pattern repeated endpoint strings and query-building logic in different parts of the data layer.
+
+#### Optimization Implemented
+
+We centralized endpoints in a single constants file:
+
+```dart
+class ApiConstants {
+  static const String users = '/rest/v1/users';
+  static const String riders = '/rest/v1/riders';
+  static const String drivers = '/rest/v1/drivers';
+  static const String rides = '/rest/v1/rides';
+  static const String vehicles = '/rest/v1/vehicles';
+  static const String zones = '/rest/v1/zones';
+  static const String userSharedLocations = '/rest/v1/user_shared_locations';
+
+  static String rpc(String functionName) => '/rest/v1/rpc/$functionName';
+}
+```
+
+We also encapsulated repeated profile-loading logic:
+
+```dart
+final rider = await _loadProfile(
+  endpoint: ApiConstants.riders,
+  userId: userId,
+);
+
+final driver = await _loadProfile(
+  endpoint: ApiConstants.drivers,
+  userId: userId,
+);
+```
+
+Helper method:
+
+```dart
+Future<ProfileModel?> _loadProfile({
+  required String endpoint,
+  required int userId,
+}) async {
+  final response = await dio.get(
+    endpoint,
+    queryParameters: {'user_id': 'eq.$userId'},
+  );
+
+  final data = response.data as List<dynamic>;
+  if (data.isEmpty) {
+    return null;
+  }
+
+  return ProfileModel.fromJson(data.first as Map<String, dynamic>);
+}
+```
+
+Another centralized endpoint example:
+
+```dart
+final response = await dio.get(
+  ApiConstants.userSharedLocations,
+  queryParameters: {
+    'select':
+        'id,user_id,ride_id,latitude,longitude,timestamp,is_sharing_enabled',
+    'ride_id': 'eq.$rideId',
+    'user_id': 'in.(${userIds.join(',')})',
+    'is_sharing_enabled': 'eq.true',
+    'order': 'timestamp.desc',
+  },
+);
+```
+
+#### Why This Is a Micro-Optimization
+
+This optimization improves the data layer by reducing duplicated work and making remote access more consistent.
+
+| Improvement | Impact |
+|---|---|
+| **Centralized endpoint definitions** | Reduces repeated hardcoded strings. |
+| **Reusable helper methods** | Avoids duplicated request logic. |
+| **Consistent request structure** | Reduces the risk of mismatched queries. |
+| **Simpler maintenance** | Makes future endpoint changes safer and faster. |
+| **Cleaner repeated execution paths** | Improves readability and reduces unnecessary logic duplication. |
+
+---
+
+### 3. 📡 Replacing Periodic Polling with Event-Driven Realtime Updates
+
+#### Problem
+
+Before this optimization, a typical way to keep ride screens updated was to poll every few seconds. This means the app could repeatedly ask the backend for updates even when nothing had changed.
+
+That strategy can produce:
+
+- unnecessary network requests,
+- repeated rebuilds,
+- CPU usage during stable periods,
+- battery consumption,
+- unnecessary timeline activity.
+
+#### Before Optimization
+
+A representative polling-based approach would look like this:
+
+```dart
+Timer.periodic(const Duration(seconds: 5), (_) async {
+  await loadActiveRide(riderId: riderId);
+});
+```
+
+or:
+
+```dart
+Timer.periodic(const Duration(seconds: 5), (_) async {
+  await loadActiveRide(driverId: driverId);
+});
+```
+
+This means the screen refreshes repeatedly, even if the ride state remains unchanged.
+
+#### Optimization Implemented
+
+We replaced periodic polling with event-driven realtime updates. Now the app subscribes to relevant ride or reservation changes and reloads only when something actually changes.
+
+##### Driver-side realtime subscription
+
+```dart
+void _syncRealtimeSubscription(String rideId) {
+  if (_subscribedRideId == rideId) {
+    return;
+  }
+
+  _clearRealtimeSubscription();
+  _subscribedRideId = rideId;
+  _activeRideSubscription = realtimeService.watchDriverRide(
+    rideId: rideId,
+    onChange: _handleRealtimeChange,
+  );
+}
+
+void _handleRealtimeChange() {
+  if (_isRealtimeReloadRunning || isClosed) {
+    return;
+  }
+
+  _isRealtimeReloadRunning = true;
+  reloadActiveRide().whenComplete(() {
+    _isRealtimeReloadRunning = false;
+  });
+}
+```
+
+##### Rider-side realtime subscription
+
+```dart
+void _syncRealtimeSubscription({
+  required String rideId,
+  required String reservationId,
+}) {
+  final key = '$rideId|$reservationId';
+  if (_subscribedRideKey == key) {
+    return;
+  }
+
+  _clearRealtimeSubscription();
+  _subscribedRideKey = key;
+  _activeRideSubscription = realtimeService.watchRiderRide(
+    rideId: rideId,
+    reservationId: reservationId,
+    onChange: _handleRealtimeChange,
+  );
+}
+
+void _handleRealtimeChange() {
+  if (_isRealtimeReloadRunning || isClosed) {
+    return;
+  }
+
+  _isRealtimeReloadRunning = true;
+  reloadActiveRide().whenComplete(() {
+    _isRealtimeReloadRunning = false;
+  });
+}
+```
+
+#### Why This Is a Micro-Optimization
+
+This optimization reduces background work by updating the app only when relevant data changes.
+
+| Improvement | Impact |
+|---|---|
+| **No blind polling** | Avoids refresh cycles when nothing changed. |
+| **Fewer redundant network calls** | Reduces backend and network usage. |
+| **Fewer repeated UI rebuilds** | Improves UI stability. |
+| **Lower CPU activity during idle states** | Reduces unnecessary background work. |
+| **Faster reaction to real changes** | Updates happen when relevant events occur. |
+
+---
+
+## 📊 After Optimization Profiling
+
+After implementing the micro-optimizations, the same user flow was tested again using Flutter DevTools.
+
+The second profiling session followed the same sequence used in the initial test:
+
+1. Open the app.
+2. Log in.
+3. Load ride offers.
+4. Create a ride offer.
+5. Reserve a ride.
+6. Accept the reservation.
+7. Start the ride.
+8. Stay in the active ride screen to observe GPS behavior.
+9. Finish the ride.
+10. Complete payment.
+11. Rate the trip.
+
+---
+
+### ✅ Results After Optimization
+
+#### 1. Reduced GPS and map execution over time
+
+After the optimization, map tracking and location sharing stopped earlier when the rider had already been picked up or when all passengers had been collected.
+
+This reduced unnecessary processing over time because the app no longer continued location sharing and map updates until the formal end of the ride.
+
+| Before Optimization | After Optimization |
+|---|---|
+| Location sharing could continue until the ride ended. | Location sharing stops when it is no longer useful. |
+| Map updates could continue after pickup. | Map flow stops after pickup or after all passengers are collected. |
+| GPS and map work continued longer. | GPS and map work is reduced during the remaining ride time. |
+
+#### 2. Cleaner CPU Flame Chart behavior
+
+The new CPU profiling evidence shows less prolonged GPS-related execution over time. The Flame Chart still contains normal rendering and asynchronous work, but the location/map-related flow is reduced because tracking stops earlier.
+
+This supports the idea that the optimization reduced the execution time of unnecessary GPS and map work during the ride lifecycle.
+
+#### 3. Fewer visible jank moments in Flutter frames
+
+The new Performance View shows fewer slow-frame moments during the tested flow. While some frame activity is still expected because the app continues rendering screens and processing events, the amount of visible jank is reduced compared with the previous profiling session.
+
+This suggests that the optimized version reduced part of the unnecessary UI and processing load, especially in the map and ride tracking flow.
+
+---
+
+### 📷 After Optimization Evidence
+<img width="1600" height="792" alt="WhatsApp Image 2026-05-23 at 4 16 00 AM" src="https://github.com/user-attachments/assets/85804acc-df17-4a72-8f36-9414a78be7e9" />
+<img width="1600" height="219" alt="WhatsApp Image 2026-05-23 at 4 16 21 AM" src="https://github.com/user-attachments/assets/9420d409-4f8d-41de-b9b6-f32e25b7b3a5" />
+
+
+---
+
+## 📌 Before vs After Summary
+
+| Area | Before Optimization | After Optimization | Impact |
+|---|---|---|---|
+| **GPS and map tracking** | Continued until the ride was formally finished. | Stops when the rider is picked up or all passengers are collected. | Reduces GPS, network, CPU, and rendering work. |
+| **Endpoint usage** | Endpoints and request logic were repeated across different files. | Endpoints and common request logic are centralized. | Improves consistency and reduces duplicated logic. |
+| **Ride state updates** | Could rely on repeated polling or repeated reload patterns. | Uses realtime event-driven updates. | Reduces unnecessary backend calls and rebuilds. |
+| **Frame behavior** | Several jank frames appeared during key flows. | Fewer visible jank moments appeared after the optimizations. | Improves perceived smoothness and responsiveness. |
+| **CPU activity** | GPS, timers, callbacks, and rendering appeared as relevant workload. | GPS/map-related execution is reduced over time. | Lowers unnecessary background processing. |
+
+---
+
+## 🧠 Final Justification
+
+The implemented micro-optimizations improve the app by reducing unnecessary work without changing the main user-facing business logic.
+
+First, stopping map tracking and location sharing earlier reduces GPS reads, network activity, UI rendering, CPU usage, and battery consumption once the map is no longer useful. Second, centralizing endpoints and remote access logic reduces duplicated request definitions and makes repeated backend operations more consistent and maintainable. Third, replacing periodic polling with realtime event-driven updates avoids unnecessary refresh cycles and updates the app only when relevant ride or reservation changes occur.
+
+The profiling evidence collected before and after the implementation supports these decisions. Before optimization, Flutter DevTools showed GPS-related processing, asynchronous callbacks, rendering work, and several jank frames. After optimization, the new evidence shows a cleaner execution over time, reduced prolonged GPS/map behavior, and fewer visible slow-frame moments.
+
+Therefore, the optimizations improved the app’s responsiveness, reduced unnecessary background work, and made the ride experience more efficient during the most important flows of the application.
 
 ---
 
