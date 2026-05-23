@@ -17,6 +17,8 @@ Value proposition justification
 ---
 
 # 3️⃣ Sprint functionalities and Business Questions (BQs)
+## Sprint 2
+### Functionalities
 | Functionality | Title | Platform | Description |
 |---|---|---|---|
 | **Authentication** | Login | Flutter / Kotlin | Existing users can securely log into the application. This functionality validates user credentials and manages user sessions to control access to the platform. |
@@ -26,9 +28,9 @@ Value proposition justification
 | **External Services Integration** | Backend and Maps Integration | Flutter / Kotlin | The application integrates external services such as Supabase for backend, authentication, and database management, and Mapbox for map rendering, geolocation visualization, and route visualization during the ride experience. |
 | **Context-Aware Features** | Distance Calculation | Flutter / Kotlin | Based on the real-time location information obtained from the device GPS sensors, the application calculates and displays the approximate distance between the driver and the riders. These distances are automatically updated whenever the users’ location information changes. |
 | **Context-Aware Features** | Location-Based Notification | Flutter | Based on the real-time location information reported by the device GPS sensors, the app can display a local notification when the driver and rider are close to each other. This notification informs the rider that the driver is arriving and that they should be ready at the pickup point. |
-| **Smart Feature** | Travel Rating Prediction | Flutter / Kotlin | The application includes a recommendation feature that predicts the expected rating of a specific future trip between a rider and a driver who have not traveled together before. Using a latent factor model, the system estimates the likely travel rating based on the driver’s historical ratings and the rider’s previous rating behavior. This helps the rider make a more informed booking decision. |
+| **Smart Feature** | Future Travel Rating Recommendation | Flutter / Kotlin | When a rider is about to book a trip with a driver they have never traveled with before, the application displays a confirmation message with a recommendation on whether to proceed with the booking. This recommendation is based on the predicted future travel rating, estimated from the driver’s historical ratings and the rider’s previous rating behavior. |
 
-### Business Questions (BQs)
+### Business Questions
 | BQ | Type | Description |
 |---|---|---|
 | **BQ 1 — What is the rating of a driver?** | **Type 2 — Analytical question** | This Business Question allows users to evaluate driver reputation and reliability using historical ratings and ride feedback data. The application processes rating information collected after rides and calculates average scores per driver through rating statistics and ranking visualizations. |
