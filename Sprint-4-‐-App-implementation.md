@@ -1246,6 +1246,8 @@ Therefore, the optimizations improved the app’s responsiveness, reduced unnece
 | **Are certain vehicle types, based on brand and model, associated with significant variations in trip ratings across the platform, and how strong is this relationship?** | **Type 4** | This business question analyzes whether vehicle characteristics, specifically brand and model, are related to differences in trip ratings across the platform. The goal is to understand whether vehicle-related data can provide business value by identifying vehicle types associated with better user experiences. If a strong relationship is found, the platform could use this insight to highlight higher-rated vehicle types, support strategic partnerships, or provide data-driven recommendations to improve ride quality. |
 | **How many passengers have not yet paid for the trip?** | **Type 2 - Direct User Experience Improvement** | This business question identifies how many passengers still have pending payments for a trip. It helps improve the payment experience by allowing the app to show clear pending-payment reminders, help drivers identify unresolved payments, and reduce confusion during or after the trip payment process. |
 | **What is the rating of a rider who reserves a driver's trip?** | **Type 2 - Direct User Experience Improvement** | This business question allows drivers to view the rating of a rider who has reserved a seat in their trip. By showing rider ratings from the driver's point of view, the app improves daily decision-making, increases transparency, and helps drivers feel more confident when managing reservations and accepting passengers. |
+| **How many new users have we got in the last month?** | **Type 4** | This business question analyzes user growth by measuring how many new users registered on the platform during the last month. The result helps the business understand recent adoption trends, evaluate whether acquisition strategies are working, and use growth data to support business decisions such as marketing campaigns, partnerships, or expansion planning. |
+| **Which trip type is offered more frequently by drivers: rides to the university or rides from the university?** | **Type 3** | This business question analyzes the distribution of ride offers by trip direction. By comparing how often drivers offer rides to the university versus rides from the university, the business can identify supply patterns and decide whether the app should adjust filters, recommendations, or incentives to balance ride availability across both trip types. |
 
 ---
 
@@ -1856,7 +1858,279 @@ LaunchedEffect(Unit) {
 ```
 
 ## 🧩 Flutter
+### 🌐 Eventual Connectivity Strategy
 
+The Flutter application uses a connectivity-aware strategy based on `NetworkChecker`, which wraps `internet_connection_checker_plus` to validate real internet availability before executing remote operations.
+
+This strategy is used to prevent failed backend requests, avoid blocked UI states, and provide clear offline feedback when a feature depends on Supabase or REST endpoints.
+
+| Relevant Component | Purpose |
+|---|---|
+| `NetworkChecker` | Validates internet availability through `hasInternet` and exposes connectivity changes through `onInternetStatusChange`. |
+| `DioClient` | Configures remote communication with Supabase REST and Edge Functions using Dio. |
+| `SessionInterceptor` | Adds the current access token to requests and retries expired sessions after refreshing the JWT. |
+| `ErrorHandler` | Converts Dio network and timeout errors into user-facing messages. |
+
+#### Functionalities using this strategy
+
+| Functionality | Strategy Applied |
+|---|---|
+| **Authentication and Registration** | Before loading registration zones, signing up, or logging in, the repository checks connectivity. If there is no internet, the flow returns a `NetworkFailure` instead of attempting a remote request. |
+| **Create Ride** | `RidesOfflineSyncRepository` checks connectivity before publishing a ride. If the app is offline, it saves the ride form locally and informs the user that the form can be retried later. |
+| **Payments** | `PaymentsRepositoryImpl` checks connectivity before loading or updating payments. If offline, it falls back to cached payment data when available. |
+| **Ratings** | `RatingsCubit` checks connectivity before submitting driver or rider ratings. When offline, the rating draft remains stored locally and the submission is blocked until connection returns. |
+| **Ride Map / Location Sharing** | `RideMapRepositoryImpl` checks connectivity before publishing or retrieving live locations. When offline, it displays cached positions if available. |
+| **Performance Tracking** | `PerformanceTimeTracker` verifies connectivity before sending performance telemetry so analytics calls never interrupt user flows. |
+
+#### Implementation details
+
+The general pattern is:
+
+```dart
+if (!await networkChecker.hasInternet) {
+  return const Left(NetworkFailure('No tienes internet.'));
+}
+```
+
+For reactive connectivity, the app listens to internet changes:
+
+```dart
+networkChecker.onInternetStatusChange.listen(_handleInternetStatusChanged);
+```
+
+The most complete example is the Payments flow. `PaymentsCubit` listens to connectivity changes, shows the latest available cached information when offline, and automatically refreshes when the connection comes back.
+
+```dart
+_networkSubscription = networkChecker.onInternetStatusChange.listen(
+  _handleInternetStatusChanged,
+);
+```
+
+Additionally, `SessionInterceptor` improves connectivity resilience at the authentication layer. If a request fails because the JWT expired, the interceptor refreshes the session and retries the original request once.
+
+| Connectivity Concern | Flutter Solution |
+|---|---|
+| No internet before remote request | `NetworkChecker.hasInternet` |
+| Connectivity changes while screen is open | `NetworkChecker.onInternetStatusChange` |
+| Expired access token | `SessionInterceptor` refreshes JWT and retries |
+| Backend/network timeout | Dio error handling through `ErrorHandler` |
+| Offline user feedback | Feature states such as `isOffline`, cached snapshots, and messages |
+
+---
+
+### 💾 Local Storage Strategy
+
+The Flutter application uses local persistent storage for information that must survive app restarts, temporary connectivity loss, or navigation away from a form.
+
+Two main mechanisms are used:
+
+| Storage Mechanism | Used For |
+|---|---|
+| `FlutterSecureStorage` | Sensitive session data such as access and refresh tokens. |
+| `Hive` | Local drafts, cached payments, cached map locations, and rating drafts. |
+
+#### Functionalities using this strategy
+
+| Functionality | Local Storage Strategy |
+|---|---|
+| **Authentication Session** | `SessionStorage` stores the Supabase access token and refresh token using `FlutterSecureStorage`. This allows the app to restore sessions securely after reopening. |
+| **Registration Draft** | `SignupFormLocalStorage` stores incomplete registration form data in a Hive box named `signup_form_cache`. This prevents users from losing progress in the registration flow. |
+| **Create Ride Draft** | `RideFormOfflineStorage` stores ride creation drafts and pending ride forms in Hive under `ride_form_cache`. This supports retrying ride publication after connectivity problems. |
+| **Ratings Drafts** | `RatingsDraftStorage` stores unfinished rating data in Hive under `ratings_drafts`, allowing users to recover incomplete rating forms. |
+| **Payments Offline Access** | `PaymentsCacheStorage` stores the last successfully loaded payments by driver or rider id in Hive under `payments_cache`. |
+| **Ride Map Locations** | `RideMapLocationCache` stores the latest known ride locations by ride id in Hive under `ride_map_location_cache`. |
+
+#### Implementation details
+
+Session data is stored separately from general app cache because it is sensitive:
+
+```dart
+await _storage.write(key: _accessTokenKey, value: accessToken);
+await _storage.write(key: _refreshTokenKey, value: refreshToken);
+```
+
+Form drafts and feature snapshots use Hive because the data is structured, lightweight, and needs fast local reads:
+
+```dart
+await _box.put(_draftKey, formData);
+```
+
+Payments are persisted by role-specific keys:
+
+```dart
+String _key(String prefix, int id) => '$prefix:$id';
+```
+
+This allows the app to store different payment snapshots for driver and rider views without mixing data.
+
+| Local Data | Storage Class | Persistence Scope |
+|---|---|---|
+| Access and refresh tokens | `SessionStorage` | Across app restarts, secure storage |
+| Registration draft | `SignupFormLocalStorage` | Across app restarts |
+| Create ride draft | `RideFormOfflineStorage` | Across app restarts and offline retries |
+| Rating draft | `RatingsDraftStorage` | Across app restarts |
+| Payment snapshots | `PaymentsCacheStorage` | Across app restarts |
+| Last map locations | `RideMapLocationCache` | Across app restarts |
+
+---
+
+### 🧵 Multi-threading Strategy
+
+Flutter does not use Kotlin-style coroutines or explicit background dispatchers in this project. Instead, the application relies on Dart's asynchronous execution model using `Future`, `async` / `await`, `Timer`, `StreamSubscription`, and non-blocking Cubit state updates.
+
+This keeps network calls, storage operations, location requests, and notification triggers from blocking the UI thread.
+
+| Element | Implementation |
+|---|---|
+| Asynchronous operations | `Future`, `async`, `await` |
+| Reactive state management | `flutter_bloc` Cubits and immutable state updates |
+| Periodic background refresh | `Timer.periodic` |
+| Connectivity observation | `StreamSubscription<bool>` |
+| Fire-and-forget side effects | `unawaited(...)` |
+| Explicit isolates | Not used in the current implementation |
+
+#### Functionalities using this strategy
+
+| Functionality | Multi-threading / Async Behavior |
+|---|---|
+| **Authentication** | Login, signup, session verification, draft persistence, and performance tracking are executed asynchronously. UI state changes are emitted through `AuthCubit`. |
+| **Create Ride** | Initial vehicle and zone loading uses `Future.wait` to fetch independent data concurrently. Ride submission and offline draft saving are asynchronous. |
+| **Payments** | Loading driver and rider payments, updating payment states, notifications, connectivity refreshes, and offline retry checks are all asynchronous. |
+| **Ride Map** | Location retrieval, location publishing, map data refresh, and nearby-driver notifications run asynchronously. A periodic timer refreshes map data every 20 seconds. |
+| **Ratings** | Draft loading/saving and rating submissions are asynchronous. Submissions are blocked when already in progress to avoid duplicate sends. |
+| **Performance Tracking** | Uses `unawaited(...)` so analytics telemetry never blocks login or ride creation flows. |
+
+#### Implementation details
+
+Create Ride loads vehicles and zones in parallel:
+
+```dart
+final results = await Future.wait([
+  repository.getVehiclesByDriver(_driverId),
+  repository.getZones(),
+]);
+```
+
+Ride Map uses a periodic timer to refresh location data without requiring manual user interaction:
+
+```dart
+_realtimeTimer = Timer.periodic(_realtimeRefreshInterval, (_) {
+  _runRealtimeRefresh(() => loadRiderRideMap(...));
+});
+```
+
+Payments uses a retry timer while offline and prevents overlapping refreshes:
+
+```dart
+if (_isOfflineRetryRunning || isClosed) {
+  return;
+}
+```
+
+Several flows use `unawaited(...)` for non-critical side effects:
+
+```dart
+unawaited(
+  performanceTimeTracker.track(...),
+);
+```
+
+| Async Concern | Flutter Solution |
+|---|---|
+| Avoid blocking UI during requests | `async` / `await` repository calls |
+| Load independent data together | `Future.wait` |
+| Periodically refresh map/payment data | `Timer.periodic` |
+| React to connectivity changes | `StreamSubscription<bool>` |
+| Avoid duplicate concurrent operations | Boolean guards such as `_isRealtimeRefreshRunning` and `_isOfflineRetryRunning` |
+
+---
+
+### ⚡ Caching Strategy
+
+The app uses a combination of HTTP response caching, persistent Hive-backed caches, and in-memory caches.
+
+This strategy reduces repeated remote requests, keeps recent information available during connectivity issues, and improves perceived responsiveness in screens such as Payments and Ride Map.
+
+| Cache Type | Implementation | Purpose |
+|---|---|---|
+| HTTP cache | `DioCachePlusInterceptor` | Enables request-level caching when explicitly configured. |
+| Persistent feature cache | Hive boxes | Stores feature snapshots across app restarts. |
+| In-memory cache | Maps and Sets inside Cubits/widgets | Avoids repeated work during the same session. |
+
+#### Functionalities using this strategy
+
+| Functionality | Caching Strategy |
+|---|---|
+| **Zones / Registration Data** | `AuthDataSourceRemoteSupabase.getZonesRows()` enables Dio cache for six hours using `setCachingWithDuration`. |
+| **Payments** | `PaymentsCacheStorage` stores the last successfully loaded payments. `PaymentsRepositoryImpl` returns cached data when the app is offline. |
+| **Ride Map** | `RideMapLocationCache` stores recent locations by ride id and returns them when the network is unavailable or the server fails. |
+| **Ride Map Marker Rendering** | `RideMapPanel` keeps generated marker images in `_markerImageCache` to avoid recreating the same marker bitmap repeatedly. |
+| **Ride Map Location Publishing** | `RideMapCubit` stores `_lastPublishedLocations` and only publishes a new location if the user moved at least 20 meters, reducing unnecessary network writes. |
+| **Payments Notifications** | `PaymentsCubit` stores known payment states in memory to detect meaningful transitions and avoid repeated notifications. |
+| **Nearby Driver Notifications** | `RideMapCubit` stores `_nearbyNotifiedRideIds` to prevent duplicate nearby-driver alerts for the same ride. |
+
+#### Implementation details
+
+The global Dio client installs the cache interceptor, but cache usage is opt-in:
+
+```dart
+dio.interceptors.add(
+  DioCachePlusInterceptor(
+    cacheAll: false,
+    commonCacheDuration: const Duration(hours: 1),
+  ),
+);
+```
+
+Zones are explicitly cached for six hours:
+
+```dart
+options: Options().setCachingWithDuration(
+  enableCache: true,
+  duration: const Duration(hours: 6),
+),
+```
+
+Payments use persistent cache as an offline fallback:
+
+```dart
+final cachedPayments = cacheStorage.getRiderPayments(riderId: riderId);
+return Right(PaymentsSnapshot(payments: cachedPayments, isFromCache: true));
+```
+
+Ride Map stores recent locations and calculates distances from cached data when offline:
+
+```dart
+cache.getLocations(rideId: rideId)
+```
+
+The marker bitmap cache avoids repeated canvas rendering:
+
+```dart
+final cached = _markerImageCache[cacheKey];
+if (cached != null) {
+  return cached;
+}
+```
+
+Location publishing also behaves like a small in-memory cache. The app compares the new GPS position with the last published one and skips the remote update if the movement is below 20 meters:
+
+```dart
+if (distanceMeters < _minimumPublishDistanceMeters) {
+  return const Right(null);
+}
+```
+
+| Cached Data | Cache Location | Invalidation / Refresh |
+|---|---|---|
+| Zones | Dio HTTP cache | Six-hour duration |
+| Payments | Hive `payments_cache` | Updated after successful remote load |
+| Ride locations | Hive `ride_map_location_cache` | Updated after successful location fetch |
+| Marker images | In-memory `_markerImageCache` | Lives during widget lifecycle |
+| Last published locations | In-memory `_lastPublishedLocations` | Lives during Cubit lifecycle |
+| Payment state transitions | In-memory `_knownDriverPaymentStates` / `_knownRiderPaymentStates` | Rebuilt after each successful payment load |
+
+---
 
 ## 🎥 Ethics And Reflection Video
 
