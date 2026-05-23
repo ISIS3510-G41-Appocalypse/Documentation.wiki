@@ -302,11 +302,12 @@ This avoids stale UI and makes the refresh behavior cleaner after reconnection o
 
 #### 🗺️ Lazy Map Rendering in Trips
 
+
 <p align="center">
   <a href="https://github.com/user-attachments/assets/93b5f89b-2aa0-4de5-8207-7b9f8048aa42" target="_blank">
     <img 
-      alt="Modificación del card de mapa"
-      src="https://github.com/user-attachments/assets/93b5f89b-2aa0-4de5-8207-7b9f8048aa42"
+      src="https://github.com/user-attachments/assets/93b5f89b-2aa0-4de5-8207-7b9f8048aa42" 
+      alt="First profiling evidence image"
       style="max-width: 100%; height: auto;"
       width="850"
     />
@@ -314,8 +315,17 @@ This avoids stale UI and makes the refresh behavior cleaner after reconnection o
 </p>
 <p align="center"><em>Click on the image to view it in full size.</em></p>
 
-<img width="610" height="1356" alt="image" src="https://github.com/user-attachments/assets/93b5f89b-2aa0-4de5-8207-7b9f8048aa42" />
-<img width="610" height="1356" alt="image" src="https://github.com/user-attachments/assets/f7ef1b18-ff78-4251-8137-c49ef61994c2" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/f7ef1b18-ff78-4251-8137-c49ef61994c2" target="_blank">
+    <img 
+      src="https://github.com/user-attachments/assets/f7ef1b18-ff78-4251-8137-c49ef61994c2" 
+      alt="Second profiling evidence image"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 The map was the most important visual micro-optimization. Before this change, Trips could mount the map immediately when entering the screen. After the change, the screen first displays a lightweight section and only mounts the map when the user presses **Ver mapa**.
 
