@@ -17,6 +17,18 @@ Additionally, partially completed registration information is preserved locally,
 | `RegisterViewModel` | Manages registration state and coordinates the registration flow. |
 | `AuthRepository` | Handles authentication and account creation logic. |
 
+Evidence:
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/83a84173-473d-481b-9e75-f03498e7b9ef" target="_blank">
+    <img 
+      alt="Register EC." 
+      src="https://github.com/user-attachments/assets/83a84173-473d-481b-9e75-f03498e7b9ef" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
 #### 💾 Local Storage Strategy
 
 HappyRide implements local draft persistence using `RegisterDraftManager`, which internally uses `SharedPreferences` to store temporary registration form data such as user information and selected zones.
@@ -91,6 +103,18 @@ private fun handleNetworkState(hasInternet: Boolean) {
 }
 ```
 
+Evidence:
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/be0c3bf7-977e-4551-bd4a-7cf9fcdca000" target="_blank">
+    <img 
+      alt="Home EC." 
+      src="https://github.com/user-attachments/assets/be0c3bf7-977e-4551-bd4a-7cf9fcdca000" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
 #### 🧵 Multi-threading Strategy
 
 Home loads its data asynchronously using Kotlin coroutines to avoid blocking the main UI thread. Independent data sources — vehicles, zones, and rides — are fetched concurrently using `async` and `await`. Ride recommendations are also loaded in parallel per ride using `async` and `awaitAll()`.
@@ -152,6 +176,18 @@ Repositories centralize network checks before remote operations, helping avoid s
 | `NetworkHelper` | Checks network availability before reservation-related requests. |
 | `TripRepository` | Centralizes ride and reservation operations. |
 | Reservation-related services | Execute remote reservation operations. |
+
+Evidence:
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/373ce007-1346-4c15-a002-6c381e216b5c" target="_blank">
+    <img 
+      alt="Reservations EC." 
+      src="https://github.com/user-attachments/assets/373ce007-1346-4c15-a002-6c381e216b5c" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 #### 🧵 Multi-threading Strategy
 
@@ -230,6 +266,18 @@ If connectivity is lost during form completion, the application does not discard
 | `CreateRideViewModel` | Manages form state and coordinates connectivity-aware behavior. |
 | `CreateRideScreen` | Enters a blocked UI state when connectivity is unavailable. |
 
+Evidence:
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/17f7ded1-ebb2-4bf7-96f7-e83eb30e7241" target="_blank">
+    <img 
+      alt="Create Ride EC." 
+      src="https://github.com/user-attachments/assets/17f7ded1-ebb2-4bf7-96f7-e83eb30e7241" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
 #### ⚡ Local Caching Strategy
 
 The Create Ride form uses an in-memory singleton cache implemented through `CacheManager`, which stores the current form state inside an `ArrayMap`.
@@ -302,6 +350,18 @@ networkHelper.observeNetworkChanges().collect { hasInternet ->
     handleNetworkState(hasInternet)
 }
 ```
+
+Evidence:
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/55f09aae-e9e2-4da2-85f1-b868dd77e11f" target="_blank">
+    <img 
+      alt="Ratings EC." 
+      src="https://github.com/user-attachments/assets/55f09aae-e9e2-4da2-85f1-b868dd77e11f" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 #### 💾 Local Storage Strategy
 
@@ -393,6 +453,18 @@ If the application is opened while offline after being previously closed, the sy
 | `PaymentViewModel` | Manages payment state and coordinates offline fallback behavior. |
 | `PaymentRepository` | Orchestrates data retrieval from cache or local storage. |
 | `MutableList` / `MutableMap` | Provides lightweight in-memory structures for cached payment data. |
+
+Evidence:
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/ea635218-a395-4d54-aeab-0a5221604eb0" target="_blank">
+    <img 
+      alt="Payments EC." 
+      src="https://github.com/user-attachments/assets/ea635218-a395-4d54-aeab-0a5221604eb0" 
+      style="max-width: 100%; height: auto;"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 #### ⚡ Caching Strategy
 
