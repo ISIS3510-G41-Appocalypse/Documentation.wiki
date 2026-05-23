@@ -1,8 +1,52 @@
 # 1️⃣ Value proposition
-Value proposition justification
-- Revenue model
-- Implemented features summary
-- Collected data justification
+
+HappyRide’s value proposition is to provide a reliable, structured, and data-driven carpooling experience that makes ride coordination easier for both riders and drivers. The app transforms informal ride coordination into a more organized process where users can create ride offers, reserve seats, evaluate reliability, manage cancellations, and complete the ride payment process inside the platform.
+
+The main problem HappyRide solves is the uncertainty that usually appears in shared mobility experiences: riders do not always know which driver is more reliable, drivers do not always know which passengers to accept, and both sides may face confusion around schedules, cancellations, payments, and pickup coordination. HappyRide reduces this uncertainty by combining functional ride management features with data-based decision support.
+
+### 🧩 Implemented Features Supporting the Value Proposition
+
+The implemented features support the value proposition because they cover the main stages of the carpooling journey. Users can create an account, select their role, log in, create ride offers, reserve seats, and manage ride participation. Drivers can create trips by entering key information such as origin, destination, price, departure time, and vehicle. Riders can then view available offers and reserve a seat based on their needs.
+
+The app also improves trust between users through rating features. Riders can rate drivers after a completed trip, and drivers can rate the riders who participated in the ride. This creates a reputation system that helps future users make better decisions. In addition, the app allows drivers to select which passengers will be part of a trip before it starts, giving them more control over the final passenger list.
+
+Other implemented features also strengthen the ride experience. GPS-based location information allows the app to calculate distance between users and support location-based notifications. Cancellation features allow riders to cancel reservations and drivers to cancel rides before the trip starts. Finally, payment-related features allow riders to pay after a completed ride and allow drivers to confirm whether the payment was received.
+
+Together, these features make HappyRide more than a simple ride listing app. They create a complete coordination flow before, during, and after the trip.
+
+### 📊 Implemented Business Questions Supporting the Value Proposition
+
+The implemented Business Questions add value because they transform user activity into useful insights for decision-making. Instead of showing only basic ride information, the app uses data to help users understand reliability, performance, and demand patterns.
+
+For riders, Business Questions related to driver ratings and driver cancellation odds help them evaluate how reliable a ride offer may be before reserving a seat. For drivers, Business Questions related to rider ratings and rider cancellation odds help them decide which passengers to accept into a trip. This directly supports the platform’s trust-based value proposition.
+
+The telemetry Business Questions also support the technical quality of the app. By comparing response times between Flutter and native Android for core flows such as Login, Create Ride, and Reserve Ride, the team can identify whether latency comes from the frontend or the backend. This helps improve the performance of the most important user interactions.
+
+Other Business Questions help the platform understand broader mobility behavior. For example, identifying peak scheduling hours helps anticipate infrastructure demand, while analyzing frequent routes and driver completion rates can support operational planning and incentive strategies. The vehicle-related Business Question also helps determine whether certain vehicle brands or models are associated with better trip ratings, which could guide future strategies for improving the ride experience.
+
+### 🗂️ Collected Data and Strategic Value
+
+The data collected by HappyRide is valuable because it reflects real user behavior within the carpooling process. The platform can collect information about ride schedules, routes, reservations, cancellations, ratings, vehicle characteristics, payment status, user roles, and ride completion.
+
+This data helps improve the product internally by supporting better recommendations, reliability indicators, and user experience decisions. For example, rating and cancellation data can help identify reliable users, while route and schedule data can reveal mobility demand patterns. Vehicle and trip rating data can also help understand whether the physical ride experience influences user satisfaction.
+
+The data is also useful for future strategic decisions. Aggregated and anonymized information can help the platform understand demand concentration, frequent travel corridors, user engagement, and transportation behavior. This creates value not only for the app experience, but also for possible future partnerships or mobility insights.
+
+### 💰 Revenue Model
+
+HappyRide’s revenue model can be supported by two main opportunities: native advertisements and data monetization.
+
+First, native advertisements can generate revenue without interrupting the user experience. These ads can be placed in natural areas of the app, such as the home page, ride discovery screens, or post-ride sections. Because users interact with the app in mobility-related moments, advertisers could reach student and commuter audiences in a contextual and relevant way.
+
+Second, the platform can generate value through aggregated and anonymized mobility data. Information about frequent routes, peak scheduling hours, cancellation behavior, ride completion, and general mobility patterns can be useful for transportation analysis, student mobility insights, business intelligence, or data-based partnerships. This must be done responsibly, without exposing personal user information.
+
+Additionally, the app’s data can support internal incentive strategies. For example, drivers with high completion rates, strong ratings, and frequent ride offers could be recognized or incentivized to maintain ride supply. This helps protect the marketplace by encouraging reliable drivers to continue offering trips.
+
+### ✅ Final Justification
+
+HappyRide’s value proposition is justified because the implemented features solve practical coordination problems, the Business Questions improve decision-making through data, the collected information creates strategic value, and the revenue model shows how the platform can become financially sustainable.
+
+In summary, HappyRide is a carpooling platform that combines ride coordination, trust signals, location awareness, payment support, and data-driven insights to make shared mobility more reliable, organized, and valuable for riders, drivers, and the platform itself.
 
 ---
 
