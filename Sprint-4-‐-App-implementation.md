@@ -47,6 +47,14 @@ Value proposition justification
 - Important implementation details
 ### Business Questions (BQs)
 
+| BQ | Type | Description |
+|---|---|---|
+| **BQ 1 — When are users scheduling their rides?** | **Type 4 — Descriptive analytics question** | This Business Question analyzes at what times users usually schedule rides. The collected scheduling timestamps help identify peak planning hours and mobility behavior patterns across the platform. |
+| **BQ 2 — What is the percentage of cancellation for a driver?** | **Type 2 — Analytical question** | This Business Question evaluates driver cancellation behavior by calculating cancellation percentages using historical ride information. The results help identify reliability patterns and improve trust within the platform. |
+| **BQ 3 — What is the rating of a rider?** | **Type 2 — Analytical question** | This Business Question allows users to evaluate rider reputation and reliability using historical ratings and ride feedback data. The application processes rating information collected after rides and calculates average scores per rider through rating statistics and ranking visualizations. |
+| **BQ 4 — Which riders have not completed a trip recently, and how many days have passed since their last trip?** | **Type 2 — Direct user experience improvement** | This Business Question identifies riders who have not recently completed trips and calculates the number of days since their latest activity. The results can support personalized notifications, ride recommendations, and engagement strategies to improve user retention and platform activity. |
+
+
 ## Sprint 4 
 ### Funcionalidades
 - Description
