@@ -309,7 +309,7 @@ This avoids stale UI and makes the refresh behavior cleaner after reconnection o
       src="https://github.com/user-attachments/assets/93b5f89b-2aa0-4de5-8207-7b9f8048aa42" 
       alt="First profiling evidence image"
       style="max-width: 100%; height: auto;"
-      width="850"
+      width="auto"
     />
   </a>
 </p>
@@ -321,7 +321,7 @@ This avoids stale UI and makes the refresh behavior cleaner after reconnection o
       src="https://github.com/user-attachments/assets/f7ef1b18-ff78-4251-8137-c49ef61994c2" 
       alt="Second profiling evidence image"
       style="max-width: 100%; height: auto;"
-      width="850"
+      width="auto"
     />
   </a>
 </p>
