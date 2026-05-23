@@ -24,7 +24,7 @@ Evidence:
       alt="Register EC." 
       src="https://github.com/user-attachments/assets/83a84173-473d-481b-9e75-f03498e7b9ef" 
       style="max-width: 100%; height: auto;"
-      width=300
+      width=100
     />
   </a>
 </p>
@@ -111,6 +111,7 @@ Evidence:
       alt="Home EC." 
       src="https://github.com/user-attachments/assets/be0c3bf7-977e-4551-bd4a-7cf9fcdca000" 
       style="max-width: 100%; height: auto;"
+width=100
     />
   </a>
 </p>
@@ -185,6 +186,7 @@ Evidence:
       alt="Reservations EC." 
       src="https://github.com/user-attachments/assets/373ce007-1346-4c15-a002-6c381e216b5c" 
       style="max-width: 100%; height: auto;"
+width=100
     />
   </a>
 </p>
@@ -274,6 +276,7 @@ Evidence:
       alt="Create Ride EC." 
       src="https://github.com/user-attachments/assets/17f7ded1-ebb2-4bf7-96f7-e83eb30e7241" 
       style="max-width: 100%; height: auto;"
+width=100
     />
   </a>
 </p>
@@ -359,6 +362,7 @@ Evidence:
       alt="Ratings EC." 
       src="https://github.com/user-attachments/assets/55f09aae-e9e2-4da2-85f1-b868dd77e11f" 
       style="max-width: 100%; height: auto;"
+width=100
     />
   </a>
 </p>
@@ -462,6 +466,7 @@ Evidence:
       alt="Payments EC." 
       src="https://github.com/user-attachments/assets/ea635218-a395-4d54-aeab-0a5221604eb0" 
       style="max-width: 100%; height: auto;"
+width=100
     />
   </a>
 </p>
