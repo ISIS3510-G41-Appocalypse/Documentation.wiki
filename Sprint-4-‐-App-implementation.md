@@ -27,7 +27,8 @@ Value proposition justification
 - Description
 - Screenshots
 - Important implementation details
-### Business Questions (BQs)
+
+
 ### Business Questions (BQs)
 
 #### BQ 1 — Driver rating
@@ -40,8 +41,6 @@ Allows users to evaluate driver reputation and reliability using historical rati
 **Visualization:**  
 Average rating per driver with review statistics.
 
----
-
 #### BQ 2 — Rider/Driver distance
 **Question:**  
 How far is my driver/rider from me right now?
@@ -51,8 +50,6 @@ Displays real-time approximate distance between users participating in the same 
 
 **Visualization:**  
 Map visualization with live markers and distance indicators.
-
----
 
 #### BQ 3 — Cancellation odds
 **Question:**  
@@ -64,8 +61,6 @@ Estimates cancellation probability based on historical ride behavior and cancell
 **Visualization:**  
 Percentage/probability charts grouped by user or route.
 
----
-
 #### BQ 4 — Most common routes by hour
 **Question:**  
 What are the most repeated routes during each hour of the day?
@@ -76,8 +71,6 @@ Identifies transportation demand patterns and popular mobility routes throughout
 **Visualization:**  
 Bar chart grouped by hour showing most repeated route.
 
----
-
 #### BQ 5 — Active users using map features
 **Question:**  
 How many users actively use the real-time map functionality?
@@ -87,8 +80,6 @@ Measures engagement with live location sharing and map-related functionalities.
 
 **Visualization:**  
 Usage analytics dashboard with activity counts over time.
-
----
 
 #### BQ 6 — Peak ride hours
 **Question:**  
