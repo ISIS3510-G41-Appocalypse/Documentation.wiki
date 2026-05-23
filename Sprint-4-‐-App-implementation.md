@@ -730,9 +730,9 @@ LaunchedEffect(Unit) {
 
 ## 🧩 Flutter
 
-# 5️⃣ Ethics Video
 
+## 🎥 Ethics And Reflection Video
 
-
+[Click here to watch the Ethics Video](https://youtu.be/2df7YhNcGtU)
 
 
