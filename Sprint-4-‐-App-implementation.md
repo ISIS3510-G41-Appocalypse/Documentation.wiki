@@ -1,5 +1,8 @@
 # 1️⃣ Value proposition
-- Value proposition justification
+Value proposition justification
+
+
+
 - Revenue model
 - Implemented features summary
 - Collected data justification
@@ -25,6 +28,79 @@
 - Screenshots
 - Important implementation details
 ### Business Questions (BQs)
+### Business Questions (BQs)
+
+#### BQ 1 — Driver rating
+**Question:**  
+What is the rating of a driver?
+
+**Description:**  
+Allows users to evaluate driver reputation and reliability using historical ratings and ride feedback.
+
+**Visualization:**  
+Average rating per driver with review statistics.
+
+---
+
+#### BQ 2 — Rider/Driver distance
+**Question:**  
+How far is my driver/rider from me right now?
+
+**Description:**  
+Displays real-time approximate distance between users participating in the same ride.
+
+**Visualization:**  
+Map visualization with live markers and distance indicators.
+
+---
+
+#### BQ 3 — Cancellation odds
+**Question:**  
+What are the cancellation odds of a rider/driver?
+
+**Description:**  
+Estimates cancellation probability based on historical ride behavior and cancellation patterns.
+
+**Visualization:**  
+Percentage/probability charts grouped by user or route.
+
+---
+
+#### BQ 4 — Most common routes by hour
+**Question:**  
+What are the most repeated routes during each hour of the day?
+
+**Description:**  
+Identifies transportation demand patterns and popular mobility routes throughout the day.
+
+**Visualization:**  
+Bar chart grouped by hour showing most repeated route.
+
+---
+
+#### BQ 5 — Active users using map features
+**Question:**  
+How many users actively use the real-time map functionality?
+
+**Description:**  
+Measures engagement with live location sharing and map-related functionalities.
+
+**Visualization:**  
+Usage analytics dashboard with activity counts over time.
+
+---
+
+#### BQ 6 — Peak ride hours
+**Question:**  
+At what hours are rides requested the most?
+
+**Description:**  
+Detects peak mobility demand periods inside the platform.
+
+**Visualization:**  
+Hourly ride frequency charts and demand heatmaps.
+
+
 
 ## Sprint 3 
 ### Funcionalidades
