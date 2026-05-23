@@ -16,9 +16,9 @@ Value proposition justification
 
 ---
 
-# 3️⃣ Sprint functionalities and Business Questions (BQs)
-## Sprint 2
-### Functionalities
+# 3️⃣ Sprint functionalities and Business Questions
+## 🚀 Sprint 2
+### ⚙️ Functionalities
 | Functionality | Title | Platform | Description |
 |---|---|---|---|
 | **Authentication** | Login | Flutter / Kotlin | Existing users can securely log into the application. This functionality validates user credentials and manages user sessions to control access to the platform. |
@@ -30,7 +30,7 @@ Value proposition justification
 | **Context-Aware Features** | Location-Based Notification | Flutter | Based on the real-time location information reported by the device GPS sensors, the app can display a local notification when the driver and rider are close to each other. This notification informs the rider that the driver is arriving and that they should be ready at the pickup point. |
 | **Smart Feature** | Future Travel Rating Recommendation | Flutter / Kotlin | When a rider is about to book a trip with a driver they have never traveled with before, the application displays a confirmation message with a recommendation on whether to proceed with the booking. This recommendation is based on the predicted future travel rating, estimated from the driver’s historical ratings and the rider’s previous rating behavior. |
 
-### Business Questions
+### 📊 Business Questions
 | BQ | Type | Description |
 |---|---|---|
 | **BQ 1 — What is the rating of a driver?** | **Type 2 — Analytical question** | This Business Question allows users to evaluate driver reputation and reliability using historical ratings and ride feedback data. The application processes rating information collected after rides and calculates average scores per driver through rating statistics and ranking visualizations. |
@@ -39,8 +39,8 @@ Value proposition justification
 | **BQ 4 — What are the most repeated routes during each hour of the day?** | **Type 4 — Descriptive analytics question** | This Business Question identifies mobility demand patterns by analyzing which routes are repeated most frequently during specific hours of the day. The dashboard visualizes the most common routes grouped by hour using aggregated ride information. |
 | **BQ 5 — Which drivers have the highest ride completion rate and total number of offers?** | **Type 3 — Features analysis question** | This Business Question analyzes driver performance and platform engagement by comparing ride completion rates and total ride offers. The results can support decisions related to driver visibility, recommendation systems, reliability badges, and identifying drivers who may require additional support to complete more rides successfully. |
 
-## Sprint 3 
-
+## 🚀 Sprint 3
+### ⚙️ Functionalities
 | Functionality | Description |
 |---|---|
 | **Ride Scheduling** | Users can create and schedule rides by selecting routes, departure times, and destinations inside the application. |
@@ -50,8 +50,7 @@ Value proposition justification
 | **Live Rider/Driver Distance Tracking** | The application calculates and visualizes approximate real-time distances between riders and drivers participating in the same ride. |
 | **Dashboard and Analytics Features** | The system includes analytical visualizations and Business Question dashboards generated from collected ride and user data. |
 
-
-### Business Questions (BQs)
+### 📊 Business Questions
 | BQ | Type | Description |
 |---|---|---|
 | **BQ 1 — When are users scheduling their rides?** | **Type 4 — Descriptive analytics question** | This Business Question analyzes at what times users usually schedule rides. The collected scheduling timestamps help identify peak planning hours and mobility behavior patterns across the platform. |
@@ -59,8 +58,8 @@ Value proposition justification
 | **BQ 3 — What is the rating of a rider?** | **Type 2 — Analytical question** | This Business Question allows users to evaluate rider reputation and reliability using historical ratings and ride feedback data. The application processes rating information collected after rides and calculates average scores per rider through rating statistics and ranking visualizations. |
 | **BQ 4 — Which riders have not completed a trip recently, and how many days have passed since their last trip?** | **Type 2 — Direct user experience improvement** | This Business Question identifies riders who have not recently completed trips and calculates the number of days since their latest activity. The results can support personalized notifications, ride recommendations, and engagement strategies to improve user retention and platform activity. |
 
-
-## Sprint 4 
+## 🚀 Sprint 3
+### ⚙️ Functionalities
 | Functionality | Description |
 |---|---|
 | **Reservation Management** | Users can reserve available rides and manage participation within scheduled trips. |
@@ -70,6 +69,8 @@ Value proposition justification
 | **Theme Customization Settings** | Users can switch between light mode and dark mode through the settings interface, allowing a more personalized and accessible user experience. |
 | **Payments Management** | The application is integrating payment-related functionalities to support ride payments, transaction management, and future monetization features within the platform. |
 ### Business Questions (BQs)
+
+### 📊 Business Questions
 
 ---
 
