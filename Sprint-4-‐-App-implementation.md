@@ -58,7 +58,7 @@ Value proposition justification
 | **BQ 3 — What is the rating of a rider?** | **Type 2 — Analytical question** | This Business Question allows users to evaluate rider reputation and reliability using historical ratings and ride feedback data. The application processes rating information collected after rides and calculates average scores per rider through rating statistics and ranking visualizations. |
 | **BQ 4 — Which riders have not completed a trip recently, and how many days have passed since their last trip?** | **Type 2 — Direct user experience improvement** | This Business Question identifies riders who have not recently completed trips and calculates the number of days since their latest activity. The results can support personalized notifications, ride recommendations, and engagement strategies to improve user retention and platform activity. |
 
-## 🚀 Sprint 3
+## 🚀 Sprint 4
 ### ⚙️ Functionalities
 | Functionality | Description |
 |---|---|
@@ -68,7 +68,6 @@ Value proposition justification
 | **Registration Draft Persistence** | The application locally saves unfinished registration forms to prevent user data loss during interruptions or connectivity problems. |
 | **Theme Customization Settings** | Users can switch between light mode and dark mode through the settings interface, allowing a more personalized and accessible user experience. |
 | **Payments Management** | The application is integrating payment-related functionalities to support ride payments, transaction management, and future monetization features within the platform. |
-### Business Questions (BQs)
 
 ### 📊 Business Questions
 
