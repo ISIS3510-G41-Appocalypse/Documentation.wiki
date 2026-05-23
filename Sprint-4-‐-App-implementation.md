@@ -7,12 +7,9 @@ Value proposition justification
 ---
 
 # 2️⃣ Micro-optimization strategies
-## Feature analyzed
-## Initial profiler results
-## Optimization implemented
-## Code snippets
-## Final profiler results
-## Before vs after comparison
+## 🧩 Flutter
+
+## 🤖 Kotlin
 
 ---
 
@@ -298,6 +295,8 @@ LaunchedEffect(Unit) {
 }
 ```
 ---
+
+## 🧩 Flutter
 
 # 5️⃣ Ethics Video
 
