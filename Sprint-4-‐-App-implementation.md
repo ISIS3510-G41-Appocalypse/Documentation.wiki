@@ -17,14 +17,12 @@ Value proposition justification
 ---
 
 # 3️⃣ Sprint functionalities and Business Questions (BQs)
-## Sprint 2 
-### Funcionalidades
 | Functionality | Title | Platform | Description |
 |---|---|---|---|
 | **Authentication** | Login | Flutter / Kotlin | Existing users can securely log into the application. This functionality validates user credentials and manages user sessions to control access to the platform. |
 | **Sensor Functionality** | Real-Time GPS Location | Flutter / Kotlin | The application uses device GPS sensors to retrieve real-time user coordinates. This functionality supports map visualization, location tracking, and live positioning of riders and drivers during the ride experience. |
-| **Type 2 Question Functionality** | Rider Perspective | Flutter / Kotlin | The application implements analytical features related to driver ratings. In the ride selection section, riders can view available drivers ordered by their overall rating, allowing them to identify and choose the best-rated drivers before booking a seat. |
-| **Type 2 Question Functionality** | Driver Perspective | Flutter / Kotlin | The application also supports analytical features for drivers. In the ride detail section, where seat requests from riders are displayed, the driver can view rider ratings and identify the best-rated riders before accepting them into the trip. |
+| **Type 2 Question Functionality** | Best-Rated Driver Selection | Flutter / Kotlin | The application implements analytical features related to driver ratings. In the ride selection section, riders can view available drivers ordered by their overall rating, allowing them to identify and choose the best-rated drivers before booking a seat. |
+| **Type 2 Question Functionality** | Best-Rated Rider Acceptance | Flutter / Kotlin | The application also supports analytical features for drivers. In the ride detail section, where seat requests from riders are displayed, the driver can view rider ratings and identify the best-rated riders before accepting them into the trip. |
 | **External Services Integration** | Backend and Maps Integration | Flutter / Kotlin | The application integrates external services such as Supabase for backend, authentication, and database management, and Mapbox for map rendering, geolocation visualization, and route visualization during the ride experience. |
 | **Context-Aware Features** | Distance Calculation | Flutter / Kotlin | Based on the real-time location information obtained from the device GPS sensors, the application calculates and displays the approximate distance between the driver and the riders. These distances are automatically updated whenever the users’ location information changes. |
 | **Context-Aware Features** | Location-Based Notification | Flutter | Based on the real-time location information reported by the device GPS sensors, the app can display a local notification when the driver and rider are close to each other. This notification informs the rider that the driver is arriving and that they should be ready at the pickup point. |
