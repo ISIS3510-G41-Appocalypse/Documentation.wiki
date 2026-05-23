@@ -7,9 +7,9 @@ Value proposition justification
 ---
 
 # 2️⃣ Micro-optimization strategies
-## 🧩 Flutter
-
 ## 🤖 Kotlin
+
+## 🧩 Flutter
 
 ---
 
