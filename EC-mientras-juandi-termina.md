@@ -281,6 +281,99 @@ This prevents UI freezing during form submission attempts and ensures smooth int
 | `NetworkHelper` | Checks connectivity before remote submission attempts. |
 
 ---
+### ⭐ Rating System
+
+#### 🌐 Eventual Connectivity Strategy
+
+The Rating system implements a conservative connectivity-aware design. When offline, the app preserves pending rating cards and draft form data locally, allowing users to view and fill out ratings without internet. However, the actual POST submission requires connectivity and is never queued for automatic retry.
+
+When internet is lost, `TripViewModel.applyOfflineState()` restores pending rating cards from `pending_ratings.json` and `SessionManager`, but only if no active trip or reservation exists that would make the card stale. When connectivity returns, `loadTrips()` recalculates the real pending state from the backend.
+
+| Relevant Component | Purpose |
+|---|---|
+| `NetworkHelper` | Observes connectivity changes and validates real internet access. |
+| `TripViewModel` | Restores pending rating snapshots offline and refreshes from backend on reconnect. |
+| `RatingViewModel` | Detects offline state and saves draft instead of submitting POST. |
+| `pending_ratings.json` | Persists minimum data to reconstruct rating cards and screens offline. |
+| `SessionManager` | Stores pending and skipped rating ride IDs per `authId`. |
+
+```kotlin
+networkHelper.observeNetworkChanges().collect { hasInternet ->
+    handleNetworkState(hasInternet)
+}
+```
+
+#### 💾 Local Storage Strategy
+
+The Rating system uses two persistent JSON files to survive app restarts and connectivity loss. `pending_ratings.json` stores `PendingRatingDto` snapshots with the minimum data needed to show a rating card and open the form offline. `rating_drafts.json` stores `RatingDraftDto` entries with the user's in-progress scores, keyed by `authId + rideId + ratingType + targetUserId`.
+
+For drivers rating multiple passengers, each passenger has an independent draft entry using their `riderId` as `targetUserId`, so switching between passengers preserves each individual score set.
+
+| Relevant Component | Purpose |
+|---|---|
+| `LocalStorageManager` | Reads and writes `pending_ratings.json` and `rating_drafts.json`. |
+| `PendingRatingDto` | Stores minimum snapshot data to reconstruct rating cards offline. |
+| `RatingDraftDto` | Stores incomplete form scores per user, ride, type and target. |
+| `SessionManager` | Persists pending and skipped ride IDs per `authId` via `SharedPreferences`. |
+| `TripViewModel` | Saves pending snapshots before and after the ride finalization PATCH. |
+| `RatingViewModel` | Saves draft on every score change and on offline submit attempt. |
+
+```kotlin
+// Driver snapshot is built BEFORE the PATCH to avoid timing issues
+val preFinishDriverSnapshot = buildDriverPendingRatingSnapshot(...)
+tripRepository.updateRideState(rideId, "FINALIZADO", token)
+// If PATCH succeeds, persist the pre-built snapshot
+localStorageManager.savePendingRating(preFinishDriverSnapshot)
+```
+
+#### ⚡ Caching Strategy
+
+The Rating system uses two in-memory caches alongside persistent storage. `RatingDraftCache` provides fast RAM access to draft scores during the session, avoiding repeated JSON reads on every score change. `TripMemoryCache` stores the last known trip state and is the first fallback source when connectivity is lost, before falling back to `trip_state.json`.
+
+| Cache Aspect | Implementation |
+|---|---|
+| Draft cache structure | `RatingDraftCache` singleton keyed by `authId-rideId-ratingType-targetUserId` |
+| Trip cache structure | `TripMemoryCache` singleton storing full `TripUiState` snapshot |
+| Invalidation | Explicit clearing on submit success, skip, new active trip, or session expiry |
+
+| Relevant Component | Purpose |
+|---|---|
+| `RatingDraftCache` | Fast in-session RAM access to incomplete form scores. |
+| `TripMemoryCache` | First offline fallback source for restoring trip and pending rating state. |
+| `RatingViewModel` | Writes to both RAM cache and JSON file on every draft save. |
+
+```kotlin
+// Drafts are saved to both RAM and file simultaneously
+RatingDraftCache.saveDraft(draft)
+localStorageManager.saveRatingDraft(draft)
+```
+
+#### 🧵 Multi-threading Strategy
+
+Rating operations use Kotlin coroutines to keep the main UI thread unblocked during data loading and submission. `RatingViewModel.loadRatingData()` launches within `viewModelScope` to query user, rider, driver and reservation data from repositories. `submitRating()` performs synchronous validations on the main thread first, then enters a coroutine only if all checks pass. All Retrofit calls inside `RatingService` and `TripService` run on `Dispatchers.IO`.
+
+| Element | Implementation |
+|---|---|
+| Scope | `viewModelScope` |
+| Dispatcher | `Dispatchers.IO` |
+| Behavior | Asynchronous with synchronous pre-validation |
+
+| Relevant Component | Purpose |
+|---|---|
+| `viewModelScope` | Ties coroutine lifecycle to the ViewModel; cancels automatically on destroy. |
+| `Dispatchers.IO` | Runs Retrofit and repository calls off the main thread. |
+| `RatingViewModel` | Validates scores synchronously, then launches coroutine for POST. |
+| `RatingService` | Executes `rateDriver()` and `rateRider()` inside `withContext(Dispatchers.IO)`. |
+| `TripViewModel` | Builds driver snapshot and performs ride state PATCH within `viewModelScope`. |
+
+```kotlin
+viewModelScope.launch {
+    uiState = uiState.copy(isSubmitting = true)
+    val success = ratingRepository.rateDriver(token, body)
+    uiState = uiState.copy(isSubmitting = false)
+}
+```
+---
 
 ### 💳 Payments
 
