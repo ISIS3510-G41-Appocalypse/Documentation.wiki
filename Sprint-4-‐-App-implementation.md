@@ -1,8 +1,5 @@
 # 1️⃣ Value proposition
 Value proposition justification
-
-
-
 - Revenue model
 - Implemented features summary
 - Collected data justification
@@ -20,18 +17,18 @@ Value proposition justification
 ---
 
 # 3️⃣ Sprint functionalities and Business Questions (BQs)
-*(Nota: Es obligatorio diferenciar qué funcionalidades y BQs corresponden a cada sprint)*
-
 ## Sprint 2 
 ### Funcionalidades
-| Functionality | Description |
-|---|---|
-| **Authentication** | Users can securely register and log into the application using Supabase authentication services. The feature manages user sessions and credentials validation to control access to the platform. |
-| **Sensor Functionality — GPS Coordinates** | The application uses device GPS sensors to retrieve real-time user coordinates. This functionality supports ride tracking, map visualization, and live rider/driver positioning. |
-| **Type 2 Question Functionalities** | The app implements analytical features related to Business Questions, including rider cancellation probability, driver/rider ratings, and dynamic information cards displayed on the home page. |
-| **External Services Integration** | The application integrates external services such as Supabase for backend/database management and Mapbox for map rendering, geolocation, and route visualization. |
-| **Context-Aware Features** | The app adapts functionality depending on contextual information such as nearby riders, active rides, or battery conditions. Examples include ride proximity behaviors and adaptive UI behavior for specific scenarios. |
-| **Smart Notifications** | The application sends intelligent notifications when users are geographically close to each other or when important ride-related events occur. |
+| Functionality | Title | Platform | Description |
+|---|---|---|---|
+| **Authentication** | Login | Flutter / Kotlin | Existing users can securely log into the application. This functionality validates user credentials and manages user sessions to control access to the platform. |
+| **Sensor Functionality** | Real-Time GPS Location | Flutter / Kotlin | The application uses device GPS sensors to retrieve real-time user coordinates. This functionality supports map visualization, location tracking, and live positioning of riders and drivers during the ride experience. |
+| **Type 2 Question Functionality** | Rider Perspective | Flutter / Kotlin | The application implements analytical features related to driver ratings. In the ride selection section, riders can view available drivers ordered by their overall rating, allowing them to identify and choose the best-rated drivers before booking a seat. |
+| **Type 2 Question Functionality** | Driver Perspective | Flutter / Kotlin | The application also supports analytical features for drivers. In the ride detail section, where seat requests from riders are displayed, the driver can view rider ratings and identify the best-rated riders before accepting them into the trip. |
+| **External Services Integration** | Maps Integration | Flutter / Kotlin | The application integrates external map services for map rendering, geolocation visualization, and route visualization during the ride experience. |
+| **Context-Aware Features** | Distance Calculation | Flutter / Kotlin | Based on the real-time location information obtained from the device GPS sensors, the application calculates and displays the approximate distance between the driver and the riders. These distances are automatically updated whenever the users’ location information changes. |
+| **Context-Aware Features** | Location-Based Notification | Flutter | Based on the real-time location information reported by the device GPS sensors, the app can display a local notification when the driver and rider are close to each other. This notification informs the rider that the driver is arriving and that they should be ready at the pickup point. |
+| **Smart Feature** | Travel Rating Prediction | Flutter / Kotlin | The application includes a recommendation feature that predicts the expected rating of a specific future trip between a rider and a driver who have not traveled together before. Using a latent factor model, the system estimates the likely travel rating based on the driver’s historical ratings and the rider’s previous rating behavior. This helps the rider make a more informed booking decision. |
 
 
 ### Business Questions (BQs)
