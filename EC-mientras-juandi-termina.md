@@ -168,6 +168,69 @@ Relevant components:
 - `CacheManager`
 - `NetworkHelper`
 
+## Payments
+
+### Eventual connectivity strategy  
+The Payments feature implements a connectivity-aware design to ensure that users can still access recently available payment information even under unstable or absent network conditions.
+
+When there is no internet connection, the application retrieves and displays the most recently available payment data from the in-memory cache. This cached state is built using `MutableList` and `MutableMap` structures, allowing fast read access and lightweight state management.
+
+In these scenarios, the user is explicitly informed that the displayed information corresponds to the last successfully saved state, ensuring transparency and preventing confusion regarding data freshness.
+
+If the application is opened while offline after being previously closed, the system falls back to persistent local storage. This guarantees that payment-related information is still available even across full application restarts without connectivity.
+
+Relevant components:  
+- `NetworkHelper`  
+- `PaymentViewModel`  
+- `PaymentRepository`  
+- `MutableList` / `MutableMap`
+
+---
+
+### Caching strategy  
+The Payments feature uses an in-memory caching layer to temporarily store payment data during the user session. This cache is implemented using `MutableList` and `MutableMap`, enabling efficient retrieval of recently accessed or previously loaded payment records.
+
+The cache acts as the first source of truth when network access is unavailable, reducing perceived latency and ensuring continuity of the user experience during offline or degraded connectivity states.
+
+Relevant components:  
+- In-memory cache  
+- `MutableList`  
+- `MutableMap`  
+- `PaymentRepository`
+
+---
+
+### Local storage strategy  
+To ensure persistence beyond the application lifecycle, the Payments feature stores payment data in app-specific internal storage files.
+
+This is handled through a local storage manager responsible for serializing and retrieving payment-related data when the application is restarted without internet connectivity. This ensures that users always have access to the most recently saved payment state, even after full termination of the app.
+
+Relevant components:  
+- `LocalStorageManager`  
+- App-specific internal files  
+- `PaymentRepository`  
+- `PaymentViewModel`
+
+---
+
+### Multi-threading strategy  
+All payment-related backend operations are executed asynchronously using Kotlin coroutines with `Dispatchers.IO`, ensuring that network requests do not block the main UI thread.
+
+Cache reads and local storage operations are lightweight and executed on the main thread when safe, while remote calls are delegated to background threads through repository-level suspend functions.
+
+- Scope: `viewModelScope`  
+- Dispatcher: `Dispatchers.IO`  
+- Behavior: Asynchronous execution with reactive UI updates  
+
+This design prevents UI freezing during payment retrieval, synchronization, and offline fallback handling.
+
+Relevant components:  
+- Coroutines  
+- `PaymentViewModel`  
+- `PaymentRepository`  
+- `LocalStorageManager`  
+- `NetworkHelper`
+
 ## Global Session and Cache Management
 
 ### Eventual connectivity strategy
