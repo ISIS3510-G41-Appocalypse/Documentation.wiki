@@ -82,7 +82,7 @@ Value proposition justification
 ---
 
 # 4️⃣ Design Details and Strategies
-## Kotlin
+## 🤖 Kotlin
 
 ### 📝 Registration Draft Persistence
 
@@ -100,8 +100,6 @@ Additionally, partially completed registration information is preserved locally,
 | `RegisterViewModel` | Manages registration state and coordinates the registration flow. |
 | `AuthRepository` | Handles authentication and account creation logic. |
 
----
-
 #### 💾 Local Storage Strategy
 
 HappyRide implements local draft persistence using `RegisterDraftManager`, which internally uses `SharedPreferences` to store temporary registration form data such as user information and selected zones.
@@ -117,8 +115,6 @@ This strategy avoids user frustration caused by re-entering information after in
 ```kotlin
 val registerDraftManager = remember { RegisterDraftManager(this) }
 ```
-
----
 
 #### 🧵 Multi-threading Strategy
 
@@ -156,8 +152,6 @@ Repositories centralize network checks before remote operations, helping avoid s
 | `NetworkHelper` | Checks network availability before reservation-related requests. |
 | `TripRepository` | Centralizes ride and reservation operations. |
 | Reservation-related services | Execute remote reservation operations. |
-
----
 
 #### 🧵 Multi-threading Strategy
 
@@ -201,8 +195,6 @@ var darkThemeEnabled by remember {
     mutableStateOf(sessionManager.isDarkModeEnabled())
 }
 ```
-
----
 
 #### 🧵 Multi-threading Strategy
 
@@ -248,8 +240,6 @@ SessionEvents.onSessionExpired.collect {
 }
 ```
 
----
-
 #### 💾 Local Storage Strategy
 
 User authentication tokens, identifiers, and theme preferences are persisted locally through `SessionManager`, which internally uses `SharedPreferences`.
@@ -260,8 +250,6 @@ This avoids forcing users to repeatedly authenticate after application restarts 
 |---|---|
 | `SessionManager` | Manages stored session and user preference data. |
 | `SharedPreferences` | Persists authentication tokens, user identifiers, and theme preferences locally. |
-
----
 
 #### ⚡ Caching Strategy
 
@@ -280,8 +268,6 @@ This improves perceived responsiveness and reduces loading times during navigati
 |---|---|
 | `TripMemoryCache` | Temporarily stores trip-related data in memory. |
 | Local temporary state preservation | Helps preserve temporary trip state during navigation and intermittent connectivity scenarios. |
-
----
 
 #### 🧵 Multi-threading Strategy
 
@@ -311,6 +297,8 @@ LaunchedEffect(Unit) {
     }
 }
 ```
+---
+
 # 5️⃣ Ethics Video
 
 
