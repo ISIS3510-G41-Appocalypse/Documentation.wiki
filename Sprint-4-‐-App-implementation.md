@@ -29,10 +29,11 @@ Value proposition justification
 | **Context-Aware Features** | Distance Calculation | Flutter / Kotlin | Based on the real-time location information obtained from the device GPS sensors, the application calculates and displays the approximate distance between the driver and the riders. These distances are automatically updated whenever the users’ location information changes. |
 | **Context-Aware Features** | Location-Based Notification | Flutter | Based on the real-time location information reported by the device GPS sensors, the app can display a local notification when the driver and rider are close to each other. This notification informs the rider that the driver is arriving and that they should be ready at the pickup point. |
 | **Smart Feature** | Future Travel Rating Recommendation | Flutter / Kotlin | When a rider is about to book a trip with a driver they have never traveled with before, the application displays a confirmation message with a recommendation on whether to proceed with the booking. This recommendation is based on the predicted future travel rating, estimated from the driver’s historical ratings and the rider’s previous rating behavior. |
+| **Functional Requirement** | Create Ride Offer | Flutter / Kotlin | Drivers can create a ride offer by entering the necessary trip information, such as departure point, destination, price, departure time, and vehicle. Once created, the ride becomes available in the application so riders can view it. |
+| **Functional Requirement** | Reserve Ride | Flutter / Kotlin | Riders can reserve a seat based on the available ride offers displayed in the application. This functionality allows riders to select a ride that matches their route, schedule, and travel preferences. |
+| **Functional Requirement** | Select Ride Passengers | Flutter / Kotlin | Before starting the ride, drivers can review the riders who requested a seat and select which passengers will be part of the trip. This functionality allows the driver to define the final passenger list before the ride begins. |
 
 ### 📊 Business Questions
-### 📊 Business Questions
-
 | Business Question | Type | Description |
 |---|---|---|
 | **Is the total end-to-end response time in the Flutter version greater than in the native Android version for the core functionalities of Login, Create Ride, and Reserve Ride?** | **Type 1** | This Business Question helps evaluate the Flutter implementation by determining whether it introduces more latency than the native Android version in the most critical user flows. Its purpose is to identify where performance differences come from, separate frontend delays from backend processing time, and support technical decisions about optimization priorities for the Flutter implementation. |
