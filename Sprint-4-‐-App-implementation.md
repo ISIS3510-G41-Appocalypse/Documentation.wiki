@@ -30,66 +30,12 @@ Value proposition justification
 
 
 ### Business Questions (BQs)
-
-#### BQ 1 — Driver rating
-**Question:**  
-What is the rating of a driver?
-
-**Description:**  
-Allows users to evaluate driver reputation and reliability using historical ratings and ride feedback.
-
-**Visualization:**  
-Average rating per driver with review statistics.
-
-#### BQ 2 — Rider/Driver distance
-**Question:**  
-How far is my driver/rider from me right now?
-
-**Description:**  
-Displays real-time approximate distance between users participating in the same ride.
-
-**Visualization:**  
-Map visualization with live markers and distance indicators.
-
-#### BQ 3 — Cancellation odds
-**Question:**  
-What are the cancellation odds of a rider/driver?
-
-**Description:**  
-Estimates cancellation probability based on historical ride behavior and cancellation patterns.
-
-**Visualization:**  
-Percentage/probability charts grouped by user or route.
-
-#### BQ 4 — Most common routes by hour
-**Question:**  
-What are the most repeated routes during each hour of the day?
-
-**Description:**  
-Identifies transportation demand patterns and popular mobility routes throughout the day.
-
-**Visualization:**  
-Bar chart grouped by hour showing most repeated route.
-
-#### BQ 5 — Active users using map features
-**Question:**  
-How many users actively use the real-time map functionality?
-
-**Description:**  
-Measures engagement with live location sharing and map-related functionalities.
-
-**Visualization:**  
-Usage analytics dashboard with activity counts over time.
-
-#### BQ 6 — Peak ride hours
-**Question:**  
-At what hours are rides requested the most?
-
-**Description:**  
-Detects peak mobility demand periods inside the platform.
-
-**Visualization:**  
-Hourly ride frequency charts and demand heatmaps.
+| BQ | Type | Description |
+|---|---|---|
+| **BQ 1 — What is the rating of a driver?** | **Type 2 — Analytical question** | This Business Question allows users to evaluate driver reputation and reliability using historical ratings and ride feedback data. The application processes rating information collected after rides and calculates average scores per driver through rating statistics and ranking visualizations. |
+| **BQ 2 — How far is my driver/rider from me right now?** | **Type 2 — Analytical question** | This Business Question calculates the approximate real-time distance between users participating in the same ride. The application uses live shared locations and map services to visualize nearby riders and drivers using markers and distance indicators directly on the map interface. |
+| **BQ 3 — What are the cancellation odds of a rider/driver?** | **Type 2 — Analytical question** | This Business Question estimates the probability that a rider or driver may cancel a ride based on historical ride behavior and cancellation patterns. The collected ride history data is analyzed to generate cancellation percentages and behavioral trends for users. |
+| **BQ 4 — What are the most repeated routes during each hour of the day?** | **Type 4 — Descriptive analytics question** | This Business Question identifies mobility demand patterns by analyzing which routes are repeated most frequently during specific hours of the day. The dashboard visualizes the most common routes grouped by hour using aggregated ride information. |
 
 
 
