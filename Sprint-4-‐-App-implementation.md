@@ -65,16 +65,19 @@ Value proposition justification
 
 ## 🚀 Sprint 4
 ### ⚙️ Functionalities
-| Functionality | Description |
-|---|---|
-| **Reservation Management** | Users can reserve available rides and manage participation within scheduled trips. |
-| **Vehicle Management** | Drivers can register and manage vehicle-related information associated with their accounts and rides. |
-| **Zone Management** | The application manages geographical zones used for ride organization and destination handling. |
-| **Registration Draft Persistence** | The application locally saves unfinished registration forms to prevent user data loss during interruptions or connectivity problems. |
-| **Theme Customization Settings** | Users can switch between light mode and dark mode through the settings interface, allowing a more personalized and accessible user experience. |
-| **Payments Management** | The application is integrating payment-related functionalities to support ride payments, transaction management, and future monetization features within the platform. |
+| Functional Requirement | Title | Platform | Description |
+|---|---|---|---|
+| **Authentication** | Sign Up | Flutter / Kotlin | New users can create an account in the application by entering the required registration information. This functionality allows users to be created in the platform and prepares their profile to access the app according to their selected role. |
+| **Functional Requirement** | Role Creation | Flutter / Kotlin | Users can select the role they will have in the application. If the user registers only as a rider, no additional information is required. If the user also registers as a driver, the app allows them to add the payment methods they can receive for completed rides and register the vehicles they will use to offer trips. |
+| **Functional Requirement** | Rate Driver After Ride | Flutter / Kotlin | Riders can rate the driver after completing a trip. This functionality allows the platform to collect feedback about the driver’s performance and update the driver’s reputation based on the ride experience. |
+| **Functional Requirement** | Rate Riders After Ride | Flutter / Kotlin | Drivers can rate the riders who participated in a completed trip. This functionality allows the platform to collect feedback about passenger behavior and update rider reputation based on the driver’s experience during the ride. |
+| **Functional Requirement** | Pay Completed Ride | Flutter / Kotlin | Riders can pay for a completed ride using one of the payment methods registered by the driver. This functionality allows the rider to select how they will pay once the trip has finished. |
+| **Functional Requirement** | Confirm Ride Payment | Flutter / Kotlin | After the rider indicates that the payment has been made, the driver can confirm whether the payment was received. If the payment was received, the driver can mark it as confirmed; otherwise, the driver can indicate that the payment has not arrived. |
 
 ### 📊 Business Questions
+| BQ | Type | Description |
+|---|---|---|
+| **Are certain vehicle types, based on brand and model, associated with significant variations in trip ratings across the platform, and how strong is this relationship?** | **Type 4** | This Business Question helps determine whether vehicle brand and model have a meaningful relationship with the ratings received after trips. If the relationship is significant, the results can support strategies to promote higher-rated vehicle types within the app or highlight them more effectively in ride offers. If the relationship is weak or not significant, the results can help redirect improvement efforts toward other factors that may have greater impact on trip ratings, such as driver behavior, punctuality, route quality, or passenger experience. |
 
 ---
 
