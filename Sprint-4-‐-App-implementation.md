@@ -1,8 +1,7 @@
 # 1️⃣ Value proposition
-- Value proposition
+- Value proposition justification
 - Revenue model
 - Implemented features summary
-- Implemented BQs summary
 - Collected data justification
 
 ---
@@ -17,55 +16,43 @@
 
 ---
 
-# 3️⃣ Sprint functionalities
-## Sprint 2 functionalities
-## Sprint 3 functionalities
-## Sprint 4 functionalities
+# 3️⃣ Sprint functionalities and Business Questions (BQs)
+*(Nota: Es obligatorio diferenciar qué funcionalidades y BQs corresponden a cada sprint)*
 
-For each functionality:
+## Sprint 2 
+### Funcionalidades
 - Description
 - Screenshots
 - Important implementation details
+### Business Questions (BQs)
+
+## Sprint 3 
+### Funcionalidades
+- Description
+- Screenshots
+- Important implementation details
+### Business Questions (BQs)
+
+## Sprint 4 
+### Funcionalidades
+- Description
+- Screenshots
+- Important implementation details
+### Business Questions (BQs)
 
 ---
 
-# 4️⃣ Business Questions (BQs)
-## Sprint 2 BQs
-## Sprint 3 BQs
-## Sprint 4 BQs
+# 4️⃣ Design Details and Strategies
+*(Nota: Especificar las estrategias utilizadas en este sprint para cada una de las siguientes áreas)*
 
-For each BQ:
-- Question
-- Visualization/dashboard
-- Short explanation
+## Eventual connectivity strategy
+- Descripción de la estrategia
 
----
+## Local storage strategy
+- Descripción de la estrategia
 
-# 5️⃣ Eventual connectivity strategies
-- Connectivity problems identified
-- Offline fallback behavior
-- Retry/recovery strategy
-- Connectivity architecture decisions
+## Multi-threading strategy
+- Descripción de la estrategia
 
----
-
-# 6️⃣ Local storage strategies
-- What is stored locally
-- Why local storage was needed
-- Tools/classes used
-
----
-
-# 7️⃣ Multi-threading strategies
-- Coroutines/background tasks used
-- Why threading was needed
-- Features using concurrency
-
----
-
-# 8️⃣ Caching strategies
-- Cached data
-- Cache flow
-- Benefits for performance/UX
-
----
+## Caching strategy
+- Descripción de la estrategia
