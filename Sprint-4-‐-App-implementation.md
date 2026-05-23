@@ -611,7 +611,7 @@ At the end of the driver flow, CPU and memory remained controlled after finishin
 
 ---
 
-### ✅ Main Findings
+###  Main Findings
 
 The profiling process showed that **Trips was the most expensive screen**, mainly because it combines active trips, reservations, local state, rating state, location data, and map rendering.
 
@@ -623,7 +623,7 @@ Backend filtering also improved Home because the app now receives fewer unnecess
 
 ---
 
-### ✅ Kotlin Micro-Optimization Conclusion
+###  Kotlin Micro-Optimization Conclusion
 
 The implemented micro-optimizations kept the same user flow and functionality while reducing unnecessary work in key screens.
 
