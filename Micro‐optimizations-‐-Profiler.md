@@ -50,8 +50,13 @@ This scenario analyzes the app behavior when a driver creates a ride, manages re
 
 ### Figure 1.1 - Home baseline before optimization
 
-<img width="1915" height="1053" alt="Escenario 1 1 Entro a pestaña home con Inicio Sesión" src="https://github.com/user-attachments/assets/db3f965b-9397-44b7-9d80-753979fdfbef" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/db3f965b-9397-44b7-9d80-753979fdfbef">
+    <img src="https://github.com/user-attachments/assets/db3f965b-9397-44b7-9d80-753979fdfbef" alt="Scenario 1.1 - Home baseline before optimization" width="850">
+  </a>
+</p>
 
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the Home screen after login. CPU usage is moderate and memory is stable, so this point was used as the baseline before starting the reservation flow.
 
@@ -59,9 +64,13 @@ This image shows the Home screen after login. CPU usage is moderate and memory i
 
 ### Figure 1.2 - Opening Trips before optimization
 
-<img width="1905" height="1038" alt="Escenario 1 2 Entro a pestaña de viajes y vuelvo al home" src="https://github.com/user-attachments/assets/9764d669-4015-4169-b934-7b1a7f88b199" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/9764d669-4015-4169-b934-7b1a7f88b199">
+    <img src="https://github.com/user-attachments/assets/9764d669-4015-4169-b934-7b1a7f88b199" alt="Scenario 1.2 - Opening Trips before optimization" width="850">
+  </a>
+</p>
 
-
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the user opening the Trips screen and returning to Home. The CPU graph increases because the app loads trip state, reservation information, local data, and UI components.
 
@@ -69,9 +78,15 @@ This image shows the user opening the Trips screen and returning to Home. The CP
 
 ### Figure 1.3 - Reservation and Trips screen before optimization
 
-<img width="1910" height="1033" alt="Escenario 1 3 Hago una reserva y voy a la pestaña de mis viajes" src="https://github.com/user-attachments/assets/030d87b9-ef1c-4f9e-8f2b-cf70467311a7" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/030d87b9-ef1c-4f9e-8f2b-cf70467311a7">
+    <img src="https://github.com/user-attachments/assets/030d87b9-ef1c-4f9e-8f2b-cf70467311a7" alt="Scenario 1.3 - Reservation and Trips before optimization" width="850">
+  </a>
+</p>
 
-This image shows the app after making a reservation and entering Trips. Memory usage increases significantly. The total memory is around **426 MB**, and the **Graphics** category is close to **135 MB**. This suggested that the Trips screen was loading expensive visual components, especially the map, too early.
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+This image shows the app after making a reservation and entering Trips. Memory usage increases significantly. The total memory is around **426.3 MB**, and the **Graphics** category is close to **135.3 MB**. This suggested that the Trips screen was loading expensive visual components, especially the map, too early.
 
 ---
 
@@ -79,7 +94,13 @@ This image shows the app after making a reservation and entering Trips. Memory u
 
 ### Figure 2.1 - Home baseline before optimization
 
-<img width="1918" height="1062" alt="Escenario 2 1 Entro al home e inicio Sesión" src="https://github.com/user-attachments/assets/92e4eee9-3381-434e-8193-8eee51173230" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/92e4eee9-3381-434e-8193-8eee51173230">
+    <img src="https://github.com/user-attachments/assets/92e4eee9-3381-434e-8193-8eee51173230" alt="Scenario 2.1 - Home baseline before optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the Home screen at the beginning of the driver flow. It was used as the baseline before creating and managing a ride.
 
@@ -87,7 +108,13 @@ This image shows the Home screen at the beginning of the driver flow. It was use
 
 ### Figure 2.2 - Create Ride screen before optimization
 
-<img width="1904" height="1071" alt="Escenario 2 2 Entro al apartado de crear viajes como tal" src="https://github.com/user-attachments/assets/53e580a6-733b-497a-b91a-873ac581c726" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/53e580a6-733b-497a-b91a-873ac581c726">
+    <img src="https://github.com/user-attachments/assets/53e580a6-733b-497a-b91a-873ac581c726" alt="Scenario 2.2 - Create Ride before optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the user entering the Create Ride screen. CPU and memory activity increase because the app loads the form and prepares the ride creation flow.
 
@@ -95,15 +122,27 @@ This image shows the user entering the Create Ride screen. CPU and memory activi
 
 ### Figure 2.3 - Driver trip management before optimization
 
-<img width="1910" height="1060" alt="Escenario 2 3 Entro a mis viajes como conductor y tengo un viaje en curos y hago todo el flujo de aceptar reservas como conductor iniciar y finalizar viaje" src="https://github.com/user-attachments/assets/26759ee9-f14a-4981-97ce-59e1357a0919" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/26759ee9-f14a-4981-97ce-59e1357a0919">
+    <img src="https://github.com/user-attachments/assets/26759ee9-f14a-4981-97ce-59e1357a0919" alt="Scenario 2.3 - Driver trip management before optimization" width="850">
+  </a>
+</p>
 
-This image shows the driver managing an active trip. This is one of the most expensive moments because the screen loads active trip data, reservations, location information, state changes, and UI components.
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+This image shows the driver managing an active trip. This is one of the most expensive moments because the screen loads active trip data, reservations, location information, state changes, and UI components. The selected point shows around **385.4 MB total memory** and around **105.6 MB Graphics**.
 
 ---
 
 ### Figure 2.4 - Finish ride and rating flow before optimization
 
-<img width="1897" height="1039" alt="Escenario 2 4 Se finaliza el viaje y se acaba con parte de rating y demás" src="https://github.com/user-attachments/assets/aa72e06e-2f6c-440e-b88a-ea85fc022ce8" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/aa72e06e-2f6c-440e-b88a-ea85fc022ce8">
+    <img src="https://github.com/user-attachments/assets/aa72e06e-2f6c-440e-b88a-ea85fc022ce8" alt="Scenario 2.4 - Finish ride and rating before optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the app after finishing the ride and entering the rating flow. The app performs backend updates, rating state management, local storage updates, and UI refreshes.
 
@@ -111,7 +150,13 @@ This image shows the app after finishing the ride and entering the rating flow. 
 
 ### Figure 2.5 - Rating card cleanup before optimization
 
-<img width="1909" height="1058" alt="Escenario 2 5 Se finaliza el viajey se acaba el card de conductor" src="https://github.com/user-attachments/assets/add08b5d-119a-45b9-ac90-6f259869faa7" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/add08b5d-119a-45b9-ac90-6f259869faa7">
+    <img src="https://github.com/user-attachments/assets/add08b5d-119a-45b9-ac90-6f259869faa7" alt="Scenario 2.5 - Rating card cleanup before optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the final part of the driver flow. Memory decreases after the rating/card flow finishes, but the previous implementation still loaded some heavy visual elements earlier in the Trips screen.
 
@@ -376,7 +421,13 @@ The code remains safer and easier to understand without risking important app fl
 
 ### Figure 3.1 - Home after optimization
 
-<img width="1900" height="1069" alt="Escenario 1 1 Inicio Sesión y voy al home()" src="https://github.com/user-attachments/assets/21d54f68-39fb-4dd4-97ae-0e11030448de" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/21d54f68-39fb-4dd4-97ae-0e11030448de">
+    <img src="https://github.com/user-attachments/assets/21d54f68-39fb-4dd4-97ae-0e11030448de" alt="Scenario 1.1 - Home after optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows Home after the backend filtering optimization. The app now requests only upcoming offered rides, so Home has less unnecessary data to process.
 
@@ -384,7 +435,13 @@ This image shows Home after the backend filtering optimization. The app now requ
 
 ### Figure 3.2 - Trips navigation after optimization
 
-<img width="1910" height="1065" alt="Escenario 1 2 Voy a viajes y vuelvo al home()" src="https://github.com/user-attachments/assets/11768101-4970-4ab5-84ea-78a4a5a8e3cd" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/11768101-4970-4ab5-84ea-78a4a5a8e3cd">
+    <img src="https://github.com/user-attachments/assets/11768101-4970-4ab5-84ea-78a4a5a8e3cd" alt="Scenario 1.2 - Trips navigation after optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the user navigating to Trips and returning to Home. CPU activity remains controlled, and memory stays stable during the navigation.
 
@@ -392,15 +449,27 @@ This image shows the user navigating to Trips and returning to Home. CPU activit
 
 ### Figure 3.3 - Reservation and Trips before opening the map
 
-<img width="1913" height="1055" alt="Escenario 1 3 Reservo y voy a viajes como tal donde antes estaba el mapa" src="https://github.com/user-attachments/assets/573c15ad-30a6-4d32-96d7-49a72253e36d" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/573c15ad-30a6-4d32-96d7-49a72253e36d">
+    <img src="https://github.com/user-attachments/assets/573c15ad-30a6-4d32-96d7-49a72253e36d" alt="Scenario 1.3 - Reservation and Trips after optimization" width="850">
+  </a>
+</p>
 
-This image shows Trips after a reservation, before opening the map. Memory is around **260 MB**, and Graphics memory is around **67 MB**. This is lower than the before case, where the same flow reached around **426 MB total memory** and **135 MB Graphics**.
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+This image shows Trips after a reservation, before opening the map. Memory is around **260 MB**, and Graphics memory is around **67 MB**. This is lower than the before case, where the same flow reached around **426.3 MB total memory** and **135.3 MB Graphics**.
 
 ---
 
 ### Figure 3.4 - Keeping Trips open without map rendering
 
-<img width="1912" height="1064" alt="Escenario 1 4 Mantengo en pestaña de viajes" src="https://github.com/user-attachments/assets/85f384ff-7915-47fb-b270-587455eab310" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/85f384ff-7915-47fb-b270-587455eab310">
+    <img src="https://github.com/user-attachments/assets/85f384ff-7915-47fb-b270-587455eab310" alt="Scenario 1.4 - Trips without map rendering" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows Trips while the map is still not rendered. Memory stays stable, showing the benefit of not mounting the map immediately.
 
@@ -408,7 +477,13 @@ This image shows Trips while the map is still not rendered. Memory stays stable,
 
 ### Figure 3.5 - Opening the map on demand
 
-<img width="1915" height="1074" alt="Escenario 1 5 Presiono en ver mapa y se sube el pico de memoria" src="https://github.com/user-attachments/assets/cf1d6e59-816a-4a3b-aba2-4d43a7c2a488" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/cf1d6e59-816a-4a3b-aba2-4d43a7c2a488">
+    <img src="https://github.com/user-attachments/assets/cf1d6e59-816a-4a3b-aba2-4d43a7c2a488" alt="Scenario 1.5 - Opening the map on demand" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the expected memory increase after pressing **Ver mapa**. Total memory rises to around **307 MB**, and Graphics memory rises to around **74 MB**. This confirms that the map is now loaded only when the user actually requests it.
 
@@ -416,7 +491,13 @@ This image shows the expected memory increase after pressing **Ver mapa**. Total
 
 ### Figure 3.6 - Memory decreases after leaving the map flow
 
-<img width="1906" height="1064" alt="Escenario 1 6 Si dejo de ver el mapa se siminuye como tal el consumo de memoria para este caso ya se termino el flujo de rating y finalizado el viaje y demás" src="https://github.com/user-attachments/assets/43fef3ea-52dd-4506-8b42-75b94469af8b" />`
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/43fef3ea-52dd-4506-8b42-75b94469af8b">
+    <img src="https://github.com/user-attachments/assets/43fef3ea-52dd-4506-8b42-75b94469af8b" alt="Scenario 1.6 - Memory decreases after leaving map flow" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows that memory decreases after leaving the map/rating flow. Total memory goes down to around **240 MB**, and Graphics memory drops to around **22 MB**, which indicates a cleaner behavior after the heavy visual component is no longer active.
 
@@ -426,7 +507,13 @@ This image shows that memory decreases after leaving the map/rating flow. Total 
 
 ### Figure 4.1 - Home after optimization
 
-<img width="1899" height="1064" alt="Escenario 2 1 Inicio sesión y entro a home()" src="https://github.com/user-attachments/assets/6588f3fc-57ff-437f-9821-d5d0af14ccc5" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6588f3fc-57ff-437f-9821-d5d0af14ccc5">
+    <img src="https://github.com/user-attachments/assets/6588f3fc-57ff-437f-9821-d5d0af14ccc5" alt="Scenario 2.1 - Home after optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the driver entering Home after optimization. The Home screen benefits from the backend filtering of upcoming offered rides.
 
@@ -434,7 +521,13 @@ This image shows the driver entering Home after optimization. The Home screen be
 
 ### Figure 4.2 - Create Ride flow after optimization
 
-<img width="1906" height="1069" alt="Escenario 2 2 Voy a al pestaña crear viajes y creo viajes" src="https://github.com/user-attachments/assets/dd0b13ea-7e53-40c7-bcbc-cb32303df987" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/dd0b13ea-7e53-40c7-bcbc-cb32303df987">
+    <img src="https://github.com/user-attachments/assets/dd0b13ea-7e53-40c7-bcbc-cb32303df987" alt="Scenario 2.2 - Create Ride after optimization" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the Create Ride flow. CPU activity increases as expected because the app submits a new ride and navigates to Trips.
 
@@ -442,37 +535,63 @@ This image shows the Create Ride flow. CPU activity increases as expected becaus
 
 ### Figure 4.3 - Trips after creating a driver ride
 
-<img width="1908" height="1062" alt="Escenario 2 3 Voy a pestaña de viajes con un viaje creado como conductor" src="https://github.com/user-attachments/assets/b7e4a6aa-e5b1-4399-90c0-dc3119526564" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/b7e4a6aa-e5b1-4399-90c0-dc3119526564">
+    <img src="https://github.com/user-attachments/assets/b7e4a6aa-e5b1-4399-90c0-dc3119526564" alt="Scenario 2.3 - Trips after creating driver ride" width="850">
+  </a>
+</p>
 
-This image shows Trips after creating a ride as a driver. The screen now avoids rendering the map immediately, reducing the initial graphics load.
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+This image shows Trips after creating a ride as a driver. The screen avoids rendering the map immediately, reducing the initial graphics load. The selected point shows around **251.8 MB total memory** and around **51.7 MB Graphics**.
 
 ---
 
 ### Figure 4.4 - Opening the map in the driver flow
 
-<img width="1914" height="1053" alt="Escenario 2 4 Le undo en presionar el botón de ver el mapa como tal" src="https://github.com/user-attachments/assets/34fed584-c839-4eed-aeb8-5effa848bdc0" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/34fed584-c839-4eed-aeb8-5effa848bdc0">
+    <img src="https://github.com/user-attachments/assets/34fed584-c839-4eed-aeb8-5effa848bdc0" alt="Scenario 2.4 - Opening the map in driver flow" width="850">
+  </a>
+</p>
 
-This image shows the map being opened on demand in the driver flow. A memory increase is expected because the map component is intentionally mounted.
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+This image shows the map being opened on demand in the driver flow. A memory increase is expected because the map component is intentionally mounted. The selected point shows around **384.6 MB total memory** and around **112.5 MB Graphics**.
 
 ---
 
 ### Figure 4.5 - Leaving the map in the driver flow
 
-<img width="1908" height="1072" alt="Escenario 2 5 Dejo de ver el mapa como tal" src="https://github.com/user-attachments/assets/6302937f-2015-45ed-83a0-ee2dfcdfbe32" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6302937f-2015-45ed-83a0-ee2dfcdfbe32">
+    <img src="https://github.com/user-attachments/assets/6302937f-2015-45ed-83a0-ee2dfcdfbe32" alt="Scenario 2.5 - Leaving the map in driver flow" width="850">
+  </a>
+</p>
 
-This image shows the behavior after leaving the map. Memory decreases again, confirming that the heavy visual section is not always active.
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+This image shows the behavior after leaving the map. Memory decreases again, confirming that the heavy visual section is not always active. The selected point shows around **245.6 MB total memory** and around **36.6 MB Graphics**.
 
 ---
 
 ### Figure 4.6 - End of driver creation flow
 
-<img width="1917" height="1071" alt="Escenario 2 6 Finalizo el caso de realizar la creación de viajes" src="https://github.com/user-attachments/assets/bf21944a-6777-4981-a3b4-813f57ba5c7d" />
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/bf21944a-6777-4981-a3b4-813f57ba5c7d">
+    <img src="https://github.com/user-attachments/assets/bf21944a-6777-4981-a3b4-813f57ba5c7d" alt="Scenario 2.6 - End of driver creation flow" width="850">
+  </a>
+</p>
+
+<p align="center"><em>Click on the image to view it in full size.</em></p>
 
 This image shows the end of the driver flow. CPU and memory remain controlled after finishing the creation and management steps.
 
 ---
 
 # 5. Before vs After Comparison
+
+## 5.1 Functional and technical comparison
 
 | Area | Before | After | Improvement |
 |---|---|---|---|
@@ -486,6 +605,27 @@ This image shows the end of the driver flow. CPU and memory remain controlled af
 
 ---
 
+## 5.2 Memory comparison
+
+| Flow / Moment | Before | After | Difference |
+|---|---:|---:|---:|
+| Scenario 1 - Rider opens Trips after reservation | **426.3 MB total** / **135.3 MB Graphics** | **260 MB total** / **67 MB Graphics** before opening map | Around **166 MB less total memory** and **68 MB less Graphics memory** |
+| Scenario 1 - Rider opens map on demand | **426.3 MB total** / **135.3 MB Graphics** | **307 MB total** / **74 MB Graphics** after pressing **Ver mapa** | Even with the map opened, memory stayed around **119 MB lower** than before |
+| Scenario 1 - After leaving map/rating flow | **426.3 MB total** / **135.3 MB Graphics** | **240 MB total** / **22 MB Graphics** | Around **186 MB less total memory** and a major drop in Graphics memory |
+| Scenario 2 - Driver Trips screen before opening map | **385.4 MB total** / **105.6 MB Graphics** | **251.8 MB total** / **51.7 MB Graphics** | Around **133 MB less total memory** and **54 MB less Graphics memory** |
+| Scenario 2 - Driver opens map on demand | **385.4 MB total** / **105.6 MB Graphics** | **384.6 MB total** / **112.5 MB Graphics** | Similar memory cost, but now it only happens when the user explicitly opens the map |
+| Scenario 2 - Driver leaves map | **385.4 MB total** / **105.6 MB Graphics** | **245.6 MB total** / **36.6 MB Graphics** | Around **140 MB less total memory** and **69 MB less Graphics memory** |
+
+---
+
+## 5.3 Summary of memory improvement
+
+The biggest improvement appears in the Trips screen before opening the map. In Scenario 1, the initial Trips memory after reservation decreased from around **426.3 MB** to around **260 MB**. In Scenario 2, the driver Trips screen decreased from around **385.4 MB** to around **251.8 MB** before opening the map.
+
+The map still produces a memory increase when it is opened, which is expected. However, the important change is that this cost is no longer paid during the initial Trips screen load. The app now loads the map only when the user asks for it.
+
+---
+
 # 6. Main Findings
 
 ## Finding 1 - Trips was the most expensive screen
@@ -496,7 +636,7 @@ The highest memory usage appeared when opening Trips after reservations or drive
 
 ## Finding 2 - The map had a clear impact on Graphics memory
 
-Before the optimization, the reservation flow reached around **426 MB total memory** and **135 MB Graphics**. After lazy map rendering, the Trips screen before opening the map stayed around **260 MB total memory** and **67 MB Graphics**.
+Before the optimization, the reservation flow reached around **426.3 MB total memory** and **135.3 MB Graphics**. After lazy map rendering, the Trips screen before opening the map stayed around **260 MB total memory** and **67 MB Graphics**.
 
 This shows that avoiding immediate map rendering reduced the initial cost of opening Trips.
 
@@ -504,13 +644,13 @@ This shows that avoiding immediate map rendering reduced the initial cost of ope
 
 ## Finding 3 - Opening the map still increases memory, but now it is intentional
 
-After pressing **Ver mapa**, memory increased to around **307 MB total** and **74 MB Graphics**. This is expected because the map is being loaded. The important improvement is that this cost now happens only when the user actually needs the map.
+After pressing **Ver mapa**, memory increased because the map was loaded. This is expected behavior. The important improvement is that this cost now happens only when the user actually needs the map.
 
 ---
 
 ## Finding 4 - Memory behavior is cleaner after leaving the heavy flow
 
-After leaving the map/rating flow, total memory decreased to around **240 MB**, and Graphics memory dropped to around **22 MB**. This suggests that the app no longer keeps the heavy map component active all the time.
+After leaving the map/rating flow, memory decreased again. This suggests that the app no longer keeps the heavy map component active all the time.
 
 ---
 
@@ -520,26 +660,7 @@ The Home optimization moved the first filtering step to the backend. Instead of 
 
 ---
 
-# 7. MVVM Consideration
-
-The micro-optimizations were implemented while preserving the MVVM structure.
-
-The ViewModels still manage:
-
-- business state,
-- ride data,
-- reservation state,
-- rating state,
-- location data,
-- offline and cache behavior.
-
-The UI only handles local presentation decisions, such as whether the user wants to open the map. For example, `showMap` is a UI-only state because it does not change business rules or backend data. It only delays the rendering of a heavy visual component.
-
-This keeps the architecture clean while improving performance.
-
----
-
-# 8. Conclusion
+# 7. Conclusion
 
 The profiling process showed that the most expensive moments were related to Home ride loading, Trips screen loading, and map rendering. Based on those findings, we implemented small and safe micro-optimizations focused on reducing unnecessary work.
 
