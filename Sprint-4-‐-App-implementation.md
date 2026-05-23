@@ -107,3 +107,159 @@ Relevant components:
 Example:
 ```kotlin
 val registerDraftManager = remember { RegisterDraftManager(this) }
+```
+
+### Multi-threading strategy
+The registration flow uses Kotlin coroutines to execute authentication and registration requests asynchronously without blocking the main UI thread.
+
+Operations are executed through `viewModelScope` and repository suspend functions, while network operations run on `Dispatchers.IO`.
+
+- Scope: `viewModelScope`
+- Dispatcher: `Dispatchers.IO`
+- Behavior: Asynchronous
+
+This prevents GUI lag, blocked screens, and ANRs during authentication operations.
+
+Relevant components:
+- Coroutines
+- `AuthRepository`
+- `AuthService`
+- `RegisterViewModel`
+
+---
+
+## Reservation Management
+
+### Eventual connectivity strategy
+The reservation flow uses connectivity-aware repositories to avoid failed reservation requests and improve responsiveness under unstable network conditions.
+
+Repositories centralize network checks before remote operations, helping avoid stuck loading states, repeated failed requests, and non-informative errors.
+
+Relevant components:
+- `NetworkHelper`
+- `TripRepository`
+- Reservation-related services
+
+### Multi-threading strategy
+Reservation operations execute asynchronously using Kotlin coroutines to prevent UI freezing during reservation creation, ride loading, and synchronization operations.
+
+Repository suspend functions run network operations on background threads using `Dispatchers.IO`.
+
+- Scope: `viewModelScope`
+- Dispatcher: `Dispatchers.IO`
+- Behavior: Asynchronous
+
+This improves UI responsiveness and prevents blocked application states during ride interactions.
+
+Relevant components:
+- Coroutines
+- `TripRepository`
+- `TripService`
+- `viewModelScope`
+
+---
+
+## Theme Customization Settings
+
+### Local storage strategy
+Theme preferences are stored locally using `SessionManager` and `SharedPreferences`, allowing users to preserve dark mode and light mode settings across sessions and application restarts.
+
+This improves personalization and accessibility while avoiding repeated configuration changes after reopening the app.
+
+Relevant components:
+- `SessionManager`
+- Theme state management
+- `SharedPreferences`
+
+Example:
+```kotlin
+var darkThemeEnabled by remember {
+    mutableStateOf(sessionManager.isDarkModeEnabled())
+}
+```
+
+### Multi-threading strategy
+Theme updates are managed reactively using Compose state management without blocking UI rendering.
+
+- Scope: Compose state lifecycle
+- Dispatcher: Main thread
+- Behavior: Synchronous reactive updates
+
+Relevant components:
+- `mutableStateOf`
+- `remember`
+- Compose state management
+
+---
+
+## Global Session and Cache Management
+
+### Eventual connectivity strategy
+HappyRide implements a global session expiration mechanism using `SessionEvents` and Kotlin Flows to safely handle invalid or expired authentication sessions.
+
+When a session expires, the application clears all user-related local state and redirects the user to the authentication flow. This prevents unauthorized cached state, stale data, inconsistent UI states, and invalid authenticated requests.
+
+Relevant components:
+- `SessionEvents`
+- `SessionManager`
+- `MainActivity`
+- Navigation Compose
+
+Example:
+```kotlin
+SessionEvents.onSessionExpired.collect {
+    sessionManager.clearToken()
+    sessionManager.clearUserId()
+    TripMemoryCache.clear()
+    localStorageManager.clearTripState()
+}
+```
+
+### Local storage strategy
+User authentication tokens, identifiers, and theme preferences are persisted locally through `SessionManager`, which internally uses `SharedPreferences`.
+
+This avoids forcing users to repeatedly authenticate after application restarts and preserves user-specific configuration.
+
+Relevant components:
+- `SessionManager`
+- `SharedPreferences`
+
+### Caching strategy
+The application implements an in-memory cache using `TripMemoryCache` to temporarily store trip-related data and reduce repetitive network requests.
+
+The cache follows a session-based invalidation strategy and is automatically cleared when the session expires to avoid stale or unauthorized cached data.
+
+- Cache structure: Singleton in-memory cache
+- Invalidation: Explicit `TripMemoryCache.clear()`
+
+This improves perceived responsiveness and reduces loading times during navigation and intermittent connectivity scenarios.
+
+Relevant components:
+- `TripMemoryCache`
+- Local temporary state preservation
+
+### Multi-threading strategy
+Session event handling is implemented using Kotlin Flows, coroutines, and `LaunchedEffect` to process asynchronous events safely without blocking the UI thread.
+
+- Scope: `LaunchedEffect`
+- Dispatcher: Main thread
+- Behavior: Asynchronous event handling
+
+This prevents blocked applications, inconsistent UI updates, and lifecycle-related memory leaks.
+
+Relevant components:
+- `LaunchedEffect`
+- Kotlin Flow
+- Coroutines
+- `SessionEvents`
+
+Example:
+```kotlin
+LaunchedEffect(Unit) {
+    SessionEvents.onSessionExpired.collect {
+        navController.navigate("welcome") {
+            popUpTo(0) { inclusive = true }
+        }
+    }
+}
+```
