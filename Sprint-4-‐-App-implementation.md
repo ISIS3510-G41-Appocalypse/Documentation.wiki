@@ -126,7 +126,7 @@ Relevant components:
 - `AuthService`
 - `RegisterViewModel`
 
----
+
 
 ## Reservation Management
 
@@ -157,7 +157,6 @@ Relevant components:
 - `TripService`
 - `viewModelScope`
 
----
 
 ## Theme Customization Settings
 
@@ -190,7 +189,7 @@ Relevant components:
 - `remember`
 - Compose state management
 
----
+
 
 ## Global Session and Cache Management
 
@@ -263,3 +262,12 @@ LaunchedEffect(Unit) {
     }
 }
 ```
+
+
+
+# 5️⃣ Ethics Video
+
+
+
+
+
