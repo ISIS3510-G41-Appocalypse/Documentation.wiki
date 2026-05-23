@@ -52,7 +52,593 @@ In summary, HappyRide is a carpooling platform that combines ride coordination, 
 
 # 2️⃣ Micro-optimization strategies
 ## 🤖 Kotlin
+### 📱 Android Studio Profiler Setup
 
+The Kotlin application was profiled using **Android Studio Profiler - View Live Telemetry** on a real Android device. The objective was to identify expensive moments in the app, apply small and safe micro-optimizations, and compare the app behavior before and after the changes.
+
+The profiling focused on two main user flows:
+
+| Scenario | Flow | Purpose |
+|---|---|---|
+| **Scenario 1** | Rider reserves a ride | Analyze Home, reservation creation, Trips loading, and rider map behavior. |
+| **Scenario 2** | Driver creates and manages a ride | Analyze Create Ride, active driver trip, reservation management, map rendering, and rating flow. |
+
+---
+
+### 🔎 Profiling Before Micro-Optimizations
+
+Before implementing the optimizations, the app already worked correctly, but the profiler showed that some screens were more expensive than others. The highest memory usage appeared mainly when entering **Trips**, especially when the map and trip state were loaded at the same time.
+
+#### 🧍 Scenario 1 - Rider reserves a ride
+
+The rider flow starts from Home, then the user opens Trips, returns to Home, reserves a ride, and enters Trips again to check the reservation.
+
+##### Home baseline
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/db3f965b-9397-44b7-9d80-753979fdfbef" target="_blank">
+    <img 
+      alt="Scenario 1.1 - Home baseline before optimization"
+      src="https://github.com/user-attachments/assets/db3f965b-9397-44b7-9d80-753979fdfbef"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Home was used as the baseline for the rider flow. CPU usage was moderate and memory remained stable before starting the reservation process.
+
+##### Opening Trips before optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/9764d669-4015-4169-b934-7b1a7f88b199" target="_blank">
+    <img 
+      alt="Scenario 1.2 - Opening Trips before optimization"
+      src="https://github.com/user-attachments/assets/9764d669-4015-4169-b934-7b1a7f88b199"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+When entering Trips, the app loaded trip state, reservations, local data, and UI components. This produced a visible CPU increase.
+
+##### Reservation and Trips before optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/030d87b9-ef1c-4f9e-8f2b-cf70467311a7" target="_blank">
+    <img 
+      alt="Scenario 1.3 - Reservation and Trips before optimization"
+      src="https://github.com/user-attachments/assets/030d87b9-ef1c-4f9e-8f2b-cf70467311a7"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+After making a reservation and entering Trips, memory increased significantly. The selected point showed around **426.3 MB total memory** and **135.3 MB Graphics**. This suggested that the screen was mounting expensive visual components too early, especially the map.
+
+---
+
+#### 🚗 Scenario 2 - Driver creates and manages a ride
+
+The driver flow includes Home, Create Ride, Trips, reservation management, starting and finishing the ride, and the rating flow.
+
+##### Home baseline
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/92e4eee9-3381-434e-8193-8eee51173230" target="_blank">
+    <img 
+      alt="Scenario 2.1 - Home baseline before optimization"
+      src="https://github.com/user-attachments/assets/92e4eee9-3381-434e-8193-8eee51173230"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+This was the starting point of the driver flow, before creating and managing a ride.
+
+##### Create Ride before optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/53e580a6-733b-497a-b91a-873ac581c726" target="_blank">
+    <img 
+      alt="Scenario 2.2 - Create Ride before optimization"
+      src="https://github.com/user-attachments/assets/53e580a6-733b-497a-b91a-873ac581c726"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+The Create Ride screen showed expected CPU and memory activity because the app loaded the form and prepared the ride creation flow.
+
+##### Driver trip management before optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/26759ee9-f14a-4981-97ce-59e1357a0919" target="_blank">
+    <img 
+      alt="Scenario 2.3 - Driver trip management before optimization"
+      src="https://github.com/user-attachments/assets/26759ee9-f14a-4981-97ce-59e1357a0919"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Trips was one of the most expensive moments in the driver flow because it loaded active trip data, reservations, location information, and map-related UI. The selected point showed around **385.4 MB total memory** and **105.6 MB Graphics**.
+
+##### Finish ride and rating before optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/aa72e06e-2f6c-440e-b88a-ea85fc022ce8" target="_blank">
+    <img 
+      alt="Scenario 2.4 - Finish ride and rating before optimization"
+      src="https://github.com/user-attachments/assets/aa72e06e-2f6c-440e-b88a-ea85fc022ce8"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+After finishing the ride, the app updated trip state, rating state, local storage, and the UI. This generated expected CPU activity.
+
+##### Rating card cleanup before optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/add08b5d-119a-45b9-ac90-6f259869faa7" target="_blank">
+    <img 
+      alt="Scenario 2.5 - Rating card cleanup before optimization"
+      src="https://github.com/user-attachments/assets/add08b5d-119a-45b9-ac90-6f259869faa7"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Memory decreased after finishing the rating/card flow, but Trips had already paid the cost of loading heavy visual components earlier.
+
+---
+
+### 🛠️ Implemented Micro-Optimizations
+
+The optimizations were intentionally small and focused on reducing unnecessary work without changing the user flow or the main architecture.
+
+#### 🏠 Backend Filtering for Upcoming Offered Rides
+
+Before this change, Home could receive more rides than necessary and then filter them locally. This increased network payload, JSON parsing, local filtering, and UI processing.
+
+The backend query was adjusted so Home requests only relevant rides:
+
+- `state == OFERTADO`
+- `date > today`
+- or `date == today && departure_time >= current time`
+
+| Relevant Component | Purpose |
+|---|---|
+| `RidesApi` | Defines the optimized Supabase query. |
+| `RidesService` | Builds the date/time filter using the current device date and time. |
+| `RidesRepository` | Exposes the optimized method to the ViewModel layer. |
+| `HomeViewModel` | Uses the optimized ride loading method and keeps a local safety filter. |
+
+```kotlin
+@GET("rest/v1/rides")
+suspend fun getUpcomingOfferedRides(
+    @Header("Authorization") token: String,
+    @Header("apikey") apiKey: String,
+    @Query("select") select: String,
+    @Query("order") order: String,
+    @Query("state") state: String = "eq.OFERTADO",
+    @Query("or", encoded = true) dateFilter: String
+): Response<List<RideDto>>
+```
+
+```kotlin
+val today = SimpleDateFormat("yyyy-MM-dd", Locale.getDefault()).format(Date())
+val nowTime = SimpleDateFormat("HH:mm", Locale.getDefault()).format(Date())
+val dateFilter = "(date.gt.$today,and(date.eq.$today,departure_time.gte.$nowTime))"
+```
+
+This reduces unnecessary data before the app starts rendering the Home ride list.
+
+---
+
+#### 🧹 Local Safety Filtering in Home
+
+Even though the backend now returns fewer rides, Home still applies a local safety filter. This prevents unexpected data from being displayed if the backend returns a past, cancelled, rejected, or finished ride.
+
+| Relevant Component | Purpose |
+|---|---|
+| `HomeViewModel` | Keeps a defensive filter before rendering rides. |
+| `isRelevantHomeRide()` | Validates state and date/time before showing a ride. |
+
+This keeps the optimization safe while preserving the expected business behavior.
+
+---
+
+#### 🔁 Avoiding Duplicated Visible Loads in Trips
+
+Trips can be refreshed from navigation, reconnection, rating completion, or trip state changes. To avoid repeated visible loads, a small loading guard was added.
+
+| Relevant Component | Purpose |
+|---|---|
+| `TripViewModel` | Controls Trips loading and refresh behavior. |
+| `isLoadingTripsJobActive` | Avoids duplicated visible loading operations. |
+
+This reduces repeated work without blocking important silent refreshes after real user actions.
+
+---
+
+#### ⭐ Hiding Stale Pending Rating Cards During Loading
+
+When Trips was refreshing, old pending rating cards could remain visible while the ViewModel recalculated the real state.
+
+```kotlin
+uiState = uiState.copy(
+    isLoading = true,
+    errorMessage = "",
+    finishedRideIdForRating = null,
+    finishedRiderRideIdForRating = null
+)
+```
+
+| Relevant Component | Purpose |
+|---|---|
+| `TripViewModel` | Temporarily hides pending rating cards during visible loading. |
+| `TripScreen` | Displays the recalculated state after loading finishes. |
+
+This avoids stale UI and makes the refresh behavior cleaner after reconnection or rating completion.
+
+---
+
+#### 🗺️ Lazy Map Rendering in Trips
+
+The map was the most important visual micro-optimization. Before this change, Trips could mount the map immediately when entering the screen. After the change, the screen first displays a lightweight section and only mounts the map when the user presses **Ver mapa**.
+
+| Relevant Component | Purpose |
+|---|---|
+| `TripScreen` | Controls the local UI state for showing or hiding the map. |
+| `TripLocationSection` | Shows the lightweight placeholder first. |
+| `TripLocationCard` | Mounts Mapbox only when the user opens the map. |
+
+```kotlin
+var showMap by rememberSaveable { mutableStateOf(false) }
+
+if (!showMap) {
+    Column {
+        Text("Ubicación del viaje")
+        Text("El mapa se cargará cuando lo necesites.")
+        Button(onClick = { showMap = true }) {
+            Text("Ver mapa")
+        }
+    }
+    return
+}
+```
+
+```kotlin
+TripLocationCard(
+    ...
+    mapMarkers = mapMarkersProvider(),
+    ...
+)
+```
+
+This avoids loading Mapbox and markers during the initial Trips render, reducing initial Graphics memory usage.
+
+---
+
+#### 📍 Avoiding Unnecessary Map Marker Calculation
+
+Before the lazy map rendering change, map markers could be calculated even when the user did not need to see the map.
+
+Now, `viewModel.getMapMarkers()` is only called when the map is actually rendered.
+
+| Relevant Component | Purpose |
+|---|---|
+| `TripScreen` | Delays calling `mapMarkersProvider()`. |
+| `TripViewModel` | Still provides marker data when the map needs it. |
+
+This supports the lazy map strategy and avoids unnecessary UI computation.
+
+---
+
+#### 🧠 Remembering Derived UI Values
+
+Some simple UI values were derived repeatedly during recomposition. `remember` was used only for safe UI-derived values, such as map counters, pending card visibility, and rating type checks.
+
+| Relevant Component | Purpose |
+|---|---|
+| `TripScreen` | Reduces repeated UI calculations in Trips. |
+| `RateUserScreen` | Reduces repeated rating type and UI-derived checks. |
+
+This does not move business logic to the UI. It only avoids small repeated calculations during recompositions.
+
+---
+
+#### 🧼 Safe Cleanup of Logs, Imports, and Stale State
+
+Only safe cleanup was applied. Aggressive cleanup was avoided in sensitive flows such as ratings, offline behavior, local storage, and payments.
+
+| Cleanup Area | Result |
+|---|---|
+| Logs | Some diagnostic logs were protected or reduced when safe. |
+| Imports | Unused imports were cleaned in touched files. |
+| Rating state | Old pending rating states and drafts are cleaned when they are no longer valid. |
+| Payments | Not modified to avoid affecting a teammate's work. |
+
+This improved readability without risking important app flows.
+
+---
+
+### 📊 Profiling After Micro-Optimizations
+
+After the optimizations, the app kept the same functionality, but the expensive parts were loaded more carefully. The most visible improvement appeared in Trips before opening the map.
+
+#### 🧍 Scenario 1 - Rider reserves a ride
+
+##### Home after optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/21d54f68-39fb-4dd4-97ae-0e11030448de" target="_blank">
+    <img 
+      alt="Scenario 1.1 - Home after optimization"
+      src="https://github.com/user-attachments/assets/21d54f68-39fb-4dd4-97ae-0e11030448de"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Home now requests only upcoming offered rides from the backend, reducing unnecessary data before rendering the feed.
+
+##### Trips navigation after optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/11768101-4970-4ab5-84ea-78a4a5a8e3cd" target="_blank">
+    <img 
+      alt="Scenario 1.2 - Trips navigation after optimization"
+      src="https://github.com/user-attachments/assets/11768101-4970-4ab5-84ea-78a4a5a8e3cd"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Navigation between Home and Trips remained stable after the changes.
+
+##### Reservation and Trips before opening the map
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/573c15ad-30a6-4d32-96d7-49a72253e36d" target="_blank">
+    <img 
+      alt="Scenario 1.3 - Reservation and Trips after optimization"
+      src="https://github.com/user-attachments/assets/573c15ad-30a6-4d32-96d7-49a72253e36d"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Trips now loads without mounting the map immediately. Memory stayed around **260 MB total** and **67 MB Graphics**, which is much lower than the previous **426.3 MB total** and **135.3 MB Graphics**.
+
+##### Trips kept open without map rendering
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/85f384ff-7915-47fb-b270-587455eab310" target="_blank">
+    <img 
+      alt="Scenario 1.4 - Trips without map rendering"
+      src="https://github.com/user-attachments/assets/85f384ff-7915-47fb-b270-587455eab310"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Keeping Trips open without opening the map kept memory stable.
+
+##### Opening the map on demand
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/cf1d6e59-816a-4a3b-aba2-4d43a7c2a488" target="_blank">
+    <img 
+      alt="Scenario 1.5 - Opening the map on demand"
+      src="https://github.com/user-attachments/assets/cf1d6e59-816a-4a3b-aba2-4d43a7c2a488"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+When the user presses **Ver mapa**, memory increases as expected because Mapbox is mounted intentionally. The selected point showed around **307 MB total** and **74 MB Graphics**.
+
+##### Leaving the map flow
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/43fef3ea-52dd-4506-8b42-75b94469af8b" target="_blank">
+    <img 
+      alt="Scenario 1.6 - Memory decreases after leaving map flow"
+      src="https://github.com/user-attachments/assets/43fef3ea-52dd-4506-8b42-75b94469af8b"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+After leaving the map/rating flow, memory went down to around **240 MB total** and **22 MB Graphics**.
+
+---
+
+#### 🚗 Scenario 2 - Driver creates and manages a ride
+
+##### Home after optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6588f3fc-57ff-437f-9821-d5d0af14ccc5" target="_blank">
+    <img 
+      alt="Scenario 2.1 - Home after optimization"
+      src="https://github.com/user-attachments/assets/6588f3fc-57ff-437f-9821-d5d0af14ccc5"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+The driver flow also benefits from the optimized Home backend query.
+
+##### Create Ride after optimization
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/dd0b13ea-7e53-40c7-bcbc-cb32303df987" target="_blank">
+    <img 
+      alt="Scenario 2.2 - Create Ride after optimization"
+      src="https://github.com/user-attachments/assets/dd0b13ea-7e53-40c7-bcbc-cb32303df987"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Create Ride produced expected CPU activity because the app submits the ride and navigates to Trips.
+
+##### Trips after creating a driver ride
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/b7e4a6aa-e5b1-4399-90c0-dc3119526564" target="_blank">
+    <img 
+      alt="Scenario 2.3 - Trips after creating driver ride"
+      src="https://github.com/user-attachments/assets/b7e4a6aa-e5b1-4399-90c0-dc3119526564"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Trips now avoids rendering the map immediately. The selected point showed around **251.8 MB total memory** and **51.7 MB Graphics**, compared with the previous **385.4 MB total** and **105.6 MB Graphics**.
+
+##### Opening the map in the driver flow
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/34fed584-c839-4eed-aeb8-5effa848bdc0" target="_blank">
+    <img 
+      alt="Scenario 2.4 - Opening the map in driver flow"
+      src="https://github.com/user-attachments/assets/34fed584-c839-4eed-aeb8-5effa848bdc0"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+Opening the map still increases memory, but now this cost only happens when the driver explicitly requests it. The selected point showed around **384.6 MB total memory** and **112.5 MB Graphics**.
+
+##### Leaving the map in the driver flow
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/6302937f-2015-45ed-83a0-ee2dfcdfbe32" target="_blank">
+    <img 
+      alt="Scenario 2.5 - Leaving the map in driver flow"
+      src="https://github.com/user-attachments/assets/6302937f-2015-45ed-83a0-ee2dfcdfbe32"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+After leaving the map, memory decreased again. The selected point showed around **245.6 MB total memory** and **36.6 MB Graphics**.
+
+##### End of driver creation flow
+
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/bf21944a-6777-4981-a3b4-813f57ba5c7d" target="_blank">
+    <img 
+      alt="Scenario 2.6 - End of driver creation flow"
+      src="https://github.com/user-attachments/assets/bf21944a-6777-4981-a3b4-813f57ba5c7d"
+      style="max-width: 100%; height: auto;"
+      width="850"
+    />
+  </a>
+</p>
+<p align="center"><em>Click on the image to view it in full size.</em></p>
+
+At the end of the driver flow, CPU and memory remained controlled after finishing the main interactions.
+
+---
+
+### 📈 Before vs After Comparison
+
+#### Functional and technical comparison
+
+| Area | Before | After | Improvement |
+|---|---|---|---|
+| Home ride loading | Home could receive more rides and filter locally. | Backend returns only upcoming offered rides. | Less network payload, JSON parsing, and local filtering. |
+| Trips loading | Trips could execute duplicated visible loads. | A guard avoids repeated visible loads. | Less repeated work during navigation and refresh. |
+| Pending rating cards | Old cards could remain visible while loading. | Pending cards are hidden during visible loading. | Cleaner UI and less stale rendering. |
+| Map rendering | The map could be mounted immediately in Trips. | The map is rendered only after pressing **Ver mapa**. | Lower initial Graphics memory. |
+| Map markers | Markers could be calculated even if the map was not needed. | Markers are calculated only when the map is rendered. | Less unnecessary UI computation. |
+| Rating state | Old pending cards or drafts could remain in cache/local storage. | Stale pending state is cleaned after completion or active flows. | Fewer duplicated cards and cleaner offline restoration. |
+| Compose recomposition | Some derived values were recalculated. | `remember` is used for safe derived UI values. | Less repeated UI calculation. |
+
+#### Memory comparison
+
+| Flow / Moment | Before | After | Difference |
+|---|---:|---:|---:|
+| Scenario 1 - Rider opens Trips after reservation | **426.3 MB total** / **135.3 MB Graphics** | **260 MB total** / **67 MB Graphics** before opening map | Around **166 MB less total memory** and **68 MB less Graphics memory** |
+| Scenario 1 - Rider opens map on demand | **426.3 MB total** / **135.3 MB Graphics** | **307 MB total** / **74 MB Graphics** after pressing **Ver mapa** | Even with the map opened, total memory stayed around **119 MB lower** than before |
+| Scenario 1 - After leaving map/rating flow | **426.3 MB total** / **135.3 MB Graphics** | **240 MB total** / **22 MB Graphics** | Around **186 MB less total memory** and a major Graphics memory drop |
+| Scenario 2 - Driver Trips before opening map | **385.4 MB total** / **105.6 MB Graphics** | **251.8 MB total** / **51.7 MB Graphics** | Around **133 MB less total memory** and **54 MB less Graphics memory** |
+| Scenario 2 - Driver opens map on demand | **385.4 MB total** / **105.6 MB Graphics** | **384.6 MB total** / **112.5 MB Graphics** | Similar memory cost, but now it only happens when the map is explicitly opened |
+| Scenario 2 - Driver leaves map | **385.4 MB total** / **105.6 MB Graphics** | **245.6 MB total** / **36.6 MB Graphics** | Around **140 MB less total memory** and **69 MB less Graphics memory** |
+
+---
+
+### ✅ Main Findings
+
+The profiling process showed that **Trips was the most expensive screen**, mainly because it combines active trips, reservations, local state, rating state, location data, and map rendering.
+
+The most visible improvement came from **lazy map rendering**. Before the optimization, Trips could load the map immediately. After the optimization, the map is loaded only when the user presses **Ver mapa**. This reduced the initial memory cost of opening Trips.
+
+The map still increases memory when opened, which is expected. However, the cost is now intentional and user-driven instead of happening automatically during the initial screen load.
+
+Backend filtering also improved Home because the app now receives fewer unnecessary rides from Supabase before rendering the feed.
+
+---
+
+### ✅ Kotlin Micro-Optimization Conclusion
+
+The implemented micro-optimizations kept the same user flow and functionality while reducing unnecessary work in key screens.
+
+The main improvements were:
+
+- backend filtering for upcoming offered rides;
+- local safety filtering in Home;
+- duplicated visible load prevention in Trips;
+- pending rating cleanup during loading;
+- lazy map rendering in Trips;
+- delayed map marker calculation;
+- safe use of `remember` for derived UI values;
+- cleanup of stale rating state.
+
+Overall, Home now processes fewer unnecessary rides, and Trips is lighter during its initial load. The most important performance improvement was observed in memory usage before opening the map, especially in the Graphics category.
 ## 🧩 Flutter
 
 ---
